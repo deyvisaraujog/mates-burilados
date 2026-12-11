@@ -1,0 +1,244 @@
+/* ==========================================================================
+   Mates Burilados — Sistema de Identidad Visual y Diseño Digital v2.0
+   Sin logotipo comercial ni estética genérica: formas, cortes y texturas
+   derivadas directamente de la calabaza burilada peruana.
+   ========================================================================== */
+
+:root {
+  /* Superficie Corteza Natural (Light) */
+  --mb-corteza-canvas: #F6EFE2;
+  --mb-corteza-folio: #EDE3CF;
+  --mb-corteza-elevado: #FBF7EF;
+  --mb-corteza-surco: #CEBC9E;
+  --mb-tinta-quemada: #1A130D;
+  --mb-tinta-corteza: #4F3E30;
+  --mb-tinta-tierra: #635040;
+
+  /* Superficie Fondo Negro de Ichu (Dark) */
+  --mb-negro-canvas: #110D0A;
+  --mb-negro-superficie: #1B1510;
+  --mb-negro-elevado: #261D16;
+  --mb-negro-surco: #433325;
+  --mb-marfil-inciso: #F4EBDC;
+  --mb-marfil-suave: #CBBBA4;
+  --mb-marfil-pergamino: #A7957E;
+
+  /* Fuego, Oro y Tinte Primavera */
+  --mb-quinual-quemado: #A93F18;
+  --mb-quinual-profundo: #7D2C0E;
+  --mb-brasa-viva: #D45E2E;
+  --mb-brasa-suave: #EC8E66;
+  --mb-ocre-buril: #82550A;
+  --mb-oro-calabaza: #D29732;
+  --mb-cochinilla-light: #872130;
+  --mb-cochinilla-dark: #E37C8A;
+  --mb-hoja-lagenaria: #27533A;
+  --mb-brote-lagenaria: #6BB887;
+  --mb-anil-andino: #23475F;
+  --mb-anil-claro: #7EB6D8;
+  --mb-alerta-ambar: #8C4E07;
+  --mb-alerta-claro: #E3A64B;
+  --mb-arcilla-error: #A12424;
+  --mb-terracota-error: #EB7B7B;
+
+  /* Tipografía */
+  --mb-font-display: 'Cormorant Garamond', Georgia, serif;
+  --mb-font-ui: 'Archivo', -apple-system, BlinkMacSystemFont, sans-serif;
+  --mb-font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Cortes y Formas del Mate Burilado */
+  --mb-cut-bevel: polygon(14px 0%, calc(100% - 14px) 0%, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0% calc(100% - 14px), 0% 14px);
+  --mb-cut-btn: polygon(10px 0%, calc(100% - 10px) 0%, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0% calc(100% - 10px), 0% 10px);
+  --mb-cut-spear: polygon(9px 0%, 100% 0%, calc(100% - 9px) 50%, 100% 100%, 9px 100%, 0% 50%);
+  --mb-gourd-radius: 48% 52% 46% 54% / 58% 56% 44% 42%;
+
+  /* Espaciado y Elevación */
+  --mb-space-1: 4px;
+  --mb-space-2: 8px;
+  --mb-space-3: 16px;
+  --mb-space-4: 24px;
+  --mb-space-5: 32px;
+  --mb-space-6: 48px;
+  --mb-space-7: 64px;
+  --mb-space-8: 96px;
+
+  --mb-shadow-incision: 0 4px 14px -4px rgba(17, 13, 10, 0.14);
+  --mb-shadow-faja: 0 14px 32px -10px rgba(17, 13, 10, 0.22);
+  --mb-shadow-museo: 0 28px 56px -16px rgba(17, 13, 10, 0.34);
+
+  /* Física de Motion */
+  --mb-dur-fast: 180ms;
+  --mb-dur-incision: 320ms;
+  --mb-dur-quema: 540ms;
+  --mb-dur-ceremonia: 900ms;
+  --mb-ease-incision: cubic-bezier(0.22, 1, 0.36, 1);
+  --mb-ease-quema: cubic-bezier(0.4, 0, 0.2, 1);
+  --mb-ease-giro: cubic-bezier(0.34, 1.32, 0.64, 1);
+  --mb-ease-retiro: cubic-bezier(0.4, 0, 1, 1);
+  /* Texturas generadas del oficio (WebP local) */
+  --mb-tex-corteza: url('../assets/textures/01_corteza_natural.webp');
+  --mb-tex-negro: url('../assets/textures/02_fondo_negro.webp');
+  --mb-tex-piro: url('../assets/textures/03_pirograbado_quinual.webp');
+  --mb-tex-friso: url('../assets/textures/04_friso_tallado.webp');
+  --mb-tex-primavera: url('../assets/textures/05_tinte_primavera.webp');
+}
+
+[data-surface="corteza-natural"] {
+  --mb-bg-canvas: var(--mb-corteza-canvas);
+  --mb-bg-folio: var(--mb-corteza-folio);
+  --mb-bg-elevated: var(--mb-corteza-elevado);
+  --mb-border: var(--mb-corteza-surco);
+  --mb-text-primary: var(--mb-tinta-quemada);
+  --mb-text-secondary: var(--mb-tinta-corteza);
+  --mb-text-muted: var(--mb-tinta-tierra);
+  --mb-accent: var(--mb-quinual-quemado);
+  --mb-accent-hover: var(--mb-quinual-profundo);
+  --mb-accent-on: var(--mb-corteza-canvas);
+  --mb-patrimony: var(--mb-ocre-buril);
+  --mb-primavera: var(--mb-cochinilla-light);
+  --mb-status-ok: var(--mb-hoja-lagenaria);
+  --mb-status-info: var(--mb-anil-andino);
+  --mb-status-warn: var(--mb-alerta-ambar);
+  --mb-status-err: var(--mb-arcilla-error);
+  --mb-tex-active: var(--mb-tex-corteza);
+  --mb-tex-opacity: 0.14;
+  --mb-tex-blend: multiply;
+}
+
+[data-surface="fondo-negro"] {
+  --mb-bg-canvas: var(--mb-negro-canvas);
+  --mb-bg-folio: var(--mb-negro-superficie);
+  --mb-bg-elevated: var(--mb-negro-elevado);
+  --mb-border: var(--mb-negro-surco);
+  --mb-text-primary: var(--mb-marfil-inciso);
+  --mb-text-secondary: var(--mb-marfil-suave);
+  --mb-text-muted: var(--mb-marfil-pergamino);
+  --mb-accent: var(--mb-brasa-viva);
+  --mb-accent-hover: #E36D3E;
+  --mb-accent-on: var(--mb-negro-canvas);
+  --mb-patrimony: var(--mb-oro-calabaza);
+  --mb-primavera: var(--mb-cochinilla-dark);
+  --mb-status-ok: var(--mb-brote-lagenaria);
+  --mb-status-info: var(--mb-anil-claro);
+  --mb-status-warn: var(--mb-alerta-claro);
+  --mb-status-err: var(--mb-terracota-error);
+  --mb-tex-active: var(--mb-tex-negro);
+  --mb-tex-opacity: 0.22;
+  --mb-tex-blend: screen;
+}
+
+/* Formas Escultóricas */
+.mb-frame-bevel {
+  background: var(--mb-bg-folio);
+  clip-path: var(--mb-cut-bevel);
+  border: 1px solid var(--mb-border);
+}
+
+.mb-gourd-aperture {
+  border-radius: var(--mb-gourd-radius);
+  overflow: hidden;
+  border: 2px solid var(--mb-border);
+}
+
+/* Botones Canónicos (área táctil >= 48px) */
+.mb-btn-bisel,
+.mb-btn-surco,
+.mb-btn-tapa {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  font-family: var(--mb-font-ui);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  border: none;
+  transition: transform var(--mb-dur-fast) var(--mb-ease-giro),
+              background-color var(--mb-dur-fast) var(--mb-ease-quema),
+              filter var(--mb-dur-fast) var(--mb-ease-incision);
+}
+
+.mb-btn-bisel {
+  padding: 0 24px;
+  background: var(--mb-accent);
+  color: var(--mb-accent-on);
+  clip-path: var(--mb-cut-btn);
+}
+.mb-btn-bisel:hover { background: var(--mb-accent-hover); transform: translateY(-1px); }
+.mb-btn-bisel:active { transform: scale(0.97); }
+
+.mb-btn-surco {
+  padding: 0 22px;
+  background: transparent;
+  color: var(--mb-text-primary);
+  border: 1.5px solid var(--mb-border);
+  clip-path: var(--mb-cut-btn);
+}
+.mb-btn-surco:hover { background: var(--mb-bg-folio); border-color: var(--mb-accent); }
+
+.mb-btn-tapa {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--mb-accent);
+  color: var(--mb-accent-on);
+  box-shadow: var(--mb-shadow-faja);
+}
+
+.mb-btn-bisel:focus-visible,
+.mb-btn-surco:focus-visible,
+.mb-btn-tapa:focus-visible {
+  outline: 2px solid var(--mb-patrimony);
+  outline-offset: 3px;
+}
+
+.mb-chip-punta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 0 18px;
+  font-family: var(--mb-font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: var(--mb-bg-elevated);
+  color: var(--mb-text-primary);
+  clip-path: var(--mb-cut-spear);
+}
+
+/* 6 Animaciones Firma */
+@keyframes mb-trazo-buril {
+  from { stroke-dashoffset: 620; }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes mb-quema-quinual {
+  0% { clip-path: inset(0 100% 0 0); filter: sepia(0.8) contrast(1.2) brightness(0.75); }
+  100% { clip-path: inset(0 0 0 0); filter: sepia(0) contrast(1) brightness(1); }
+}
+@keyframes mb-giro-calabaza {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes mb-apertura-tapa {
+  0% { opacity: 0; transform: scale(0.84) rotate(-18deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+@keyframes mb-desfile-faja {
+  from { opacity: 0; transform: translateX(28px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@keyframes mb-pulso-ceniza {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

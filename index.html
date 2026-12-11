@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="es" id="mbRoot" data-surface="corteza-natural">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mates Burilados — Biblioteca Patrimonial y Concienciación Cultural del Perú</title>
+  <meta name="description" content="Biblioteca digital y plataforma de concienciación cultural sobre los Mates Burilados del Perú: 129 recursos verificados entre fotografías documentales, técnicas artesanales, maestros portadores, modelos 3D y archivos patrimoniales." />
+  <link rel="stylesheet" href="styles/fonts.css" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- SVG Sprite Canónico (trazos en inglete, 0 esquinas redondeadas) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true">
+    <symbol id="ico-tapa-estrellada" viewBox="0 0 24 24">
+      <polygon points="12,1.5 14.3,8.5 21.5,6.2 15.6,12 21.5,17.8 14.3,15.5 12,22.5 9.7,15.5 2.5,17.8 8.4,12 2.5,6.2 9.7,8.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+    </symbol>
+    <symbol id="ico-buril" viewBox="0 0 24 24">
+      <polygon points="3,21 7,19.5 19.5,7 17,4.5 4.5,17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <line x1="14" y1="7.5" x2="16.5" y2="10" stroke="currentColor" stroke-width="1.6" />
+    </symbol>
+    <symbol id="ico-superficie" viewBox="0 0 24 24">
+      <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <polygon points="12,2 12,22 21,17 21,7" fill="currentColor" opacity="0.28" />
+    </symbol>
+    <symbol id="ico-indice" viewBox="0 0 24 24">
+      <line x1="4" y1="6" x2="20" y2="6" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+      <line x1="4" y1="12" x2="16" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+      <line x1="4" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+    </symbol>
+    <symbol id="ico-video" viewBox="0 0 24 24">
+      <polygon points="4,4 20,4 22,6 22,18 20,20 4,20 2,18 2,6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <polygon points="10,8.5 16.5,12 10,15.5" fill="currentColor" />
+    </symbol>
+    <symbol id="ico-3d" viewBox="0 0 24 24">
+      <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <polyline points="3,7 12,12 21,7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <line x1="12" y1="12" x2="12" y2="22" stroke="currentColor" stroke-width="1.6" />
+    </symbol>
+    <symbol id="ico-guia" viewBox="0 0 24 24">
+      <polygon points="5,2 17,2 20,5 20,22 5,22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <line x1="8.5" y1="9" x2="16.5" y2="9" stroke="currentColor" stroke-width="1.5" />
+      <line x1="8.5" y1="13" x2="16.5" y2="13" stroke="currentColor" stroke-width="1.5" />
+      <line x1="8.5" y1="17" x2="13.5" y2="17" stroke="currentColor" stroke-width="1.5" />
+    </symbol>
+  </svg>
+
+  <!-- Cabecera Editorial Grabada -->
+  <header class="editorial-header" role="banner">
+    <div class="header-inner">
+      <a href="#portada" class="header-wordmark" aria-label="Inicio Mates Burilados">
+        <span class="wordmark-title">Mates <em>Burilados</em></span>
+        <span class="wordmark-meta">Patrimonio Vivo · Perú</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegación principal por fajas">
+        <a href="#rueda" class="header-nav-link" data-nav-target="rueda">Rueda 360°</a>
+        <a href="#tecnicas" class="header-nav-link" data-nav-target="tecnicas">Técnicas</a>
+        <a href="#biblioteca" class="header-nav-link" data-nav-target="biblioteca">Biblioteca</a>
+        <a href="#maestros" class="header-nav-link" data-nav-target="maestros">Maestros</a>
+        <a href="#audiovisual" class="header-nav-link" data-nav-target="audiovisual">Audiovisual</a>
+        <a href="#concienciacion" class="header-nav-link" data-nav-target="concienciacion">Concienciación</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="surfaceToggleBtn" class="mb-btn-surco mb-btn-sm" aria-pressed="false" aria-label="Alternar superficie entre Corteza Natural y Fondo Negro de Ichu">
+          <svg width="18" height="18" aria-hidden="true"><use href="#ico-superficie" /></svg>
+          <span id="surfaceToggleLabel">Fondo Negro</span>
+        </button>
+        <button type="button" id="openDrawerBtn" class="mb-btn-bisel mb-btn-sm" aria-expanded="false" aria-controls="fajasDrawer">
+          <svg width="18" height="18" aria-hidden="true"><use href="#ico-indice" /></svg>
+          <span>Índice de Fajas</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cajón Lateral Índice de Fajas -->
+  <div id="fajasBackdrop" class="fajas-backdrop" aria-hidden="true"></div>
+  <aside id="fajasDrawer" class="fajas-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerHeading" aria-hidden="true">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+      <div>
+        <span class="mono-code">ÍNDICE DE FAJAS</span>
+        <h2 id="drawerHeading" class="sub-title" style="margin:4px 0 0 0;">Mates <em>Burilados</em></h2>
+      </div>
+      <button type="button" id="closeDrawerBtn" class="mb-btn-surco mb-btn-sm">Cerrar (Esc)</button>
+    </div>
+
+    <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
+      Recorrido completo de concienciación cultural respaldado por <strong>129 recursos curados</strong> del repositorio documental.
+    </p>
+
+    <nav aria-label="Saltar a faja narrativa" style="display:grid; gap:8px;">
+      <a href="#portada" class="drawer-link"><span>Faja I · Portada y Manifiesto</span><span class="drawer-link-code">01</span></a>
+      <a href="#rueda" class="drawer-link"><span>Faja II · Rueda de Tapa 360° e Historia</span><span class="drawer-link-code">02</span></a>
+      <a href="#tecnicas" class="drawer-link"><span>Faja III · Las 4 Técnicas y el Oficio</span><span class="drawer-link-code">03</span></a>
+      <a href="#biblioteca" class="drawer-link"><span>Faja IV · Biblioteca Visual (72 Fotos)</span><span class="drawer-link-code">04</span></a>
+      <a href="#maestros" class="drawer-link"><span>Faja V · Maestros y Mapa del Perú</span><span class="drawer-link-code">05</span></a>
+      <a href="#audiovisual" class="drawer-link"><span>Faja VI · Videoteca, 3D y PDFs (57)</span><span class="drawer-link-code">06</span></a>
+      <a href="#concienciacion" class="drawer-link"><span>Faja VII · Reconoce el Oficio y Trivia</span><span class="drawer-link-code">07</span></a>
+      <a href="#creditos" class="drawer-link"><span>Faja VIII · Créditos, Licencias y Drive</span><span class="drawer-link-code">08</span></a>
+    </nav>
+
+    <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--mb-border); font-size:13px; color:var(--mb-text-secondary);">
+      <div class="mono-code" style="margin-bottom:6px;">IDENTIDAD APLICADA</div>
+      Tipografía: Cormorant Garamond, Archivo e IBM Plex Mono. Formas biseladas a 45° y ventana de calabaza.
+    </div>
+  </aside>
+
+  <main id="contenidoPrincipal">
+    <!-- FAJA I — Portada Monumental y Manifiesto -->
+    <section id="portada" class="hero-band">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-eyebrow">
+            <svg width="18" height="18" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
+            <span>CONCIENCIACIÓN CULTURAL · PATRIMONIO CULTURAL DE LA NACIÓN</span>
+          </div>
+
+          <h1 class="hero-h1">Mates <em>Burilados</em></h1>
+
+          <svg class="hero-stroke-divider" viewBox="0 0 320 28" aria-hidden="true">
+            <path class="hero-stroke-path" d="M2 15 L44 6 L88 22 L134 7 L180 21 L226 7 L272 21 L318 13" fill="none" stroke="#D29732" stroke-width="2" stroke-linejoin="miter" />
+          </svg>
+
+          <p class="hero-lead">
+            Cada calabaza de <em>Lagenaria siceraria</em> grabada a mano en el Perú condensa más de tres milenios de memoria andina y costeña. Esta biblioteca reúne registros fotográficos profesionales, testimonios de maestras y maestros portadores, modelos 3D oficiales y guías para distinguir, valorar y difundir el auténtico mate burilado con crédito justo.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#biblioteca" class="mb-btn-bisel">Explorar Biblioteca Visual (72)</a>
+            <a href="#rueda" class="mb-btn-surco">Recorrer Rueda de Tapa 360°</a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Cifras del repositorio curado">
+            <div class="hero-metric-card">
+              <div class="hero-metric-val">3,500+</div>
+              <div class="hero-metric-label">años de continuidad</div>
+            </div>
+            <div class="hero-metric-card">
+              <div class="hero-metric-val">129</div>
+              <div class="hero-metric-label">recursos curados</div>
+            </div>
+            <div class="hero-metric-card">
+              <div class="hero-metric-val">72</div>
+              <div class="hero-metric-label">fotos documentales</div>
+            </div>
+            <div class="hero-metric-card">
+              <div class="hero-metric-val">14</div>
+              <div class="hero-metric-label">piezas en 3D oficial</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-stack">
+          <article class="hero-featured-portrait">
+            <div class="gourd-aperture hero-gourd-box">
+              <img src="assets/photos/FOT-05.webp" alt="Retrato de la maestra Irma Luz Poma Canchumani sosteniendo un mate burilado de gran formato" />
+            </div>
+            <div>
+              <span class="mono-code" style="color:#EC8E66;">FOT-05 · MAESTRA PORTADORA</span>
+              <h2 style="font-family:var(--mb-font-display); font-size:1.7rem; font-weight:700; margin:6px 0 8px 0; line-height:1.1; color:#F4EBDC;">
+                Irma Luz Poma Canchumani
+              </h2>
+              <p style="font-size:14px; color:#CBBBA4; margin:0 0 10px 0;">
+                Buriladora de Cochas Grande y Concepción (Junín), defensora de la Pachamama y narradora de calendarios agrícolas en calabaza.
+              </p>
+              <div style="font-size:12.5px; color:#A7957E;">
+                Foto: Guillermo Carlos Gómez • Wikimedia Commons • CC BY-SA 4.0
+              </div>
+            </div>
+          </article>
+
+          <article class="hero-macro-plate">
+            <div class="hero-macro-inner">
+              <img src="assets/photos/FOT-38.webp" alt="Macrofotografía de alta definición del buril trazando finos surcos sobre la calabaza curada en el Taller Sanabria-Núñez" />
+              <div class="hero-credit-bar">
+                <span class="mono-code" style="color:#D29732;">FOT-38 · REGISTRO MACRO DEL OFICIO</span>
+                <strong>Incisión directa con buril de acero — Taller Sanabria-Núñez (Junín, 2020)</strong>
+                Archivo Institucional Ministerio de Cultura del Perú (Gob.pe) • Uso educativo y documental
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Friso Tallado Separador I -> II -->
+    <div class="faja-frieze-strip" aria-hidden="true">
+      <img src="assets/textures/04_friso_tallado.webp" alt="" />
+    </div>
+
+    <!-- FAJA II — Rueda de Tapa 360° y Línea de Tiempo Histórica -->
+    <section id="rueda" class="faja-section reveal-faja">
+      <div class="container">
+        <span class="faja-eyebrow">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
+          FAJA II · LECTURA CIRCULAR Y LÍNEA DE TIEMPO
+        </span>
+        <h2 class="faja-title">Un mate se lee en espiral: <em>Rueda de Tapa 360°</em></h2>
+        <p class="lead">
+          A diferencia de un cuadro occidental, el mate burilado narra historias en bandas concéntricas de abajo hacia arriba. Gira los seis cortes radiales para recorrer sus ejes iconográficos y descubre cinco hitos que explican por qué este arte sigue vivo.
+        </p>
+
+        <div class="chamfer-shadow">
+          <div class="chamfer-box elevated">
+            <div class="wheel-layout">
+              <div id="wheelContainer" class="gourd-wheel" role="region" aria-label="Selector radial de 6 estaciones iconográficas">
+                <div id="wheelRotor" class="wheel-rotor"></div>
+
+                <button type="button" class="wheel-spoke-btn active" data-wheel-idx="0" style="--ang: 0deg;">FOT-62</button>
+                <button type="button" class="wheel-spoke-btn" data-wheel-idx="1" style="--ang: 60deg;">FOT-38</button>
+                <button type="button" class="wheel-spoke-btn" data-wheel-idx="2" style="--ang: 120deg;">FOT-41</button>
+                <button type="button" class="wheel-spoke-btn" data-wheel-idx="3" style="--ang: 180deg;">FOT-72</button>
+                <button type="button" class="wheel-spoke-btn" data-wheel-idx="4" style="--ang: 240deg;">FOT-44</button>
+                <button type="button" class="wheel-spoke-btn" data-wheel-idx="5" style="--ang: 300deg;">FOT-70</button>
+
+                <div class="wheel-center-medallion">
+                  <img id="wheelCenterImg" src="assets/photos/FOT-62.webp" alt="Vista circular de la estación seleccionada en la Rueda 360°" />
+                </div>
+              </div>
+
+              <div>
+                <div id="wheelStationTag" class="mono-code">ESTACIÓN 01 · FOT-62 · PATRIMONIO PREHISPÁNICO</div>
+                <h3 id="wheelStationTitle" class="sub-title" style="margin-top:8px;">Raíz milenaria de la calabaza incisa</h3>
+                <p id="wheelStationText" style="margin:0 0 16px 0; color:var(--mb-text-secondary);">
+                  Las primeras vasijas grabadas en Lagenaria siceraria anteceden incluso a la cerámica en el valle de Chicama. Esta pieza prehispánica de la costa peruana demuestra cómo el trazo geométrico sobre corteza vegetal inauguró una tradición visual ininterrumpida.
+                </p>
+                <div id="wheelStationCredit" style="padding:12px 16px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13px; margin-bottom:18px;">
+                  <strong>Autor / Colección:</strong> The Metropolitan Museum of Art (vía Wikimedia Commons) • Licencia CC0 Dominio Público
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                  <button type="button" id="wheelPrevBtn" class="mb-btn-surco mb-btn-sm">← Banda anterior</button>
+                  <button type="button" id="wheelNextBtn" class="mb-btn-surco mb-btn-sm">Siguiente banda →</button>
+                  <button type="button" id="wheelOpenModalBtn" class="mb-btn-bisel mb-btn-sm">Abrir Ficha Completa</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-title" style="margin:36px 0 8px 0;">Continuidad histórica en cinco hitos documentados</h3>
+        <div class="timeline-strip" aria-label="Línea de tiempo histórica del mate burilado">
+          <article class="timeline-card">
+            <div class="mono-code">~2000–1700 a.n.e.</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Huaca Prieta, Chicama</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
+              Hallazgos de Junius Bird en La Libertad revelan calabazas pirograbadas e incisas anteriores a la invención de la cerámica en los Andes.
+            </p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">Siglos I – XVI</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Costas y Tahuantinsuyo</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
+              Paracas, Nasca, Mochica, Recuay e Incas perfeccionan cuencos, cajas con tapa y cantimploras rituales grabadas al fuego o incisión.
+            </p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">Época Virreinal</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Mestizaje Narrativo</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
+              Talleres de Huanta (Ayacucho), costa norte y sierra central integran escenas costumbristas, flora, fauna y sincretismo festivo.
+            </p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">Siglo XX – Hoy</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Escuela del Mantaro</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
+              Linajes de Cochas Chico y Cochas Grande crean el fino burilado en franjas, el sombreado al quinual y el vibrante estilo Primavera.
+            </p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">2013 · Reconocimiento</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Patrimonio Nacional</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
+              El Ministerio de Cultura declara Patrimonio Cultural de la Nación los conocimientos y prácticas del mate burilado de Cochas Chico y Grande.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="star-divider" aria-hidden="true">
+      <span class="star-divider-line"></span>
+      <svg width="26" height="26"><use href="#ico-tapa-estrellada" /></svg>
+      <span class="star-divider-line"></span>
+    </div>
+
+    <!-- FAJA III — Las Cuatro Técnicas, Proceso y Morfología -->
+    <section id="tecnicas" class="faja-section reveal-faja">
+      <div class="container">
+        <span class="faja-eyebrow">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-buril" /></svg>
+          FAJA III · MATERIA, FUEGO, CENIZA Y TINTE
+        </span>
+        <h2 class="faja-title">Cuatro técnicas maestras y el <em>pulso del buril</em></h2>
+        <p class="lead">
+          El mate burilado no es un objeto homogéneo: cambia según la química natural del quemado, la ceniza vegetal o el tinte botánico. Selecciona una técnica para ampliar la textura del oficio junto a su fotografía real del repositorio.
+        </p>
+
+        <div id="techTabs" class="chip-row" role="tablist" aria-label="Selector de técnicas del mate burilado">
+          <button type="button" class="mb-chip-punta active" role="tab" aria-selected="true" data-tech="corteza">Corteza Natural</button>
+          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-tech="quinual">Pirograbado al Quinual</button>
+          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-tech="negro">Fondo Negro de Ichu</button>
+          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-tech="primavera">Estilo Primavera</button>
+        </div>
+
+        <div class="chamfer-shadow">
+          <div class="chamfer-box elevated">
+            <div class="tech-grid">
+              <div>
+                <div id="techZoomFrame" class="texture-zoom-frame" role="button" tabindex="0" aria-label="Ampliar o reducir muestra de textura material">
+                  <img id="techTextureImg" src="assets/textures/01_corteza_natural.webp" alt="Textura material del mate burilado" />
+                  <span class="texture-zoom-hint">Clic para ampliar textura 1.85×</span>
+                </div>
+                <div style="margin-top:16px;">
+                  <div id="techMeta" class="mono-code">TÉCNICA 01 · CALABAZA CURADA AL SOL</div>
+                  <h3 id="techTitle" class="sub-title" style="margin-top:6px;">Corteza Natural (Lagenaria siceraria)</h3>
+                  <p id="techDesc" style="margin:0 0 14px 0; color:var(--mb-text-secondary);">
+                    Cosechada en la costa norte y valles cálidos, la calabaza se limpia y seca al sol entre seis meses y un año hasta endurecer sus fibras leñosas sin perder ligereza ni calidez ocre.
+                  </p>
+                  <div id="techSwatches" style="display:flex; flex-wrap:wrap; gap:8px;"></div>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-direction:column; gap:14px;">
+                <div class="photo-plate-window bevel" style="height:290px; clip-path:var(--mb-cut-bevel); border:1.5px solid var(--mb-border);">
+                  <img id="techRealImg" src="assets/photos/FOT-25.webp" alt="Fotografía real del repositorio para la técnica seleccionada" />
+                </div>
+                <div id="techRealCaption" style="padding:14px 16px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13.5px;">
+                  <strong>FOT-25 — Frutos secos de Lagenaria siceraria clasificados y secados al sol</strong>
+                  <div style="color:var(--mb-text-secondary); margin-top:4px;">Foto: Veronica Leon • Wikimedia Commons • CC BY 3.0</div>
+                </div>
+                <button type="button" id="techOpenLightboxBtn" class="mb-btn-bisel mb-btn-sm" style="align-self:flex-start;">Ver pieza real en Ficha Biselada</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-title" style="margin:36px 0 8px 0;">Ruta de elaboración artesanal (5 etapas)</h3>
+        <div class="process-steps-grid" aria-label="Etapas de elaboración del mate burilado">
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 01</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Siembra y Curado</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Selección de frutos en costa o valles templados y secado natural para obtener cáscara firme.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 02</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Trazado de Fajas</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">División geométrica de bandas circulares de base a tapa para ordenar la narrativa visual.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 03</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Incisión a Buril</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Tallado directo con buriles triangulares, planos y curvos de acero sin borrador ni molde.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 04</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Fuego, Ceniza o Tinte</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Sombreado con tizón de quinual, teñido con hollín de ichu o pigmentación Primavera.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 05</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Sellado y Bruñido</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Lavado de surcos blancos y frotado final con aceite vegetal para fijar el contraste.</p>
+          </article>
+        </div>
+
+        <div class="morphology-plate chamfer-shadow">
+          <div class="chamfer-box">
+            <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+              <div>
+                <span class="mono-code">LÁMINA ANATÓMICA DEL REPOSITORIO</span>
+                <h3 class="sub-title" style="margin:4px 0 0 0;">Morfología de la calabaza y geometría de fajas</h3>
+              </div>
+              <span style="font-size:13px; color:var(--mb-text-secondary);">Referencia visual de partes del mate y zonas de corte</span>
+            </div>
+            <div class="morphology-img-wrap">
+              <img src="assets/textures/06_lamina_morfologia.webp" alt="Lámina morfológica del mate burilado detallando tapa, cuello, cuerpo en fajas narrativas, base y cortes de buril" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="faja-frieze-strip" aria-hidden="true">
+      <img src="assets/textures/04_friso_tallado.webp" alt="" />
+    </div>
+
+    <!-- FAJA IV — Biblioteca Visual Curada (72 Fotografías) -->
+    <section id="biblioteca" class="faja-section reveal-faja">
+      <div class="container">
+        <span class="faja-eyebrow">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
+          FAJA IV · BIBLIOTECA VISUAL CURADA (72 REGISTROS)
+        </span>
+        <h2 class="faja-title">Archivo fotográfico con <em>crédito obligatorio</em></h2>
+        <p class="lead">
+          Explora las 72 fotografías documentales seleccionadas en el Índice Maestro. Alternamos ventanas orgánicas de calabaza para retratos de maestras y maestros con placas biseladas para talleres, iconografía y patrimonio en museos.
+        </p>
+
+        <div class="chamfer-shadow">
+          <div class="chamfer-box catalog-controls" role="search" aria-label="Filtros de la biblioteca visual">
+            <div class="catalog-top-row">
+              <div>
+                <label for="catalogSearch" class="mono-code" style="display:block; margin-bottom:6px;">Buscar por maestro, fotógrafo, técnica o lugar</label>
+                <input id="catalogSearch" class="input-inciso" type="search" placeholder="Ej. Irma Poma, Pedro Veli, The Met, primavera, Cochas..." />
+              </div>
+              <div>
+                <label for="catalogLicenseSelect" class="mono-code" style="display:block; margin-bottom:6px;">Filtrar por licencia</label>
+                <select id="catalogLicenseSelect" class="select-inciso">
+                  <option value="all">Todas las licencias (72)</option>
+                  <option value="libre">Uso libre (CC0 / Dominio Público / CC BY / BY-SA)</option>
+                  <option value="institucional">Archivo oficial o museográfico (Gob.pe / MALI / ALQA)</option>
+                  <option value="nc">Uso educativo no comercial (CC BY-NC)</option>
+                </select>
+              </div>
+              <div style="align-self:end;">
+                <button type="button" id="catalogResetBtn" class="mb-btn-surco">Restablecer</button>
+              </div>
+            </div>
+
+            <div id="catalogCatChips" class="chip-row" style="margin-bottom:0;" role="group" aria-label="Categorías curatoriales">
+              <button type="button" class="mb-chip-punta active" data-cat="all">Todas (72)</button>
+              <button type="button" class="mb-chip-punta" data-cat="01">Maestros y Retratos (23)</button>
+              <button type="button" class="mb-chip-punta" data-cat="02">Proceso y Talleres (15)</button>
+              <button type="button" class="mb-chip-punta" data-cat="03">Obras e Iconografía (23)</button>
+              <button type="button" class="mb-chip-punta" data-cat="04">Museos y Patrimonio (11)</button>
+            </div>
+
+            <div id="catalogCountLabel" class="mono-code" aria-live="polite" style="color:var(--mb-text-secondary);">
+              Mostrando 12 de 72 fotografías curadas
+            </div>
+          </div>
+        </div>
+
+        <div id="catalogGrid" class="grid-3" style="margin-top:26px;" aria-live="polite"></div>
+
+        <div class="catalog-pagination">
+          <button type="button" id="loadMoreBtn" class="mb-btn-bisel">Cargar 12 fotografías más</button>
+          <button type="button" id="showAllBtn" class="mb-btn-surco">Ver las 72 fotografías</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="star-divider" aria-hidden="true">
+      <span class="star-divider-line"></span>
+      <svg width="26" height="26"><use href="#ico-tapa-estrellada" /></svg>
+      <span class="star-divider-line"></span>
+    </div>
+
+    <!-- FAJA V — Maestras y Maestros Portadores + Mapa de Territorios -->
+    <section id="maestros" class="faja-section reveal-faja">
+      <div class="container">
+        <span class="faja-eyebrow">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
+          FAJA V · HUMANIZAR LA TRADICIÓN Y SU GEOGRAFÍA
+        </span>
+        <h2 class="faja-title">Maestros portadores y <em>territorios del buril</em></h2>
+        <p class="lead">
+          Detrás de cada pieza existe una familia, un taller y un territorio. Haz clic en cualquier maestro para filtrar sus fotografías en la biblioteca, o explora el mapa del Perú para comparar sus escuelas regionales.
+        </p>
+
+        <div class="grid-4">
+          <article class="chamfer-shadow">
+            <div class="chamfer-box elevated master-card">
+              <div class="gourd-aperture master-portrait-wrap">
+                <img src="assets/photos/FOT-05.webp" alt="Retrato de Irma Luz Poma Canchumani" />
+              </div>
+              <span class="mono-code">FOT-05 · COCHAS GRANDE / CONCEPCIÓN</span>
+              <h3 class="sub-title" style="margin:0;">Irma Luz Poma Canchumani</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Referente femenina del Valle del Mantaro. Sus obras abordan calendarios agrícolas, la Pachamama y ediciones premiadas como «Don Quijote».
+              </p>
+              <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
+              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Irma" style="margin-top:auto;">Ver sus obras y retratos →</button>
+            </div>
+          </article>
+
+          <article class="chamfer-shadow">
+            <div class="chamfer-box elevated master-card">
+              <div class="gourd-aperture master-portrait-wrap">
+                <img src="assets/photos/FOT-14.webp" alt="Retrato de Pedro Veli Alfaro con medalla Amauta" />
+              </div>
+              <span class="mono-code">FOT-14 · COCHAS CHICO, JUNÍN</span>
+              <h3 class="sub-title" style="margin:0;">Pedro Veli Alfaro</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Gran Maestro Amauta de la Artesanía Peruana (2017) y fundador de casa-museo familiar en Cochas Chico, especializado en narrativas costumbristas y mitos.
+              </p>
+              <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
+              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Pedro Veli" style="margin-top:auto;">Ver sus obras y retratos →</button>
+            </div>
+          </article>
+
+          <article class="chamfer-shadow">
+            <div class="chamfer-box elevated master-card">
+              <div class="gourd-aperture master-portrait-wrap">
+                <img src="assets/photos/FOT-08.webp" alt="Retrato vertical de la maestra Lidia Veli" />
+              </div>
+              <span class="mono-code">FOT-08 · FAMILIA VELI, COCHAS CHICO</span>
+              <h3 class="sub-title" style="margin:0;">Lidia Veli y Linaje Veli</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Representa la continuidad intergeneracional del taller familiar, custodiando piezas de gran formato y transmitiendo el oficio a jóvenes portadores.
+              </p>
+              <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
+              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Lidia Veli" style="margin-top:auto;">Ver sus registros →</button>
+            </div>
+          </article>
+
+          <article class="chamfer-shadow">
+            <div class="chamfer-box elevated master-card">
+              <div class="gourd-aperture master-portrait-wrap">
+                <img src="assets/photos/FOT-01.webp" alt="Artesanas de Cochas sosteniendo mates burilados" />
+              </div>
+              <span class="mono-code">FOT-01 · COLECTIVOS Y TALLERES</span>
+              <h3 class="sub-title" style="margin:0;">Familias del Mantaro</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Talleres como Sanabria-Núñez, Seguil, Medina y Osores mantienen la economía solidaria y destacan en las ediciones de Ruraq Maki.
+              </p>
+              <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
+              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Cochas" style="margin-top:auto;">Explorar talleres de Cochas →</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mapa Interactivo de Territorios -->
+        <div class="chamfer-shadow" style="margin-top:30px;">
+          <div class="chamfer-box">
+            <div class="map-layout">
+              <div class="peru-svg-wrap">
+                <span class="mono-code" style="margin-bottom:8px;">MAPA VIVO DE ESCUELAS Y ARCHIVOS</span>
+                <div id="territoryChips" class="chip-row" style="justify-content:center; margin-bottom:12px;">
+                  <button type="button" class="mb-chip-punta active" data-region="junin">Junín (Mantaro)</button>
+                  <button type="button" class="mb-chip-punta" data-region="lambayeque">Lambayeque</button>
+                  <button type="button" class="mb-chip-punta" data-region="piura">Piura</button>
+                  <button type="button" class="mb-chip-punta" data-region="lima">Lima y Museos</button>
+                </div>
+
+                <svg id="territorySvg" viewBox="-34 0 424 420" style="width:100%; max-width:360px; height:auto;" role="img" aria-label="Mapa estilizado del Perú con cuatro nodos culturales del mate burilado">
+                  <!-- Silueta angular esculpida del Perú (trazo buril) -->
+                  <polygon points="88,42 152,24 208,68 232,126 278,194 318,226 306,274 282,302 276,348 242,382 212,350 176,306 128,256 96,192 66,134 52,82"
+                           fill="var(--mb-bg-elevated)" stroke="var(--mb-border)" stroke-width="2" stroke-linejoin="miter" />
+                  <!-- Cordillera / Eje andino interior -->
+                  <polyline points="96,76 126,144 166,220 226,282 268,334"
+                            fill="none" stroke="var(--mb-patrimony)" stroke-width="1.5" stroke-dasharray="5 5" stroke-linejoin="miter" />
+
+                  <!-- Nodo Piura -->
+                  <g class="map-node-btn" data-region-node="piura" tabindex="0" role="button" aria-label="Seleccionar Piura y Catacaos">
+                    <polygon points="62,92 74,104 62,116 50,104" fill="var(--mb-bg-folio)" stroke="var(--mb-accent)" stroke-width="2" />
+                    <text x="82" y="108" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600">Piura</text>
+                  </g>
+
+                  <!-- Nodo Lambayeque -->
+                  <g class="map-node-btn" data-region-node="lambayeque" tabindex="0" role="button" aria-label="Seleccionar Mórrope, Lambayeque">
+                    <polygon points="82,132 94,144 82,156 70,144" fill="var(--mb-bg-folio)" stroke="var(--mb-accent)" stroke-width="2" />
+                    <text x="102" y="148" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600">Lambayeque</text>
+                  </g>
+
+                  <!-- Nodo Lima -->
+                  <g class="map-node-btn" data-region-node="lima" tabindex="0" role="button" aria-label="Seleccionar Lima y Museos">
+                    <polygon points="122,232 134,244 122,256 110,244" fill="var(--mb-bg-folio)" stroke="var(--mb-accent)" stroke-width="2" />
+                    <text x="102" y="250" text-anchor="end" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="600">Lima · Museos</text>
+                  </g>
+
+                  <!-- Nodo Junín (Activo inicial) -->
+                  <g class="map-node-btn" data-region-node="junin" tabindex="0" role="button" aria-label="Seleccionar Valle del Mantaro, Junín">
+                    <polygon id="juninDiamond" points="168,214 182,228 168,242 154,228" fill="var(--mb-accent)" stroke="var(--mb-patrimony)" stroke-width="2" />
+                    <text x="190" y="232" fill="var(--mb-accent)" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="700">Junín · Cochas</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="chamfer-box elevated" style="display:flex; flex-direction:column; gap:12px;">
+                <span id="territorySubtitle" class="mono-code">TERRITORIO 01 · SIERRA CENTRAL</span>
+                <h3 id="territoryTitle" class="sub-title" style="margin:0;">Valle del Mantaro — Cochas Chico y Cochas Grande (Junín)</h3>
+                <p id="territoryDesc" style="margin:0; color:var(--mb-text-secondary);">
+                  Epicentro contemporáneo declarado Patrimonio Cultural de la Nación en 2013. Destaca por sus franjas narrativas diminutas, sombreado con ramas de quinual, técnica de fondo negro con ceniza de ichu y policromía Primavera.
+                </p>
+                <div style="display:grid; gap:10px; padding:14px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13.5px;">
+                  <div><strong>Técnicas insignia:</strong> <span id="territoryTechnique">Pirograbado al quinual, Fondo Negro de Ichu y Estilo Primavera</span></div>
+                  <div><strong>Motivos frecuentes:</strong> <span id="territoryMotifs">Calendario agrícola, festividades de Santiago, pastoreo y memoria histórica</span></div>
+                  <div><strong>Presencia en archivo:</strong> <span id="territoryCount">Más de 45 fotografías y 18 documentales verificados</span></div>
+                </div>
+                <button type="button" id="territoryFilterBtn" class="mb-btn-bisel mb-btn-sm" style="align-self:flex-start; margin-top:auto;">Explorar piezas de esta región en la Biblioteca</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="faja-frieze-strip" aria-hidden="true">
+      <img src="assets/textures/04_friso_tallado.webp" alt="" />
+    </div>
+
+    <!-- FAJA VI — Videoteca Documental (26), Colección 3D (14) y Exposiciones/PDFs (17) -->
+    <section id="audiovisual" class="faja-section reveal-faja">
+      <div class="container">
+        <span class="faja-eyebrow">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-video" /></svg>
+          FAJA VI · REPOSITORIO AUDIOVISUAL, 3D Y DOCUMENTAL (57 RECURSOS)
+        </span>
+        <h2 class="faja-title">Videoteca, <em>fotogrametría 3D</em> y catálogos</h2>
+        <p class="lead">
+          Accede directamente a los 26 documentales verificados en YouTube, los 14 modelos tridimensionales escaneados en Sketchfab (incluyendo el Ministerio de Cultura, LACMA y Bonn), las 13 exposiciones curatoriales y las 4 publicaciones PDF oficiales.
+        </p>
+
+        <div id="avTabs" class="chip-row" role="tablist" aria-label="Tipo de recurso del repositorio">
+          <button type="button" class="mb-chip-punta active" role="tab" aria-selected="true" data-av-tab="videos">Videoteca Documental (26)</button>
+          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-av-tab="models3d">Modelos 3D Sketchfab (14)</button>
+          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-av-tab="exhibs">Exposiciones y PDFs Oficiales (17)</button>
+        </div>
+
+        <div id="avSubfilters" class="chip-row" role="group" aria-label="Subfiltros de videoteca">
+          <button type="button" class="mb-chip-punta active" data-vgroup="all">Todos los videos (26)</button>
+          <button type="button" class="mb-chip-punta" data-vgroup="institucional">Institucional / Ruraq Maki (9)</button>
+          <button type="button" class="mb-chip-punta" data-vgroup="documentales">Documentales y Cultura (11)</button>
+          <button type="button" class="mb-chip-punta" data-vgroup="maestros">Retratos de Maestros (3)</button>
+          <button type="button" class="mb-chip-punta" data-vgroup="regiones">Mórrope y Catacaos (3)</button>
+        </div>
+
+        <div id="avStatsLabel" class="mono-code" style="margin-bottom:18px; color:var(--mb-text-secondary);">
+          Mostrando 26 recursos de videoteca curada
+        </div>
+
+        <div id="avGrid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <div class="star-divider" aria-hidden="true">
+      <span class="star-divider-line"></span>
+      <svg width="26" height="26"><use href="#ico-tapa-estrellada" /></svg>
+      <span class="star-divider-line"></span>
+    </div>
+
+    <!-- FAJA VII — Campaña de Concienciación Cultural -->
+    <section id="concienciacion" class="faja-section reveal-faja">
+      <div class="container">
+        <span class="faja-eyebrow">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-guia" /></svg>
+          FAJA VII · CAMPAÑA DE CONCIENCIACIÓN DE MARCA CULTURAL
+        </span>
+        <h2 class="faja-title">Aprende a distinguir, valorar y <em>difundir el oficio</em></h2>
+        <p class="lead">
+          La concienciación comienza cuando entendemos por qué un mate burilado genuino no puede ni debe competir con copias seriadas. Compara los signos del trabajo manual, pon a prueba tus conocimientos y comparte mensajes con atribución justa.
+        </p>
+
+        <!-- Comparativa Autentico vs Imitación -->
+        <div class="grid-2" style="margin-bottom:28px;">
+          <article class="chamfer-shadow">
+            <div class="chamfer-box elevated">
+              <span class="mono-code" style="color:var(--mb-status-ok);">SEÑAL 01 · AUTÉNTICO HECHO A PULSO</span>
+              <h3 class="sub-title" style="margin-top:6px;">Surco vivo y profundidad variable</h3>
+              <p style="margin:0; font-size:14.5px; color:var(--mb-text-secondary);">
+                Cada línea incisa con buril de acero muestra ligeras variaciones de presión y profundidad orgánica. Al tacto se siente el relieve fino o el fondo rebanado en alto contraste, nunca un estampado plano ni pintura plástica homogénea.
+              </p>
+            </div>
+          </article>
+          <article class="chamfer-shadow">
+            <div class="chamfer-box elevated">
+              <span class="mono-code" style="color:var(--mb-status-err);">ALERTA DE COPIA · PRODUCCIÓN EN SERIE</span>
+              <h3 class="sub-title" style="margin-top:6px;">Láser repetitivo o calcomanía barnizada</h3>
+              <p style="margin:0; font-size:14.5px; color:var(--mb-text-secondary);">
+                Las imitaciones industriales graban diseños idénticos con láser o serigrafía sobre moldes o maderas barnizadas. Carecen de variación narrativa continua, sombreado con rama de quinual o firma de taller familiar.
+              </p>
+            </div>
+          </article>
+          <article class="chamfer-shadow">
+            <div class="chamfer-box elevated">
+              <span class="mono-code" style="color:var(--mb-status-ok);">SEÑAL 02 · CRÉDITO Y TRAZABILIDAD</span>
+              <h3 class="sub-title" style="margin-top:6px;">Nombre de maestra, maestro o comunidad</h3>
+              <p style="margin:0; font-size:14.5px; color:var(--mb-text-secondary);">
+                Preguntar quién buriló la pieza y de qué localidad proviene (Cochas Chico, Cochas Grande, Mórrope o Huanta) dignifica a la persona creadora y fortalece redes oficiales como Ruraq Maki y casas-museo familiares.
+              </p>
+            </div>
+          </article>
+          <article class="chamfer-shadow">
+            <div class="chamfer-box elevated">
+              <span class="mono-code" style="color:var(--mb-status-ok);">SEÑAL 03 · TIEMPO REAL DEL OFICIO</span>
+              <h3 class="sub-title" style="margin-top:6px;">Días o semanas de lectura circular</h3>
+              <p style="margin:0; font-size:14.5px; color:var(--mb-text-secondary);">
+                Un mate de finas escenas milimétricas demanda entre semanas y varios meses desde el curado de la calabaza hasta el bruñido final. Pagar un precio justo sin regateo abusivo sostiene la transmisión a nuevas generaciones.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Quiz + Kit de Mensajes -->
+        <div class="grid-asymmetric">
+          <div class="chamfer-shadow">
+            <div id="quizContainer" class="chamfer-box elevated">
+              <span class="mono-code">TRIVIA INTERACTIVA · RECONOCE EL OFICIO</span>
+              <h3 class="sub-title" style="margin-top:6px;">¿Cuánto conoces sobre los Mates Burilados?</h3>
+              <div class="quiz-progress-track" aria-hidden="true">
+                <div id="quizProgressBar" class="quiz-progress-fill" style="width:20%;"></div>
+              </div>
+              <div id="quizQuestionMeta" class="mono-code" style="color:var(--mb-text-muted);">PREGUNTA 1 DE 5</div>
+              <p id="quizQuestionText" style="font-family:var(--mb-font-display); font-size:1.45rem; font-weight:700; margin:8px 0 0 0;"></p>
+              <div id="quizOptions" class="quiz-options-grid"></div>
+              <div id="quizFeedback" style="margin-top:14px; font-size:14px; color:var(--mb-text-secondary);"></div>
+              <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+                <button type="button" id="quizNextBtn" class="mb-btn-bisel mb-btn-sm" hidden>Siguiente pregunta →</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="chamfer-shadow">
+            <div class="chamfer-box">
+              <span class="mono-code">KIT DE DIFUSIÓN RESPONSABLE</span>
+              <h3 class="sub-title" style="margin-top:6px;">Mensajes listos para compartir</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0 0 14px 0;">
+                Copia textos verificados para redes sociales o material educativo citando siempre la técnica y su territorio.
+              </p>
+
+              <div style="display:grid; gap:12px;">
+                <article style="padding:14px; background:var(--mb-bg-elevated); clip-path:var(--mb-cut-btn);">
+                  <div class="mono-code" style="margin-bottom:4px;">MENSAJE 01 · ANTIGÜEDAD Y MEMORIA</div>
+                  <p style="font-size:13.5px; margin:0 0 10px 0;">«Antes que la cerámica en los Andes, la calabaza burilada ya contaba historias: más de 3,500 años de arte vivo en el Perú. Valoremos el trabajo a pulso de nuestros maestros buriladores.»</p>
+                  <button type="button" class="mb-btn-surco mb-btn-sm copy-msg-btn" data-msg="Antes que la cerámica en los Andes, la calabaza burilada ya contaba historias: más de 3,500 años de arte vivo en el Perú. Valoremos el trabajo a pulso de nuestros maestros buriladores. #MatesBurilados #PatrimonioDelPerú">Copiar mensaje</button>
+                </article>
+
+                <article style="padding:14px; background:var(--mb-bg-elevated); clip-path:var(--mb-cut-btn);">
+                  <div class="mono-code" style="margin-bottom:4px;">MENSAJE 02 · COMPRA CONSCIENTE</div>
+                  <p style="font-size:13.5px; margin:0 0 10px 0;">«Cada trazo en un mate burilado de Cochas, Mórrope o Ayacucho toma días de dedicación sin molde ni máquina. Pregunta por el nombre del taller y paga un precio justo.»</p>
+                  <button type="button" class="mb-btn-surco mb-btn-sm copy-msg-btn" data-msg="Cada trazo en un mate burilado de Cochas, Mórrope o Ayacucho toma días de dedicación sin molde ni máquina. Pregunta por el nombre del taller y paga un precio justo. #MatesBurilados #RuraqMaki">Copiar mensaje</button>
+                </article>
+
+                <article style="padding:14px; background:var(--mb-bg-elevated); clip-path:var(--mb-cut-btn);">
+                  <div class="mono-code" style="margin-bottom:4px;">MENSAJE 03 · CRÉDITO OBLIGATORIO</div>
+                  <p style="font-size:13.5px; margin:0 0 10px 0;">«Difundir cultura también es citar a quien la crea y a quien la documenta. Consulta nuestra biblioteca con créditos verificados de fotógrafos, talleres y museos.»</p>
+                  <button type="button" class="mb-btn-surco mb-btn-sm copy-msg-btn" data-msg="Difundir cultura también es citar a quien la crea y a quien la documenta. Explora el archivo documental de Mates Burilados con créditos completos de maestros, fotógrafos e instituciones.">Copiar mensaje</button>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="faja-frieze-strip" aria-hidden="true">
+      <img src="assets/textures/04_friso_tallado.webp" alt="" />
+    </div>
+
+    <!-- FAJA VIII — Créditos, Licencias y Colofón -->
+    <section id="creditos" class="faja-section reveal-faja">
+      <div class="container">
+        <span class="faja-eyebrow">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
+          FAJA VIII · ÉTICA DE ATRIBUCIÓN Y REPOSITORIO ABIERTO
+        </span>
+        <h2 class="faja-title">Créditos, licencias y <em>fuentes documentales</em></h2>
+        <p class="lead">
+          Toda fotografía, grabación y publicación integrada en esta web mantiene su código de inventario original del Índice Maestro y respeta estrictamente los términos de su autoría.
+        </p>
+
+        <div class="chamfer-shadow" style="margin-bottom:28px;">
+          <div class="chamfer-box elevated" style="overflow-x:auto;">
+            <table class="mb-table" aria-label="Resumen de licencias y atribución del repositorio">
+              <thead>
+                <tr>
+                  <th>Tipo de Licencia</th>
+                  <th>Cobertura en el Archivo</th>
+                  <th>Regla de Atribución Obligatoria</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>CC0 / Dominio Público</strong></td>
+                  <td>13 fotografías (The Met, De Young Museum, obras de MapacheVioleta y Nayda Mena)</td>
+                  <td>Indicar siempre la colección o autor documental, título de la obra y código <code>FOT-XX</code> por respeto cultural.</td>
+                </tr>
+                <tr>
+                  <td><strong>CC BY / CC BY-SA (2.0, 3.0, 4.0)</strong></td>
+                  <td>42 fotografías (Guillermo Carlos Gómez, H.dav.are, Veronica Leon, Candy Sotomayor, Ximena Prialé Córdova, Bztello, UE en Perú, etc.)</td>
+                  <td>Citar al fotógrafo y al maestro portador tal como consta en la ficha; mantener la misma licencia al redistribuir obras derivadas.</td>
+                </tr>
+                <tr>
+                  <td><strong>CC BY-NC / NC-SA / NC-ND</strong></td>
+                  <td>5 fotografías (MINCETUR, Shawn Harquail, José Antonio Galloso, Francesco Pesciarelli, Reva G)</td>
+                  <td>Uso estrictamente educativo, cultural y de campaña sin fines comerciales, manteniendo la atribución íntegra.</td>
+                </tr>
+                <tr>
+                  <td><strong>Archivos Oficiales y Museos</strong></td>
+                  <td>12 fotografías (Ministerio de Cultura / Ruraq Maki Gob.pe, MALI, ALQA Galería, Centro Cultural Inca Garcilaso MRE) + 4 PDFs + 14 Modelos 3D</td>
+                  <td>Uso informativo, académico y de difusión patrimonial enlazando a la entidad editora original.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="chamfer-shadow">
+            <div class="chamfer-box">
+              <span class="mono-code">FOTÓGRAFOS, INSTITUCIONES Y MAESTROS CITADOS</span>
+              <h3 class="sub-title" style="margin-top:6px;">Reconocimiento a quienes documentan</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Agradecemos el registro documental de <strong>Guillermo Carlos Gómez</strong>, <strong>H.dav.are</strong>, <strong>MapacheVioleta</strong>, <strong>Veronica Leon</strong>, <strong>Candy Sotomayor</strong>, <strong>Ximena Prialé Córdova</strong>, <strong>Bztello</strong>, <strong>Miguel Alan Córdova Silva</strong>, <strong>Miguel Vera León</strong>, <strong>Nayda Mena</strong>, <strong>Fukuda Tokuji (JIRCAS)</strong>, <strong>Shawn Harquail</strong>, <strong>José Antonio Galloso</strong>, <strong>Francesco Pesciarelli</strong>, <strong>Reva G</strong>, <strong>Juan Pablo Murrugarra</strong>, <strong>UE en Perú</strong>, <strong>MINCETUR</strong>, <strong>Ministerio de Cultura del Perú (Ruraq Maki)</strong>, <strong>The Metropolitan Museum of Art</strong>, <strong>De Young Museum</strong>, <strong>MALI</strong> y <strong>ALQA Galería</strong>, así como a las familias portadoras <strong>Poma</strong>, <strong>Veli</strong>, <strong>Sanabria-Núñez</strong>, <strong>Medina</strong>, <strong>Seguil</strong>, <strong>Alfaro</strong> y <strong>Osores</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="chamfer-shadow">
+            <div class="chamfer-box">
+              <span class="mono-code">DOCUMENTACIÓN DEL PROYECTO</span>
+              <h3 class="sub-title" style="margin-top:6px;">Enlaces del Repositorio y Manual</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0 0 14px 0;">
+                Consulta las fuentes maestras privadas en Google Workspace para verificar cada ficha, fotografía en máxima resolución e identidad visual.
+              </p>
+              <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                <a id="linkSheetMaestro" href="https://docs.google.com/spreadsheets/d/1xw4J-OF2rCIwM4aCkgl3fyVivMtcjnZvgjocg3fKigQ/edit" target="_blank" rel="noopener noreferrer" class="mb-btn-bisel mb-btn-sm">Índice Maestro (Sheets) ↗</a>
+                <a id="linkDriveRoot" href="https://drive.google.com/drive/folders/1_AJ3x7MdBSkX0jiwR2VuX97NYJMFy4nC" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Repositorio Drive ↗</a>
+                <a id="linkManualDoc" href="https://docs.google.com/document/d/1_ENGaWweaAExZ9zYH6DQcZJgxb3lZvN25t0V7q4XW9A/edit" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Manual de Identidad ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
+      <div>
+        <span style="font-family:var(--mb-font-display); font-size:1.5rem; font-weight:700;">Mates <em style="font-style:italic; color:var(--mb-accent);">Burilados</em></span>
+        <div style="font-size:13px; color:var(--mb-text-secondary);">Campaña de concienciación cultural • Ciencias de la Comunicación — Perú</div>
+      </div>
+      <div class="mono-code" style="color:var(--mb-text-muted);">
+        129 RECURSOS VERIFICADOS · IDENTIDAD VISUAL V2.0
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Biselado (Desktop) / Bottom Sheet Móvil -->
+  <div id="detailBackdrop" class="detail-backdrop" aria-hidden="true">
+    <div id="detailSheet" class="detail-sheet" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:16px;">
+        <span id="lightboxCode" class="mono-code">FOT-01 · FICHA DOCUMENTAL</span>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button type="button" id="lightboxZoomBtn" class="mb-btn-surco mb-btn-sm" aria-pressed="false">Ampliar 2×</button>
+          <button type="button" id="closeSheetBtn" class="mb-btn-surco mb-btn-sm">Cerrar (Esc)</button>
+        </div>
+      </div>
+
+      <div class="lightbox-body">
+        <div id="lightboxStage" class="lightbox-stage">
+          <img id="lightboxImg" src="assets/photos/FOT-05.webp" alt="Vista ampliada de pieza" />
+        </div>
+
+        <div>
+          <h3 id="lightboxTitle" class="sub-title">Título de la pieza</h3>
+          <p id="lightboxDesc" style="font-size:14.5px; color:var(--mb-text-secondary); margin:0 0 14px 0;"></p>
+
+          <div id="lightboxCredit" style="padding:14px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13px; display:grid; gap:6px;">
+            <div><strong>Atribución:</strong> <span id="lightboxAuthorLine"></span></div>
+            <div><strong>Región / Maestro:</strong> <span id="lightboxRegionLine"></span></div>
+            <div><strong>Resolución original:</strong> <span id="lightboxDims"></span> • <strong>Eje:</strong> <span id="lightboxAxis"></span></div>
+          </div>
+
+          <div class="lightbox-actions">
+            <button type="button" id="copyCitationBtn" class="mb-btn-bisel mb-btn-sm">Copiar cita académica</button>
+            <a id="lightboxDriveLink" href="#" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Original en Drive ↗</a>
+            <a id="lightboxSourceLink" href="#" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Fuente original ↗</a>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; margin-top:16px; padding-top:12px; border-top:1px solid var(--mb-border);">
+            <button type="button" id="lightboxPrevBtn" class="mb-btn-surco mb-btn-sm">← Pieza anterior</button>
+            <button type="button" id="lightboxNextBtn" class="mb-btn-surco mb-btn-sm">Pieza siguiente →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barra Curva de Horizonte Móvil (solo <= 768px) -->
+  <nav id="mobileHorizonNav" class="mobile-horizon-dock" aria-label="Navegación rápida móvil">
+    <a href="#rueda" class="mobile-dock-link" data-nav-target="rueda">
+      <svg width="20" height="20" aria-hidden="true"><use href="#ico-buril" /></svg>
+      <span>Crónica</span>
+    </a>
+    <a href="#biblioteca" class="mobile-dock-link" data-nav-target="biblioteca">
+      <svg width="20" height="20" aria-hidden="true"><use href="#ico-superficie" /></svg>
+      <span>Biblioteca</span>
+    </a>
+    <div class="mobile-dock-center">
+      <button type="button" id="mobileTapaBtn" class="mb-btn-tapa" aria-label="Abrir Índice de Fajas desde Tapa Estrellada">
+        <svg width="24" height="24" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
+      </button>
+    </div>
+    <a href="#audiovisual" class="mobile-dock-link" data-nav-target="audiovisual">
+      <svg width="20" height="20" aria-hidden="true"><use href="#ico-video" /></svg>
+      <span>Videos</span>
+    </a>
+    <a href="#concienciacion" class="mobile-dock-link" data-nav-target="concienciacion">
+      <svg width="20" height="20" aria-hidden="true"><use href="#ico-guia" /></svg>
+      <span>Guía</span>
+    </a>
+  </nav>
+
+  <!-- Notificación Discreta -->
+  <div id="mbToast" class="mb-toast" role="status" aria-live="polite"></div>
+
+  <script src="scripts/catalog-data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
