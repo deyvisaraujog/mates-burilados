@@ -1,8 +1,9 @@
 /* ==========================================================================
-   Mates Burilados — Lógica Interactiva Principal
-   Gestiona superficie dual, Rueda 360°, comparador de 4 técnicas, biblioteca
-   curada de 72 fotografías con lightbox, maestros, mapa territorial,
-   videoteca/3D/PDFs (57 recursos), trivia de concienciación y dock móvil.
+   Mates Burilados de Cochas — Lógica Interactiva Principal
+   Gestiona superficie dual, Rueda 360° de Cochas, comparador de 4 técnicas,
+   biblioteca curada de 58 fotografías de Cochas con lightbox, maestros, mapa
+   territorial de Cochas Chico y Cochas Grande, videoteca/3D/PDFs (37 recursos)
+   y trivia de concienciación.
    ========================================================================== */
 
 (function () {
@@ -225,44 +226,44 @@
   }
 
   // =========================================================================
-  // 3. Rueda de Tapa 360° (Faja II)
+  // 3. Rueda de Tapa 360° de Cochas (Faja II)
   // =========================================================================
   const WHEEL_STATIONS = [
     {
-      photoId: "FOT-62",
-      tag: "ESTACIÓN 01 · FOT-62 · PATRIMONIO PREHISPÁNICO",
-      title: "Raíz milenaria de la calabaza incisa",
-      text: "Las primeras vasijas grabadas en Lagenaria siceraria anteceden incluso a la cerámica en el valle de Chicama. Esta pieza prehispánica de la costa peruana demuestra cómo el trazo geométrico sobre corteza vegetal inauguró una tradición visual ininterrumpida."
+      photoId: "FOT-03",
+      tag: "ESTACIÓN 01 · FOT-03 · PARQUE DE LOS MATES (COCHAS CHICO)",
+      title: "Comunidad portadora de Cochas Chico",
+      text: "En Cochas Chico, cerca del 80% de la población domina el burilado. Maestras, maestros y jóvenes se reúnen frente al arco emblemático del Parque Turístico Artesanal para transmitir la herencia familiar y defender su denominación de origen."
     },
     {
-      photoId: "FOT-38",
-      tag: "Estación 02 · FOT-38 · Trazo sobre Calabaza",
+      photoId: "FOT-37",
+      tag: "Estación 02 · FOT-37 · Taller Sanabria-Núñez de Cochas",
       title: "Incisión directa sin boceto borrable",
-      text: "El maestro burilador sostiene el mate sobre un cojín o las rodillas y empuja el buril de acero abriendo surcos continuos. Cada trazo exige control total de la muñeca, pues en la calabaza seca no existe borrador."
+      text: "El maestro de Cochas sostiene la calabaza curada sobre las rodillas y empuja el buril de acero abriendo surcos continuos. Cada trazo exige pulso firme de muñeca, pues en la corteza seca no existe borrador."
     },
     {
-      photoId: "FOT-41",
-      tag: "ESTACIÓN 03 · FOT-41 · CALENDARIO AGRÍCOLA",
+      photoId: "FOT-39",
+      tag: "ESTACIÓN 03 · FOT-39 · CALENDARIO AGRÍCOLA (COCHAS GRANDE)",
       title: "Lectura mensual de siembra y cosecha",
-      text: "En manos de la maestra Irma Poma Canchumani, el cuerpo globular del mate se convierte en un almanaque comunal: cada banda narra las faenas agrícolas entre junio y octubre con texto e ilustración burilada."
+      text: "En manos de la maestra Irma Luz Poma Canchumani de Cochas Grande, el cuerpo globular del mate se convierte en almanaque comunal: cada banda narra las faenas agrícolas entre junio y octubre con texto e ilustración burilada."
     },
     {
-      photoId: "FOT-72",
-      tag: "ESTACIÓN 04 · FOT-72 · SINCRETISMO Y FIESTA",
-      title: "Rito del patrón Santiago en policromía",
-      text: "Las festividades patronales andinas cobran relieve mediante capas de teñido y raspado selectivo. Esta pieza documentada por Juan Pablo Murrugarra para el Centro Cultural Inca Garcilaso encarna la fiesta wanka."
+      photoId: "FOT-42",
+      tag: "ESTACIÓN 04 · FOT-42 · PIROGRABADO AL QUINUAL (COCHAS GRANDE)",
+      title: "Sombreado con tizón en pieza «TATAY»",
+      text: "Con ramas encendidas de quinual (Polylepis), la artista de Cochas Grande tuesta suavemente las áreas talladas creando gradaciones sepias y ámbar que dotan de volumen a rostros, vestimentas y paisajes."
     },
     {
-      photoId: "FOT-44",
-      tag: "ESTACIÓN 05 · FOT-44 · FUEGO Y DEVOCIÓN",
-      title: "Sombreado al fuego en pieza «TATAY»",
-      text: "Con ramas encendidas de quinual u hojas secas, la artista tuesta suavemente las áreas talladas creando gradaciones sepias que dotan de volumen tridimensional a rostros, vestimentas y paisajes."
+      photoId: "FOT-51",
+      tag: "ESTACIÓN 05 · FOT-51 · ESTILO PRIMAVERA (COCHAS CHICO)",
+      title: "Teñido vibrante y raspado en alto contraste",
+      text: "Característico de talleres contemporáneos de Cochas Chico y Cochas Grande: el mate se tiñe en baño caliente y vuelve a abrirse al buril para revelar líneas claras y motivos florales sobre colores intensos."
     },
     {
-      photoId: "FOT-70",
-      tag: "ESTACIÓN 06 · FOT-70 · MEMORIA VIVA DEL MANTARO",
-      title: "Épica histórica en Fondo Negro",
-      text: "En el estilo clásico de Cochas Grande, las micro-escenas destacan en tono marfil contra un manto negro saturado con hollín de ichu y aceite, preservando crónicas históricas para museos y colecciones."
+      photoId: "FOT-53",
+      tag: "ESTACIÓN 06 · FOT-53 · FONDO NEGRO DE COCHAS GRANDE",
+      title: "Crónica en Fondo Negro «Historia Andina»",
+      text: "En el estilo clásico de fondo negro de Cochas Grande, las micro-escenas resaltan en tono marfil contra un manto saturado con ceniza y hollín de ichu bruñido con aceite de linaza."
     }
   ];
 
@@ -337,9 +338,9 @@
   // =========================================================================
   const TECHNIQUES = {
     corteza: {
-      meta: "TÉCNICA 01 · CALABAZA CURADA AL SOL",
+      meta: "TÉCNICA 01 · CALABAZA CLASIFICADA EN COCHAS",
       title: "Corteza Natural (Lagenaria siceraria)",
-      desc: "Cosechada en la costa norte y valles cálidos, la calabaza se limpia y seca al sol entre seis meses y un año hasta endurecer sus fibras leñosas sin perder ligereza ni calidez ocre.",
+      desc: "Los artesanos de Cochas seleccionan calabazas curadas al sol según grosor, forma natural y veta de la piel, definiendo desde el inicio qué técnica e historia cobrará vida en cada fruto.",
       texture: "assets/textures/01_corteza_natural.webp",
       photoId: "FOT-25",
       swatches: [
@@ -349,11 +350,11 @@
       ]
     },
     quinual: {
-      meta: "TÉCNICA 02 · FUEGO Y SOMBREADO ORGÁNICO",
+      meta: "TÉCNICA 02 · FUEGO Y SOMBREADO ORGÁNICO EN COCHAS",
       title: "Pirograbado con Tizón de Quinual",
-      desc: "Después de incidir las escenas, el burilador sopla sobre una brasa de madera de quinual (Polylepis) o penca seca para tostar zonas concretas desde el ámbar claro hasta el marrón profundo.",
+      desc: "Después de incidir las escenas con el buril, el artesano de Cochas sopla sobre una brasa de madera de quinual (Polylepis racemosa) para tostar zonas concretas desde el ámbar claro hasta el marrón profundo.",
       texture: "assets/textures/03_pirograbado_quinual.webp",
-      photoId: "FOT-48",
+      photoId: "FOT-45",
       swatches: [
         { name: "Brasa de Quinual", hex: "#A93F18", fg: "#F6EFE2" },
         { name: "Ocre Mineral", hex: "#82550A", fg: "#F6EFE2" },
@@ -361,11 +362,11 @@
       ]
     },
     negro: {
-      meta: "TÉCNICA 03 · CONTRASTE POR CENIZA E ICHU",
+      meta: "TÉCNICA 03 · CONTRASTE POR CENIZA DE ICHU Y ACEITE",
       title: "Fondo Negro con Ceniza de Ichu",
-      desc: "El fondo desbastado se impregna con hollín de ichu quemado mezclado con aceite vegetal, luego la superficie se frota y pule para que los trazos finos brillen en marfil puro sobre negro profundo.",
+      desc: "El fondo desbastado con fondeador se impregna con hollín de ichu mezclado con aceite de linaza; luego se limpia y pule para que los trazos finos resalten en marfil puro sobre negro profundo.",
       texture: "assets/textures/02_fondo_negro.webp",
-      photoId: "FOT-54",
+      photoId: "FOT-48",
       swatches: [
         { name: "Fondo Negro Ichu", hex: "#110D0A", fg: "#F4EBDC" },
         { name: "Marfil de Buril", hex: "#F4EBDC", fg: "#110D0A" },
@@ -373,11 +374,11 @@
       ]
     },
     primavera: {
-      meta: "TÉCNICA 04 · TEÑIDO BOTÁNICO Y RASPADO",
+      meta: "TÉCNICA 04 · TEÑIDO Y RASPADO DE COCHAS",
       title: "Estilo Primavera Policromado",
-      desc: "El mate se sumerge en baños calientes de tintes vivos —cochinilla, añil y tonos florales— y luego el buril vuelve a abrir líneas nítidas que revelan la corteza clara bajo el color.",
+      desc: "Innovación característica de Cochas Chico y Cochas Grande: el mate se tiñe en baño caliente y luego el buril vuelve a abrir líneas nítidas que revelan la corteza clara bajo el color.",
       texture: "assets/textures/05_tinte_primavera.webp",
-      photoId: "FOT-45",
+      photoId: "FOT-43",
       swatches: [
         { name: "Carmín Cochinilla", hex: "#872130", fg: "#F6EFE2" },
         { name: "Hoja de Lagenaria", hex: "#27533A", fg: "#F6EFE2" },
@@ -485,7 +486,7 @@
   selectTechnique("corteza");
 
   // =========================================================================
-  // 5. Biblioteca Visual Curada (72 Fotos Filtrables + Lightbox Biselado)
+  // 5. Biblioteca Visual Curada de Cochas (58 Fotos + Lightbox Biselado)
   // =========================================================================
   const catalogSearch = document.getElementById("catalogSearch");
   const catalogLicenseSelect = document.getElementById("catalogLicenseSelect");
@@ -496,7 +497,7 @@
   const loadMoreBtn = document.getElementById("loadMoreBtn");
   const showAllBtn = document.getElementById("showAllBtn");
 
-  // Orden intercalado equilibrado para vista inicial "Todas" (retratos, obras, proceso, museos)
+  // Orden intercalado equilibrado para vista inicial "Todas"
   function buildInterleavedOrder(list) {
     const buckets = { "01": [], "03": [], "02": [], "04": [] };
     list.forEach(function (p) {
@@ -558,7 +559,7 @@
 
     if (catalogCountLabel) {
       catalogCountLabel.textContent =
-        "Mostrando " + visibleCount + " de " + total + " fotografías (de " + DATA.photos.length + " curadas)";
+        "Mostrando " + visibleCount + " de " + total + " fotografías (de " + DATA.photos.length + " de Cochas)";
     }
 
     if (!items.length) {
@@ -566,13 +567,16 @@
         '<div class="chamfer-box elevated" style="grid-column: 1 / -1;">' +
         '<span class="mono-code">SIN COINCIDENCIAS</span>' +
         '<h3 class="sub-title" style="margin-top:6px;">No encontramos fotografías con esos criterios</h3>' +
-        '<p style="margin:0 0 12px 0; color:var(--mb-text-secondary);">Prueba buscando otro apellido o pulsa «Restablecer» para volver al archivo completo de 72 fotografías.</p>' +
+        '<p style="margin:0 0 12px 0; color:var(--mb-text-secondary);">Prueba buscando otro apellido de Cochas o pulsa «Restablecer» para volver al archivo completo de ' +
+        DATA.photos.length +
+        ' fotografías.</p>' +
         "</div>";
     } else {
       catalogGrid.innerHTML = items
         .map(function (p) {
           const frameClass = p.isPortraitFrame ? "gourd" : "bevel";
           const licText = getLicenseLabelShort(p.licenseGroup);
+          const catChipText = p.categoryKey === "04" ? "Casas-Museo y Patrimonio" : p.categoryLabel;
           return (
             '<article class="photo-plate" data-photo-id="' +
             escapeHtml(p.id) +
@@ -596,7 +600,7 @@
             '<span class="mono-code">' +
             escapeHtml(p.id) +
             " · " +
-            escapeHtml(p.categoryLabel) +
+            escapeHtml(catChipText) +
             "</span>" +
             '<span class="lic-pill ' +
             escapeHtml(p.licenseGroup) +
@@ -759,13 +763,14 @@
       lightboxImg.src = photo.src;
       lightboxImg.alt = photo.title;
     }
-    if (lightboxCode) lightboxCode.textContent = photo.id + " · " + photo.categoryLabel;
+    const catLbl = photo.categoryKey === "04" ? "Casas-Museo y Patrimonio" : photo.categoryLabel;
+    if (lightboxCode) lightboxCode.textContent = photo.id + " · " + catLbl;
     if (lightboxTitle) lightboxTitle.textContent = photo.title;
     if (lightboxDesc) {
       lightboxDesc.textContent =
         "Registro perteneciente a la categoría «" +
-        photo.categoryLabel +
-        "» del Índice Maestro de concienciación sobre Mates Burilados.";
+        catLbl +
+        "» del Índice Maestro exclusivo de Mates Burilados de Cochas.";
     }
     if (lightboxAuthorLine) {
       lightboxAuthorLine.textContent = photo.author + " • " + photo.institution + " • " + photo.license;
@@ -849,7 +854,7 @@
         p.institution +
         " (" +
         p.license +
-        "). Región/Maestro: " +
+        "). Localidad/Maestro: " +
         p.regionMaster +
         ". Fuente: " +
         (p.sourceUrl || p.driveUrl);
@@ -872,7 +877,7 @@
   });
 
   // =========================================================================
-  // 6. Maestros Portadores y Mapa de Territorios (Faja V)
+  // 6. Maestros Portadores y Mapa Exclusivo de Cochas (Faja V)
   // =========================================================================
   document.querySelectorAll(".master-filter-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {
@@ -894,20 +899,20 @@
   });
 
   const TERRITORIES = {
-    junin: {
-      subtitle: "TERRITORIO 01 · SIERRA CENTRAL",
-      title: "Valle del Mantaro — Cochas Chico y Cochas Grande (Junín)",
-      desc: "Epicentro contemporáneo declarado Patrimonio Cultural de la Nación en 2013. Destaca por sus franjas narrativas diminutas, sombreado con ramas de quinual, técnica de fondo negro con ceniza de ichu y policromía Primavera.",
-      technique: "Pirograbado al quinual, Fondo Negro de Ichu y Estilo Primavera",
-      motifs: "Calendario agrícola, festividades de Santiago, pastoreo y memoria histórica",
-      count: "54 fotografías documentales y 18 videos en el archivo",
-      btnLabel: "Explorar 54 registros de Junín en Biblioteca",
+    "cochas-chico": {
+      subtitle: "NODO 01 · CENTRO POBLADO COCHAS CHICO",
+      title: "Cochas Chico — Parque de los Mates Burilados",
+      desc: "Corazón artesanal del distrito de El Tambo donde cerca del 80% de la población conoce el oficio del burilado. Su parque turístico artesanal reúne arcos escultóricos, demostraciones en vivo y venta directa de piezas únicas.",
+      technique: "Pirograbado huanca, Estilo Primavera, Fondo Negro y Teñido",
+      motifs: "Familia Veli, Taller Sanabria-Núñez, Osores Núñez, Sumaq Wayta y Clotilde Núñez",
+      count: "27 fotografías y 7 documentales verificados de Cochas Chico",
+      btnLabel: "Explorar 27 fotos de Cochas Chico",
       action: function () {
         catalogState.cat = "all";
         catalogState.license = "all";
-        catalogState.query = "Junín";
-        catalogState.limit = 24;
-        if (catalogSearch) catalogSearch.value = "Junín";
+        catalogState.query = "Cochas Chico";
+        catalogState.limit = 30;
+        if (catalogSearch) catalogSearch.value = "Cochas Chico";
         catalogCatChipBtns.forEach(function (b) {
           b.classList.toggle("active", b.dataset.cat === "all");
         });
@@ -915,58 +920,65 @@
         document.getElementById("biblioteca").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
       }
     },
-    lambayeque: {
-      subtitle: "TERRITORIO 02 · COSTA NORTE ANCESTRAL",
-      title: "Mórrope — Tradición Muchik y Lagenaria (Lambayeque)",
-      desc: "En la costa norte pervive el vínculo milenario entre el cultivo de la calabaza y el grabado inspirado en iconografía Mochica y Lambayeque, documentado académicamente por la Universidad Señor de Sipán y CITE Sipán.",
-      technique: "Incisión de trazo ancho, contraste botánico y uso ritual/utilitario",
-      motifs: "Deidades costeñas, olas marinas, fauna mochica y escenas rurales",
-      count: "Documental VID-15 (Cátedra Sipán) + Manual CITE Sipán PDF-03",
-      btnLabel: "Ver documental de Mórrope y archivos regionales",
+    "casas-museo": {
+      subtitle: "NODO 02 · CASAS-MUSEO Y TALLERES FAMILIARES",
+      title: "Casas-Museo y Talleres Vivos de Cochas",
+      desc: "Las familias buriladoras convierten sus propios hogares en espacios de exposición, archivo histórico y enseñanza práctica directa, permitiendo ver herramientas de acero, calabazas vírgenes y piezas de colección.",
+      technique: "Incisión de alta filigrana, ceniza de ichu, aceite de linaza y quemado en brasa",
+      motifs: "Casa-Museo Pedro Veli Alfaro y Lidia Veli, Taller Osores Núñez, Sumaq Wayta",
+      count: "19 fotografías de la Familia Veli + 7 registros de casas-museo",
+      btnLabel: "Explorar Casa-Museo y Familia Veli (19)",
       action: function () {
-        selectAvTab("videos");
-        selectVideoGroup("regiones");
-        document.getElementById("audiovisual").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
-      }
-    },
-    piura: {
-      subtitle: "TERRITORIO 03 · COSTA EXTREMO NORTE",
-      title: "Catacaos — Chicha y Burilado Utilizado (Piura)",
-      desc: "Las calabazas talladas acompañan la vida cotidiana norteña convertidas en potos, cojuditos y vasijas para servir chicha de jora, manteniendo viva la enseñanza de maestros como Juan Ramos.",
-      technique: "Grabado utilitario de incisión limpia sobre calabaza madura",
-      motifs: "Motivos geométricos norteños, fauna costera y costumbres campesinas",
-      count: "Reportaje VID-16 (Enlace Nacional · Maestro Juan Ramos)",
-      btnLabel: "Ver reportaje de Catacaos en Videoteca",
-      action: function () {
-        selectAvTab("videos");
-        selectVideoGroup("regiones");
-        document.getElementById("audiovisual").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
-      }
-    },
-    lima: {
-      subtitle: "TERRITORIO 04 · FERIAS NACIONALES Y ARCHIVOS GLOBALES",
-      title: "Lima y Museos del Mundo — Custodia Patrimonial",
-      desc: "Desde Ruraq Maki del Ministerio de Cultura y el Museo Central (MUCEN) hasta The Met (Nueva York), De Young Museum (San Francisco), LACMA y Universidad de Bonn, los mates burilados peruanos dialogan con audiencias globales.",
-      technique: "Piezas prehispánicas incisas (Huaca Prieta/Costa) y obras maestras contemporáneas",
-      motifs: "Iconografía prehispánica, cronistas modernos y piezas de exhibición 3D",
-      count: "11 fotografías museográficas, 14 modelos 3D y 13 exposiciones",
-      btnLabel: "Explorar Museos y Patrimonio (11) en Biblioteca",
-      action: function () {
-        catalogState.cat = "04";
+        catalogState.cat = "all";
         catalogState.license = "all";
-        catalogState.query = "";
-        catalogState.limit = 12;
-        if (catalogSearch) catalogSearch.value = "";
+        catalogState.query = "Veli";
+        catalogState.limit = 24;
+        if (catalogSearch) catalogSearch.value = "Veli";
         catalogCatChipBtns.forEach(function (b) {
-          b.classList.toggle("active", b.dataset.cat === "04");
+          b.classList.toggle("active", b.dataset.cat === "all");
         });
         applyCatalogFilters();
         document.getElementById("biblioteca").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
       }
+    },
+    "cochas-grande": {
+      subtitle: "NODO 03 · CENTRO POBLADO COCHAS GRANDE",
+      title: "Cochas Grande — Cuna de Grandes Linajes (3,300 m s. n. m.)",
+      desc: "Localidad emblemática en las alturas de El Tambo reconocida desde inicios del siglo XX como cuna de pioneros como Apolonia Dorregaray Veli e Irma Luz Poma Canchumani, célebre por sus crónicas en fondo negro y calendarios agrícolas.",
+      technique: "Fondo Negro con hollín de ichu, Pirograbado al quinual y Narrativa en espiral",
+      motifs: "Irma Luz Poma Canchumani, Apolonia Dorregaray, Sixto Seguil, Medina y Alfaro Núñez",
+      count: "28 fotografías documentales + modelos 3D de Cochas Grande",
+      btnLabel: "Explorar 28 fotos de Cochas Grande",
+      action: function () {
+        catalogState.cat = "all";
+        catalogState.license = "all";
+        catalogState.query = "Cochas Grande";
+        catalogState.limit = 30;
+        if (catalogSearch) catalogSearch.value = "Cochas Grande";
+        catalogCatChipBtns.forEach(function (b) {
+          b.classList.toggle("active", b.dataset.cat === "all");
+        });
+        applyCatalogFilters();
+        document.getElementById("biblioteca").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
+      }
+    },
+    "ruta-el-tambo": {
+      subtitle: "NODO 04 · ACCESO DESDE EL TAMBO / HUANCAYO",
+      title: "Circuito Artesanal a 11 km al noreste de Huancayo",
+      desc: "A unos 25 a 30 minutos desde el centro de Huancayo y El Tambo pasando por Paccha, la ruta asciende hacia Cochas Chico y Cochas Grande para fomentar la visita directa a talleres, talleres vivenciales y compra sin intermediarios.",
+      technique: "Recorridos vivenciales guiados por los propios maestras y maestros de Cochas",
+      motifs: "Parque de los Mates, miradores del valle, talleres familiares y ferias locales",
+      count: "Documentales VID-13 (Circuito Cochas) y VID-15 (Parque de Cochas Chico)",
+      btnLabel: "Ver recorridos en la Videoteca de Cochas",
+      action: function () {
+        selectAvTab("videos");
+        selectVideoGroup("documentales");
+        document.getElementById("audiovisual").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
+      }
     }
   };
 
-  let activeTerritory = "junin";
+  let activeTerritory = "cochas-chico";
   const territoryChipBtns = Array.prototype.slice.call(document.querySelectorAll("#territoryChips [data-region]"));
   const territorySvgNodes = Array.prototype.slice.call(document.querySelectorAll("#territorySvg [data-region-node]"));
   const territorySubtitle = document.getElementById("territorySubtitle");
@@ -1032,10 +1044,10 @@
     });
   }
 
-  selectTerritory("junin");
+  selectTerritory("cochas-chico");
 
   // =========================================================================
-  // 7. Hub Audiovisual, 3D y Exposiciones/PDFs (Faja VI — 57 Recursos)
+  // 7. Hub Audiovisual, 3D y Directorios/PDFs de Cochas (Faja VI — 37 Recursos)
   // =========================================================================
   const avTabBtns = Array.prototype.slice.call(document.querySelectorAll("#avTabs [data-av-tab]"));
   const avSubfilters = document.getElementById("avSubfilters");
@@ -1055,7 +1067,7 @@
         return activeVideoGroup === "all" || v.categoryGroup === activeVideoGroup;
       });
       if (avStatsLabel) {
-        avStatsLabel.textContent = "Mostrando " + items.length + " de " + DATA.videos.length + " videos curados en YouTube";
+        avStatsLabel.textContent = "Mostrando " + items.length + " de " + DATA.videos.length + " videos de Cochas en YouTube";
       }
       avGrid.innerHTML = items
         .map(function (v) {
@@ -1079,7 +1091,7 @@
             '<div style="font-size:12.5px; padding:10px 12px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); color:var(--mb-text-secondary);">' +
             "<strong>Fuente:</strong> " +
             escapeHtml(v.author) +
-            "<br><strong>Territorio / Portador:</strong> " +
+            "<br><strong>Localidad / Maestro:</strong> " +
             escapeHtml(v.territory) +
             "<br><strong>Valor de campaña:</strong> " +
             escapeHtml(v.campaignUse) +
@@ -1100,7 +1112,7 @@
     } else if (activeAvTab === "models3d") {
       if (avSubfilters) avSubfilters.style.display = "none";
       if (avStatsLabel) {
-        avStatsLabel.textContent = "Mostrando " + DATA.models3d.length + " modelos 3D interactivos en Sketchfab";
+        avStatsLabel.textContent = "Mostrando " + DATA.models3d.length + " modelos 3D de Cochas en Sketchfab";
       }
       avGrid.innerHTML = DATA.models3d
         .map(function (m) {
@@ -1147,11 +1159,11 @@
         avStatsLabel.textContent =
           "Mostrando " +
           totalExpPdf +
-          " recursos: " +
+          " recursos de Cochas: " +
           DATA.exhibitions.length +
-          " exposiciones/directorios oficiales y " +
+          " directorios/exposiciones y " +
           DATA.pdfs.length +
-          " publicaciones PDF";
+          " documentos PDF de la declaratoria 2013";
       }
       const pdfCards = DATA.pdfs
         .map(function (pdf) {
@@ -1161,7 +1173,7 @@
             '<div class="av-card-header">' +
             '<span class="mono-code">' +
             escapeHtml(pdf.id) +
-            " · PUBLICACIÓN PDF (" +
+            " · DOCUMENTO OFICIAL PDF (" +
             escapeHtml(pdf.sizeHuman) +
             ")</span>" +
             '<svg width="20" height="20" style="color:var(--mb-primavera); flex-shrink:0;" aria-hidden="true"><use href="#ico-guia" /></svg>' +
@@ -1270,58 +1282,58 @@
   renderAudiovisualGrid();
 
   // =========================================================================
-  // 8. Quiz de Concienciación (5 Preguntas) y Kit de Mensajes (Faja VII)
+  // 8. Quiz de Concienciación de Cochas (5 Preguntas) y Mensajes (Faja VII)
   // =========================================================================
   const QUIZ_QUESTIONS = [
     {
-      q: "¿Cuál es la especie botánica de la calabaza curada que da vida a los mates burilados peruanos?",
+      q: "¿Cuál es la especie botánica de la calabaza curada que burilan los maestros de Cochas?",
       options: [
         "Lagenaria siceraria (calabaza leñosa secada al sol)",
         "Cucurbita maxima (zapallo macre tierno)",
         "Cerámica esmaltada al horno industrial"
       ],
       correct: 0,
-      explain: "Correcto: los mates se burilan en frutos maduros y curados de Lagenaria siceraria, resistentes durante siglos."
+      explain: "Correcto: en Cochas se burilan frutos maduros y curados de Lagenaria siceraria, resistentes durante décadas."
     },
     {
-      q: "¿Qué sitio arqueológico de La Libertad alberga las calabazas decoradas más antiguas halladas en los Andes (~2000–1700 a.n.e.)?",
+      q: "¿En qué año declaró el Ministerio de Cultura Patrimonio Cultural de la Nación al mate burilado de Cochas Chico y Cochas Grande?",
       options: [
-        "Chan Chan",
-        "Huaca Prieta (valle de Chicama)",
-        "Caral-Supe"
+        "En 1998, mediante ordenanza distrital",
+        "En 2013, mediante Resolución Viceministerial N.° 022-2013-VMPCIC-MC",
+        "En 2024, únicamente para piezas de exportación"
       ],
       correct: 1,
-      explain: "Exacto: las excavaciones de Junius Bird en Huaca Prieta evidencian calabazas grabadas anteriores a la cerámica."
+      explain: "Exacto: el 18 de marzo de 2013 se reconoció oficialmente como Patrimonio Cultural de la Nación el arte de Cochas Chico y Cochas Grande."
     },
     {
-      q: "¿Qué insumo natural oscurece tradicionalmente los fondos en la técnica del Valle del Mantaro?",
+      q: "¿Qué insumo natural oscurece tradicionalmente los fondos en la técnica de Fondo Negro de Cochas?",
       options: [
         "Pintura acrílica sintética",
         "Barniz marino con tinta china",
-        "Ceniza y hollín de ichu frotados con aceite"
+        "Ceniza y hollín de ichu frotados con aceite de linaza"
       ],
       correct: 2,
-      explain: "Correcto: en el estilo «Fondo Negro de Ichu», el hollín de paja andina e aceite contrastan con el blanco del surco limpio."
+      explain: "Correcto: en el estilo Fondo Negro de Cochas, el hollín de ichu y aceite contrastan con el marfil del surco limpio."
     },
     {
-      q: "¿En qué orden tradicional se leen las escenas narrativas de un mate burilado?",
+      q: "¿En qué orden tradicional se leen las escenas narrativas de un mate burilado de Cochas?",
       options: [
-        "En bandas o fajas circulares desde la base hacia la tapa",
-        "En cuadrícula cartesiana de izquierda a derecha",
+        "En fajas o bandas circulares en espiral desde la base hacia la tapa",
+        "En cuadrícula plana de izquierda a derecha",
         "En un solo plano frontal sin reverso"
       ],
       correct: 0,
-      explain: "Así es: la calabaza funciona como crónica tridimensional que se gira en 360° ascendentes hasta coronar la tapa."
+      explain: "Así es: la calabaza funciona como crónica tridimensional que se gira en 360° ascendentes hasta coronar la tapa estrellada."
     },
     {
-      q: "¿Qué práctica fortalece directamente la concienciación y sostenibilidad de maestras y maestros buriladores?",
+      q: "¿Qué práctica fortalece directamente a las familias buriladoras de Cochas Chico y Cochas Grande?",
       options: [
         "Ocultar el taller para vender piezas genéricas",
-        "Citar nombre del artesano/taller, distinguir el buril manual del láser y pagar un precio justo",
-        "Regatear el valor igualándolo al plástico industrial"
+        "Citar nombre del maestro y taller de Cochas, distinguir el buril manual del láser y pagar un precio justo",
+        "Regatear el valor igualándolo a imitaciones industriales"
       ],
       correct: 1,
-      explain: "¡Exacto! Reconocer autoría, origen comunitario (Cochas, Mórrope, Huanta) y tiempo real de oficio protege este patrimonio vivo."
+      explain: "¡Exacto! Reconocer la autoría en Cochas Chico y Cochas Grande y respetar el tiempo real del oficio protege este patrimonio vivo."
     }
   ];
 
@@ -1343,13 +1355,13 @@
       if (quizQuestionMeta) quizQuestionMeta.textContent = "RESULTADO FINAL";
       if (quizQuestionText) {
         quizQuestionText.textContent =
-          "Obtuviste " + quizScore + " de " + QUIZ_QUESTIONS.length + " aciertos sobre el patrimonio del mate burilado.";
+          "Obtuviste " + quizScore + " de " + QUIZ_QUESTIONS.length + " aciertos sobre los Mates Burilados de Cochas.";
       }
       quizOptions.innerHTML = "";
       if (quizFeedback) {
         quizFeedback.innerHTML =
           '<div style="padding:14px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn);">' +
-          "<strong>Gracias por sumarte a la concienciación cultural.</strong> Ahora puedes compartir cualquier ficha de la biblioteca citando al maestro portador y fotógrafo." +
+          "<strong>Gracias por sumarte a la concienciación de Cochas.</strong> Ahora puedes compartir cualquier ficha de la biblioteca citando al maestro portador de Cochas Chico o Cochas Grande y al fotógrafo." +
           "</div>";
       }
       if (quizNextBtn) {
@@ -1429,7 +1441,7 @@
   // Botones de copiar mensajes de campaña
   document.querySelectorAll(".copy-msg-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      copyTextSafe(btn.dataset.msg || "", "Mensaje de campaña copiado al portapapeles");
+      copyTextSafe(btn.dataset.msg || "", "Mensaje de campaña de Cochas copiado");
     });
   });
 })();
