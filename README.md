@@ -32,6 +32,7 @@ mates-burilados-web/
 │   │   └── app.js               # Lógica multipágina, filtros desplegables, lightbox, reproductor directo YouTube/3D, lector PDF y trivia
 │   └── assets/
 │       ├── docs/                # Resoluciones oficiales de 2013 (R.V.M. 022 e Informe Técnico 056) en PDF y láminas WebP
+│       ├── logos/               # Logotipos institucionales UNCP y Facultad de Ciencias de la Comunicación en WebP transparente
 │       ├── textures/            # 7 texturas y láminas del oficio en WebP (01_..07_)
 │       ├── media-thumbs/        # 25 miniaturas locales 16:9 (720×405 WebP) para VID-01..20 y 3D-01..05
 │       └── photos/              # 58 fotografías documentales curadas de Cochas en WebP (FOT-01..FOT-58)

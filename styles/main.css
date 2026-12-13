@@ -1829,19 +1829,26 @@ table.mb-table th {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 16px;
+  gap: 18px;
   flex-wrap: wrap;
-  margin-top: 6px;
+  margin-top: 8px;
 }
 
 .footer-logos-slot:empty {
   display: none;
 }
 
+[data-surface="fondo-negro"] .footer-logos-slot {
+  background: rgba(246, 239, 226, 0.94);
+  padding: 7px 16px;
+  clip-path: var(--mb-cut-btn);
+}
+
 .footer-logos-slot img {
-  height: 40px;
+  height: 42px;
   width: auto;
   object-fit: contain;
+  display: block;
 }
 
 .footer-nav {
@@ -2170,6 +2177,10 @@ table.mb-table th {
 
   .site-footer {
     padding-bottom: 104px;
+  }
+
+  .footer-logos-slot img {
+    height: 36px;
   }
 
   /* Barra Curva de Horizonte con Tapa Estrellada Central */
