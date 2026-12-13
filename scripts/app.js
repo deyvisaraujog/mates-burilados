@@ -331,10 +331,10 @@
       desc: "Los artesanos de Cochas seleccionan calabazas curadas al sol según grosor, forma natural y veta de la piel, definiendo desde el inicio qué técnica e historia cobrará vida en cada fruto.",
       texture: "assets/textures/01_corteza_natural.webp",
       photoId: "FOT-25",
-      swatches: [
-        { name: "Corteza Curada", hex: "#F6EFE2", fg: "#1A130D" },
-        { name: "Pulpa Seca", hex: "#EDE3CF", fg: "#1A130D" },
-        { name: "Surco Sin Teñir", hex: "#CEBC9E", fg: "#1A130D" }
+      materials: [
+        "Fruto maduro de Lagenaria siceraria secado naturalmente al sol",
+        "Apertura con calador y limpieza interior con cuchuco tradicional",
+        "Clasificación manual según grosor, forma y veta de la corteza"
       ]
     },
     quinual: {
@@ -343,10 +343,10 @@
       desc: "Después de incidir las escenas con el buril, el artesano de Cochas sopla sobre una brasa de madera de quinual (Polylepis racemosa) para tostar zonas concretas desde el ámbar claro hasta el marrón profundo.",
       texture: "assets/textures/03_pirograbado_quinual.webp",
       photoId: "FOT-45",
-      swatches: [
-        { name: "Brasa de Quinual", hex: "#A93F18", fg: "#F6EFE2" },
-        { name: "Ocre Mineral", hex: "#82550A", fg: "#F6EFE2" },
-        { name: "Carbón de Quinual", hex: "#1A130D", fg: "#F6EFE2" }
+      materials: [
+        "Buril de acero triangular y mango de madera trabajado a mano",
+        "Ramas encendidas de quinual (Polylepis racemosa) como brasa natural",
+        "Soplado controlado para lograr sombras suaves sin moldes ni láser"
       ]
     },
     negro: {
@@ -355,10 +355,10 @@
       desc: "El fondo desbastado con fondeador se impregna con hollín de ichu mezclado con aceite de linaza; luego se limpia y pule para que los trazos finos resalten en marfil puro sobre negro profundo.",
       texture: "assets/textures/02_fondo_negro.webp",
       photoId: "FOT-48",
-      swatches: [
-        { name: "Fondo Negro Ichu", hex: "#110D0A", fg: "#F4EBDC" },
-        { name: "Marfil de Buril", hex: "#F4EBDC", fg: "#110D0A" },
-        { name: "Oro de Calabaza", hex: "#D29732", fg: "#110D0A" }
+      materials: [
+        "Fondeador para desbastar el fondo alrededor de figuras y textos",
+        "Ceniza y hollín natural de ichu mezclado con aceite de linaza",
+        "Bruñido y limpieza manual que deja líneas nítidas en tono marfil"
       ]
     },
     primavera: {
@@ -367,10 +367,10 @@
       desc: "Innovación característica de Cochas Chico y Cochas Grande: el mate se tiñe en baño caliente y luego el buril vuelve a abrir líneas nítidas que revelan la corteza clara bajo el color.",
       texture: "assets/textures/05_tinte_primavera.webp",
       photoId: "FOT-43",
-      swatches: [
-        { name: "Carmín Cochinilla", hex: "#872130", fg: "#F6EFE2" },
-        { name: "Hoja de Lagenaria", hex: "#27533A", fg: "#F6EFE2" },
-        { name: "Añil de Altura", hex: "#23475F", fg: "#F6EFE2" }
+      materials: [
+        "Baño tibio con tintes vegetales y cochinilla andina",
+        "Raspado y reabierto directo con buril tras el teñido de color",
+        "Tonos vivos de rojo carmín, verde hoja y azul añil en contraste"
       ]
     }
   };
@@ -382,7 +382,7 @@
   const techMeta = document.getElementById("techMeta");
   const techTitle = document.getElementById("techTitle");
   const techDesc = document.getElementById("techDesc");
-  const techSwatches = document.getElementById("techSwatches");
+  const techMaterials = document.getElementById("techMaterials");
   const techRealImg = document.getElementById("techRealImg");
   const techRealCaption = document.getElementById("techRealCaption");
   const techOpenLightboxBtn = document.getElementById("techOpenLightboxBtn");
@@ -402,22 +402,14 @@
     if (techTitle) techTitle.textContent = t.title;
     if (techDesc) techDesc.textContent = t.desc;
 
-    if (techSwatches) {
-      techSwatches.innerHTML = t.swatches
-        .map(function (sw) {
-          return (
-            '<span style="display:inline-flex; align-items:center; gap:8px; padding:6px 12px; clip-path:var(--mb-cut-btn); background:' +
-            sw.hex +
-            "; color:" +
-            sw.fg +
-            '; font-family:var(--mb-font-mono); font-size:12px;">' +
-            escapeHtml(sw.name) +
-            " · " +
-            sw.hex +
-            "</span>"
-          );
-        })
-        .join("");
+    if (techMaterials) {
+      techMaterials.innerHTML =
+        '<div><strong>Insumos y herramientas tradicionales en Cochas:</strong></div>' +
+        t.materials
+          .map(function (mat) {
+            return "<div>• " + escapeHtml(mat) + "</div>";
+          })
+          .join("");
     }
 
     if (techRealImg) {
@@ -476,10 +468,10 @@
   }
 
   // =========================================================================
-  // 5. Biblioteca Visual Curada de Cochas (58 Fotos + Lightbox Biselado)
+  // 5. Biblioteca Visual de Cochas (58 Fotos + Desplegables + Lightbox Biselado)
   // =========================================================================
-  const catalogSearch = document.getElementById("catalogSearch");
-  const catalogLicenseSelect = document.getElementById("catalogLicenseSelect");
+  const catalogMasterSelect = document.getElementById("catalogMasterSelect");
+  const catalogLocalitySelect = document.getElementById("catalogLocalitySelect");
   const catalogResetBtn = document.getElementById("catalogResetBtn");
   const catalogCatChipBtns = Array.prototype.slice.call(document.querySelectorAll("#catalogCatChips [data-cat]"));
   const catalogCountLabel = document.getElementById("catalogCountLabel");
@@ -512,29 +504,44 @@
 
   let catalogState = {
     cat: "all",
-    license: "all",
-    query: "",
+    master: "all",
+    locality: "all",
     limit: 12
   };
   let filteredPhotos = INTERLEAVED_PHOTOS.slice();
 
-  function getLicenseLabelShort(group) {
-    if (group === "libre") return "Uso Libre CC";
-    if (group === "nc") return "No Comercial NC";
-    return "Archivo Oficial";
+  function matchesMasterFilter(p, masterKey) {
+    const txt = p.searchText || "";
+    if (masterKey === "all") return true;
+    if (masterKey === "irma") return txt.indexOf("irma") !== -1;
+    if (masterKey === "pedro-veli") return txt.indexOf("pedro veli") !== -1;
+    if (masterKey === "lidia-veli") return txt.indexOf("lidia veli") !== -1;
+    if (masterKey === "familia-veli") return txt.indexOf("veli") !== -1;
+    if (masterKey === "sanabria") return txt.indexOf("sanabria") !== -1;
+    if (masterKey === "comunidad") {
+      return txt.indexOf("irma") === -1 && txt.indexOf("veli") === -1 && txt.indexOf("sanabria") === -1;
+    }
+    return true;
+  }
+
+  function matchesLocalityFilter(p, locKey) {
+    const txt = p.searchText || "";
+    if (locKey === "all") return true;
+    if (locKey === "cochas-chico") return txt.indexOf("cochas chico") !== -1;
+    if (locKey === "cochas-grande") return txt.indexOf("cochas grande") !== -1;
+    return true;
   }
 
   function applyCatalogFilters() {
-    const qNorm = stripAccents(catalogState.query.trim());
     const baseList =
-      catalogState.cat === "all" && !qNorm && catalogState.license === "all"
+      catalogState.cat === "all" && catalogState.master === "all" && catalogState.locality === "all"
         ? INTERLEAVED_PHOTOS
         : DATA.photos;
 
     filteredPhotos = baseList.filter(function (p) {
       if (catalogState.cat !== "all" && p.categoryKey !== catalogState.cat) return false;
-      if (catalogState.license !== "all" && p.licenseGroup !== catalogState.license) return false;
-      if (qNorm && p.searchText.indexOf(qNorm) === -1) return false;
+      if (!matchesMasterFilter(p, catalogState.master)) return false;
+      if (!matchesLocalityFilter(p, catalogState.locality)) return false;
       return true;
     });
 
@@ -554,18 +561,17 @@
 
     if (!items.length) {
       catalogGrid.innerHTML =
-        '<div class="chamfer-box elevated" style="grid-column: 1 / -1;">' +
+        '<div class="chamfer-box elevated" style="grid-column: 1 / -1; text-align:center;">' +
         '<span class="mono-code">SIN COINCIDENCIAS</span>' +
-        '<h3 class="sub-title" style="margin-top:6px;">No encontramos fotografías con esos criterios</h3>' +
-        '<p style="margin:0 0 12px 0; color:var(--mb-text-secondary);">Prueba buscando otro apellido de Cochas o pulsa «Restablecer» para volver al archivo completo de ' +
+        '<h3 class="sub-title" style="margin-top:6px;">No encontramos fotografías con esa combinación</h3>' +
+        '<p style="margin:0 0 12px 0; color:var(--mb-text-secondary);">Elige otro maestro o localidad en los listados desplegables o pulsa «Restablecer» para volver a ver las ' +
         DATA.photos.length +
-        ' fotografías.</p>' +
+        ' fotografías de Cochas.</p>' +
         "</div>";
     } else {
       catalogGrid.innerHTML = items
         .map(function (p) {
           const frameClass = p.isPortraitFrame ? "gourd" : "bevel";
-          const licText = getLicenseLabelShort(p.licenseGroup);
           const catChipText = p.categoryKey === "04" ? "Casas-Museo y Patrimonio" : p.categoryLabel;
           return (
             '<article class="photo-plate" data-photo-id="' +
@@ -592,11 +598,6 @@
             " · " +
             escapeHtml(catChipText) +
             "</span>" +
-            '<span class="lic-pill ' +
-            escapeHtml(p.licenseGroup) +
-            '">' +
-            escapeHtml(licText) +
-            "</span>" +
             "</div>" +
             '<h3 class="photo-title">' +
             escapeHtml(p.title) +
@@ -610,11 +611,6 @@
             escapeHtml(p.license) +
             "</div>" +
             '<div class="photo-card-footer">' +
-            '<span class="mono-code" style="color:var(--mb-text-muted);">' +
-            p.origW +
-            "×" +
-            p.origH +
-            " px</span>" +
             '<button type="button" class="mb-btn-surco mb-btn-sm open-photo-btn" data-open-id="' +
             escapeHtml(p.id) +
             '">Ver ficha</button>' +
@@ -636,17 +632,17 @@
     }
   }
 
-  if (catalogSearch) {
-    catalogSearch.addEventListener("input", function () {
-      catalogState.query = catalogSearch.value;
+  if (catalogMasterSelect) {
+    catalogMasterSelect.addEventListener("change", function () {
+      catalogState.master = catalogMasterSelect.value;
       catalogState.limit = 12;
       applyCatalogFilters();
     });
   }
 
-  if (catalogLicenseSelect) {
-    catalogLicenseSelect.addEventListener("change", function () {
-      catalogState.license = catalogLicenseSelect.value;
+  if (catalogLocalitySelect) {
+    catalogLocalitySelect.addEventListener("change", function () {
+      catalogState.locality = catalogLocalitySelect.value;
       catalogState.limit = 12;
       applyCatalogFilters();
     });
@@ -665,11 +661,11 @@
 
   function resetCatalogFilters() {
     catalogState.cat = "all";
-    catalogState.license = "all";
-    catalogState.query = "";
+    catalogState.master = "all";
+    catalogState.locality = "all";
     catalogState.limit = 12;
-    if (catalogSearch) catalogSearch.value = "";
-    if (catalogLicenseSelect) catalogLicenseSelect.value = "all";
+    if (catalogMasterSelect) catalogMasterSelect.value = "all";
+    if (catalogLocalitySelect) catalogLocalitySelect.value = "all";
     catalogCatChipBtns.forEach(function (b) {
       b.classList.toggle("active", b.dataset.cat === "all");
     });
@@ -718,24 +714,42 @@
 
     try {
       const params = new URLSearchParams(window.location.search);
+      const validMasters = ["all", "irma", "pedro-veli", "lidia-veli", "familia-veli", "sanabria", "comunidad"];
+      const validLocalities = ["all", "cochas-chico", "cochas-grande"];
+      const mParam = params.get("master");
+      const lParam = params.get("locality");
       const qParam = params.get("q");
       const catParam = params.get("cat");
-      const licParam = params.get("license");
       const photoParam = params.get("photo");
-      if (qParam) {
-        catalogState.query = qParam;
+
+      if (mParam && validMasters.indexOf(mParam) !== -1) {
+        catalogState.master = mParam;
         catalogState.limit = 30;
-        if (catalogSearch) catalogSearch.value = qParam;
+        if (catalogMasterSelect) catalogMasterSelect.value = mParam;
+      }
+      if (lParam && validLocalities.indexOf(lParam) !== -1) {
+        catalogState.locality = lParam;
+        catalogState.limit = 30;
+        if (catalogLocalitySelect) catalogLocalitySelect.value = lParam;
+      }
+      if (!mParam && !lParam && qParam) {
+        const qNorm = stripAccents(qParam);
+        if (qNorm.indexOf("irma") !== -1) catalogState.master = "irma";
+        else if (qNorm.indexOf("pedro veli") !== -1) catalogState.master = "pedro-veli";
+        else if (qNorm.indexOf("lidia veli") !== -1) catalogState.master = "lidia-veli";
+        else if (qNorm.indexOf("veli") !== -1) catalogState.master = "familia-veli";
+        else if (qNorm.indexOf("sanabria") !== -1) catalogState.master = "sanabria";
+        else if (qNorm.indexOf("cochas chico") !== -1) catalogState.locality = "cochas-chico";
+        else if (qNorm.indexOf("cochas grande") !== -1) catalogState.locality = "cochas-grande";
+        catalogState.limit = 30;
+        if (catalogMasterSelect) catalogMasterSelect.value = catalogState.master;
+        if (catalogLocalitySelect) catalogLocalitySelect.value = catalogState.locality;
       }
       if (catParam && ["all", "01", "02", "03", "04"].indexOf(catParam) !== -1) {
         catalogState.cat = catParam;
         catalogCatChipBtns.forEach(function (b) {
           b.classList.toggle("active", b.dataset.cat === catParam);
         });
-      }
-      if (licParam && ["all", "libre", "institucional", "nc"].indexOf(licParam) !== -1) {
-        catalogState.license = licParam;
-        if (catalogLicenseSelect) catalogLicenseSelect.value = licParam;
       }
       applyCatalogFilters();
       if (photoParam) {
@@ -759,10 +773,6 @@
   const lightboxDesc = document.getElementById("lightboxDesc");
   const lightboxAuthorLine = document.getElementById("lightboxAuthorLine");
   const lightboxRegionLine = document.getElementById("lightboxRegionLine");
-  const lightboxDims = document.getElementById("lightboxDims");
-  const lightboxAxis = document.getElementById("lightboxAxis");
-  const copyCitationBtn = document.getElementById("copyCitationBtn");
-  const lightboxDriveLink = document.getElementById("lightboxDriveLink");
   const lightboxSourceLink = document.getElementById("lightboxSourceLink");
   const lightboxPrevBtn = document.getElementById("lightboxPrevBtn");
   const lightboxNextBtn = document.getElementById("lightboxNextBtn");
@@ -790,19 +800,16 @@
     if (lightboxTitle) lightboxTitle.textContent = photo.title;
     if (lightboxDesc) {
       lightboxDesc.textContent =
-        "Registro perteneciente a la categoría «" +
+        "Fotografía perteneciente a la categoría «" +
         catLbl +
-        "» del Índice Maestro exclusivo de Mates Burilados de Cochas.";
+        "» de Mates Burilados de Cochas.";
     }
     if (lightboxAuthorLine) {
       lightboxAuthorLine.textContent = photo.author + " • " + photo.institution + " • " + photo.license;
     }
     if (lightboxRegionLine) lightboxRegionLine.textContent = photo.regionMaster;
-    if (lightboxDims) lightboxDims.textContent = photo.origW + " × " + photo.origH + " px";
-    if (lightboxAxis) lightboxAxis.textContent = photo.brandAxis;
-    if (lightboxDriveLink) lightboxDriveLink.href = photo.driveUrl || DATA.resources.driveRootUrl;
     if (lightboxSourceLink) {
-      lightboxSourceLink.href = photo.sourceUrl || photo.driveUrl || DATA.resources.sheetUrl;
+      lightboxSourceLink.href = photo.sourceUrl || "#";
       lightboxSourceLink.style.display = photo.sourceUrl ? "inline-flex" : "none";
     }
   }
@@ -862,27 +869,6 @@
       lightboxZoomBtn.textContent = z ? "Vista normal 1×" : "Ampliar 2×";
     });
   }
-  if (copyCitationBtn) {
-    copyCitationBtn.addEventListener("click", function () {
-      if (!activeLightboxPhoto) return;
-      const p = activeLightboxPhoto;
-      const citation =
-        p.author +
-        ". [" +
-        p.id +
-        "] " +
-        p.title +
-        ". " +
-        p.institution +
-        " (" +
-        p.license +
-        "). Localidad/Maestro: " +
-        p.regionMaster +
-        ". Fuente: " +
-        (p.sourceUrl || p.driveUrl);
-      copyTextSafe(citation, "Cita de " + p.id + " copiada al portapapeles");
-    });
-  }
 
   // Teclado global (Escape / Flechas)
   document.addEventListener("keydown", function (ev) {
@@ -903,24 +889,8 @@
   // =========================================================================
   document.querySelectorAll(".master-filter-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      const q = btn.dataset.query || "";
-      if (catalogGrid) {
-        catalogState.cat = "all";
-        catalogState.license = "all";
-        catalogState.query = q;
-        catalogState.limit = 24;
-        if (catalogSearch) catalogSearch.value = q;
-        if (catalogLicenseSelect) catalogLicenseSelect.value = "all";
-        catalogCatChipBtns.forEach(function (b) {
-          b.classList.toggle("active", b.dataset.cat === "all");
-        });
-        applyCatalogFilters();
-        const bibEl = document.getElementById("biblioteca");
-        if (bibEl) bibEl.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
-        showToast("Biblioteca filtrada por: " + q);
-      } else {
-        window.location.href = "biblioteca.html?q=" + encodeURIComponent(q);
-      }
+      const m = btn.dataset.master || "all";
+      window.location.href = m === "all" ? "biblioteca.html" : "biblioteca.html?master=" + encodeURIComponent(m);
     });
   });
 
@@ -931,10 +901,10 @@
       desc: "Corazón artesanal del distrito de El Tambo donde cerca del 80% de la población conoce el oficio del burilado. Su parque turístico artesanal reúne arcos escultóricos, demostraciones en vivo y venta directa de piezas únicas.",
       technique: "Pirograbado huanca, Estilo Primavera, Fondo Negro y Teñido",
       motifs: "Familia Veli, Taller Sanabria-Núñez, Osores Núñez, Sumaq Wayta y Clotilde Núñez",
-      count: "27 fotografías y 7 documentales verificados de Cochas Chico",
+      count: "27 fotografías y 7 documentales de Cochas Chico",
       btnLabel: "Explorar 27 fotos de Cochas Chico",
       action: function () {
-        window.location.href = "biblioteca.html?q=Cochas%20Chico";
+        window.location.href = "biblioteca.html?locality=cochas-chico";
       }
     },
     "casas-museo": {
@@ -946,7 +916,7 @@
       count: "19 fotografías de la Familia Veli + 7 registros de casas-museo",
       btnLabel: "Explorar Casa-Museo y Familia Veli (19)",
       action: function () {
-        window.location.href = "biblioteca.html?q=Veli";
+        window.location.href = "biblioteca.html?master=familia-veli";
       }
     },
     "cochas-grande": {
@@ -958,7 +928,7 @@
       count: "28 fotografías documentales + modelos 3D de Cochas Grande",
       btnLabel: "Explorar 28 fotos de Cochas Grande",
       action: function () {
-        window.location.href = "biblioteca.html?q=Cochas%20Grande";
+        window.location.href = "biblioteca.html?locality=cochas-grande";
       }
     },
     "ruta-el-tambo": {
@@ -1072,8 +1042,7 @@
   function buildStageTriggerHtml(kind, itemId, embedId, url, title, thumbSrc, badgeText) {
     const isYt = kind === "video";
     const dataAttr = isYt ? 'data-play-yt="' + escapeHtml(embedId) + '"' : 'data-play-3d="' + escapeHtml(embedId) + '"';
-    const actionLabel = isYt ? "Reproducir aquí" : "Explorar 3D aquí";
-    const ariaPrefix = isYt ? "Reproducir aquí video: " : "Explorar aquí modelo 3D: ";
+    const ariaPrefix = isYt ? "Reproducir video: " : "Explorar modelo 3D: ";
     const iconHref = isYt ? "#ico-play" : "#ico-3d";
 
     return (
@@ -1101,9 +1070,6 @@
       '<span class="av-play-btn-visual"><svg width="24" height="24"><use href="' +
       iconHref +
       '" /></svg></span>' +
-      '<span class="av-play-label">' +
-      actionLabel +
-      "</span>" +
       "</span>" +
       "</button>"
     );
@@ -1123,12 +1089,6 @@
 
     stage.innerHTML = buildStageTriggerHtml(kind, itemId, embedId, url, title, thumb, badge);
     cardEl.classList.remove("is-playing");
-
-    const toggleBtn = cardEl.querySelector(".play-video-inline-btn, .play-3d-inline-btn");
-    if (toggleBtn) {
-      toggleBtn.textContent = kind === "video" ? "▶ Reproducir aquí" : "↻ Explorar 3D aquí";
-      toggleBtn.setAttribute("aria-pressed", "false");
-    }
   }
 
   function resetPlayingStages(exceptCard) {
@@ -1163,12 +1123,6 @@
       escapeHtml(title) +
       '" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
     cardEl.classList.add("is-playing");
-
-    const toggleBtn = cardEl.querySelector(".play-video-inline-btn");
-    if (toggleBtn) {
-      toggleBtn.textContent = "■ Detener video";
-      toggleBtn.setAttribute("aria-pressed", "true");
-    }
   }
 
   function mountInlineSketchfab(cardEl, uid, url, title) {
@@ -1194,12 +1148,6 @@
       escapeHtml(title) +
       '" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>';
     cardEl.classList.add("is-playing");
-
-    const toggleBtn = cardEl.querySelector(".play-3d-inline-btn");
-    if (toggleBtn) {
-      toggleBtn.textContent = "■ Cerrar 3D";
-      toggleBtn.setAttribute("aria-pressed", "true");
-    }
   }
 
   function renderAudiovisualGrid() {
@@ -1213,7 +1161,7 @@
         return activeVideoGroup === "all" || v.categoryGroup === activeVideoGroup;
       });
       if (avStatsLabel) {
-        avStatsLabel.textContent = "Mostrando " + items.length + " de " + DATA.videos.length + " videos de Cochas en YouTube";
+        avStatsLabel.textContent = "Mostrando " + items.length + " de " + DATA.videos.length + " videos de Cochas";
       }
       avGrid.innerHTML = items
         .map(function (v) {
@@ -1238,6 +1186,9 @@
             '<div class="av-video-stage">' +
             buildStageTriggerHtml("video", v.id, ytId, v.url, v.title, thumbSrc, badgeText) +
             "</div>" +
+            '<div class="av-stop-bar">' +
+            '<button type="button" class="mb-btn-surco mb-btn-sm av-stop-btn">← Volver a la miniatura</button>' +
+            "</div>" +
             '<div class="av-card-header">' +
             '<span class="mono-code">' +
             escapeHtml(badgeText) +
@@ -1250,30 +1201,11 @@
             '<p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">' +
             escapeHtml(v.description) +
             "</p>" +
-            '<div style="font-size:12.5px; padding:10px 12px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); color:var(--mb-text-secondary);">' +
-            "<strong>Fuente:</strong> " +
+            '<div style="margin-top:auto; font-size:12.5px; padding:10px 12px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); color:var(--mb-text-secondary);">' +
+            "<strong>Crédito / Fuente:</strong> " +
             escapeHtml(v.author) +
             "<br><strong>Localidad / Maestro:</strong> " +
             escapeHtml(v.territory) +
-            "<br><strong>Valor de campaña:</strong> " +
-            escapeHtml(v.campaignUse) +
-            "</div>" +
-            '<div class="av-card-footer">' +
-            '<button type="button" class="mb-btn-bisel mb-btn-sm play-video-inline-btn" data-play-yt="' +
-            escapeHtml(ytId) +
-            '" data-media-id="' +
-            escapeHtml(v.id) +
-            '" data-media-url="' +
-            escapeHtml(v.url) +
-            '" data-media-title="' +
-            escapeHtml(v.title) +
-            '" aria-pressed="false">▶ Reproducir aquí</button>' +
-            '<a href="' +
-            escapeHtml(v.url) +
-            '" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">YouTube ↗</a>' +
-            '<button type="button" class="mb-btn-surco mb-btn-sm copy-av-btn" data-cite="' +
-            escapeHtml(v.author + ". «" + v.title + "» [" + v.id + "]. YouTube: " + v.url) +
-            '">Copiar cita</button>' +
             "</div>" +
             "</div>" +
             "</article>"
@@ -1285,7 +1217,7 @@
       if (avSubfilters) avSubfilters.style.display = "none";
       if (avNoticeBanner) avNoticeBanner.style.display = "flex";
       if (avStatsLabel) {
-        avStatsLabel.textContent = "Mostrando " + DATA.models3d.length + " modelos 3D de Cochas en Sketchfab";
+        avStatsLabel.textContent = "Mostrando " + DATA.models3d.length + " modelos 3D de Cochas";
       }
       avGrid.innerHTML = DATA.models3d
         .map(function (m) {
@@ -1310,6 +1242,9 @@
             '<div class="av-video-stage">' +
             buildStageTriggerHtml("3d", m.id, uid, m.url, m.title, thumbSrc, badgeText) +
             "</div>" +
+            '<div class="av-stop-bar">' +
+            '<button type="button" class="mb-btn-surco mb-btn-sm av-stop-btn">← Volver a la miniatura</button>' +
+            "</div>" +
             '<div class="av-card-header">' +
             '<span class="mono-code">' +
             escapeHtml(badgeText) +
@@ -1322,28 +1257,11 @@
             '<p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">' +
             escapeHtml(m.description) +
             "</p>" +
-            '<div style="font-size:12.5px; color:var(--mb-text-muted);">' +
-            "<strong>Institución:</strong> " +
+            '<div style="margin-top:auto; font-size:12.5px; padding:10px 12px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); color:var(--mb-text-secondary);">' +
+            "<strong>Crédito / Institución:</strong> " +
             escapeHtml(m.author) +
             " • " +
             escapeHtml(m.platform) +
-            "</div>" +
-            '<div class="av-card-footer">' +
-            '<button type="button" class="mb-btn-bisel mb-btn-sm play-3d-inline-btn" data-play-3d="' +
-            escapeHtml(uid) +
-            '" data-media-id="' +
-            escapeHtml(m.id) +
-            '" data-media-url="' +
-            escapeHtml(m.url) +
-            '" data-media-title="' +
-            escapeHtml(m.title) +
-            '" aria-pressed="false">↻ Explorar 3D aquí</button>' +
-            '<a href="' +
-            escapeHtml(m.url) +
-            '" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Sketchfab ↗</a>' +
-            '<button type="button" class="mb-btn-surco mb-btn-sm copy-av-btn" data-cite="' +
-            escapeHtml(m.author + ". [" + m.id + "] " + m.title + ". Sketchfab: " + m.url) +
-            '">Copiar ficha</button>' +
             "</div>" +
             "</div>" +
             "</article>"
@@ -1359,14 +1277,16 @@
         avStatsLabel.textContent =
           "Mostrando " +
           totalExpPdf +
-          " recursos de Cochas: " +
+          " documentos y directorios de Cochas: " +
           DATA.exhibitions.length +
-          " directorios/exposiciones y " +
+          " colecciones y " +
           DATA.pdfs.length +
           " documentos PDF de la declaratoria 2013";
       }
       const pdfCards = DATA.pdfs
         .map(function (pdf) {
+          const readHref = "concienciacion.html?doc=" + encodeURIComponent(pdf.docKey || "rvm-022") + "#documentos-oficiales";
+          const rawHref = pdf.localPdf || pdf.url;
           return (
             '<article class="chamfer-shadow">' +
             '<div class="chamfer-box elevated av-card">' +
@@ -1386,11 +1306,11 @@
             "</div>" +
             '<div class="av-card-footer">' +
             '<a href="' +
-            escapeHtml(pdf.url) +
-            '" target="_blank" rel="noopener noreferrer" class="mb-btn-bisel mb-btn-sm">Fuente Oficial PDF ↗</a>' +
+            escapeHtml(readHref) +
+            '" class="mb-btn-bisel mb-btn-sm">Leer documento aquí →</a>' +
             '<a href="' +
-            escapeHtml(pdf.driveUrl) +
-            '" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Respaldo Drive ↗</a>' +
+            escapeHtml(rawHref) +
+            '" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Abrir PDF ↗</a>' +
             "</div>" +
             "</div>" +
             "</article>"
@@ -1425,10 +1345,7 @@
             '<div class="av-card-footer">' +
             '<a href="' +
             escapeHtml(ex.url) +
-            '" target="_blank" rel="noopener noreferrer" class="mb-btn-bisel mb-btn-sm">Abrir recurso ↗</a>' +
-            '<button type="button" class="mb-btn-surco mb-btn-sm copy-av-btn" data-cite="' +
-            escapeHtml(ex.author + ". [" + ex.id + "] " + ex.title + ". " + ex.platform + ": " + ex.url) +
-            '">Copiar cita</button>' +
+            '" target="_blank" rel="noopener noreferrer" class="mb-btn-bisel mb-btn-sm">Visitar sitio ↗</a>' +
             "</div>" +
             "</div>" +
             "</article>"
@@ -1472,6 +1389,13 @@
 
   if (avGrid) {
     avGrid.addEventListener("click", function (ev) {
+      const stopBtn = ev.target.closest(".av-stop-btn");
+      if (stopBtn) {
+        const cardEl = stopBtn.closest(".av-media-card");
+        restoreCardStage(cardEl);
+        return;
+      }
+
       const ytTrigger = ev.target.closest("[data-play-yt]");
       if (ytTrigger) {
         const cardEl = ytTrigger.closest(".av-media-card");
@@ -1493,12 +1417,6 @@
           d3Trigger.dataset.mediaUrl,
           d3Trigger.dataset.mediaTitle
         );
-        return;
-      }
-
-      const cbtn = ev.target.closest(".copy-av-btn");
-      if (cbtn) {
-        copyTextSafe(cbtn.dataset.cite, "Referencia bibliográfica copiada");
       }
     });
 
@@ -1684,7 +1602,168 @@
   // Botones de copiar mensajes de campaña
   document.querySelectorAll(".copy-msg-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {
-      copyTextSafe(btn.dataset.msg || "", "Mensaje de campaña de Cochas copiado");
+      copyTextSafe(btn.dataset.msg || "", "Mensaje de campaña copiado");
     });
   });
+
+  // =========================================================================
+  // 9. Lector Integrado de Resoluciones y Documentos Oficiales PDF (2013)
+  // =========================================================================
+  const pdfDocTabBtns = Array.prototype.slice.call(document.querySelectorAll("#pdfDocTabs [data-doc]"));
+  const pdfDocCode = document.getElementById("pdfDocCode");
+  const pdfDocTitle = document.getElementById("pdfDocTitle");
+  const pdfDocAuthor = document.getElementById("pdfDocAuthor");
+  const pdfOpenRawLink = document.getElementById("pdfOpenRawLink");
+  const pdfPrevBtn = document.getElementById("pdfPrevBtn");
+  const pdfNextBtn = document.getElementById("pdfNextBtn");
+  const pdfPageStatus = document.getElementById("pdfPageStatus");
+  const pdfZoomOutBtn = document.getElementById("pdfZoomOutBtn");
+  const pdfZoomInBtn = document.getElementById("pdfZoomInBtn");
+  const pdfZoomResetBtn = document.getElementById("pdfZoomResetBtn");
+  const pdfZoomLabel = document.getElementById("pdfZoomLabel");
+  const pdfStage = document.getElementById("pdfStage");
+  const pdfPageImg = document.getElementById("pdfPageImg");
+  const pdfPagePills = document.getElementById("pdfPagePills");
+
+  if (pdfPageImg && DATA.pdfs && DATA.pdfs.length) {
+    const PDF_BY_KEY = Object.create(null);
+    DATA.pdfs.forEach(function (doc) {
+      if (doc.docKey) PDF_BY_KEY[doc.docKey] = doc;
+    });
+
+    let activeDocKey = DATA.pdfs[0].docKey || "rvm-022";
+    let pdfPageIdx = 0;
+    let pdfZoomPct = 100;
+
+    function applyPdfZoomStyle() {
+      if (pdfZoomLabel) pdfZoomLabel.textContent = pdfZoomPct + "%";
+      if (pdfZoomPct <= 100) {
+        pdfPageImg.style.width =
+          pdfZoomPct === 100 ? "min(100%, 760px)" : Math.round(760 * (pdfZoomPct / 100)) + "px";
+        pdfPageImg.style.maxWidth = "100%";
+      } else {
+        pdfPageImg.style.width = Math.round(760 * (pdfZoomPct / 100)) + "px";
+        pdfPageImg.style.maxWidth = "none";
+      }
+    }
+
+    function renderPdfReader() {
+      const doc = PDF_BY_KEY[activeDocKey] || DATA.pdfs[0];
+      if (!doc || !doc.pages || !doc.pages.length) return;
+      if (pdfPageIdx < 0) pdfPageIdx = 0;
+      if (pdfPageIdx >= doc.pages.length) pdfPageIdx = doc.pages.length - 1;
+
+      if (pdfDocCode) {
+        pdfDocCode.textContent = doc.id + " · DOCUMENTO OFICIAL (" + doc.sizeHuman + ")";
+      }
+      if (pdfDocTitle) pdfDocTitle.textContent = doc.title;
+      if (pdfDocAuthor) pdfDocAuthor.textContent = doc.author;
+      if (pdfOpenRawLink && doc.localPdf) {
+        pdfOpenRawLink.href = doc.localPdf;
+      }
+
+      pdfPageImg.src = doc.pages[pdfPageIdx];
+      pdfPageImg.alt = "Página " + (pdfPageIdx + 1) + " de " + (doc.shortLabel || doc.title);
+      applyPdfZoomStyle();
+
+      if (pdfPageStatus) {
+        pdfPageStatus.textContent = "Página " + (pdfPageIdx + 1) + " de " + doc.pages.length;
+      }
+      if (pdfPrevBtn) pdfPrevBtn.disabled = pdfPageIdx === 0;
+      if (pdfNextBtn) pdfNextBtn.disabled = pdfPageIdx >= doc.pages.length - 1;
+
+      pdfDocTabBtns.forEach(function (btn) {
+        const isAct = btn.dataset.doc === doc.docKey;
+        btn.classList.toggle("active", isAct);
+        btn.setAttribute("aria-selected", isAct ? "true" : "false");
+      });
+
+      if (pdfPagePills) {
+        pdfPagePills.innerHTML = doc.pages
+          .map(function (_src, i) {
+            const cls = i === pdfPageIdx ? "pdf-page-pill active" : "pdf-page-pill";
+            return (
+              '<button type="button" class="' +
+              cls +
+              '" data-pdf-page="' +
+              i +
+              '">Pág. ' +
+              (i + 1) +
+              "</button>"
+            );
+          })
+          .join("");
+      }
+    }
+
+    function selectPdfDoc(key) {
+      if (!PDF_BY_KEY[key]) return;
+      activeDocKey = key;
+      pdfPageIdx = 0;
+      if (pdfStage) pdfStage.scrollTop = 0;
+      renderPdfReader();
+    }
+
+    pdfDocTabBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        selectPdfDoc(btn.dataset.doc);
+      });
+    });
+
+    if (pdfPrevBtn) {
+      pdfPrevBtn.addEventListener("click", function () {
+        if (pdfPageIdx > 0) {
+          pdfPageIdx -= 1;
+          if (pdfStage) pdfStage.scrollTop = 0;
+          renderPdfReader();
+        }
+      });
+    }
+    if (pdfNextBtn) {
+      pdfNextBtn.addEventListener("click", function () {
+        const doc = PDF_BY_KEY[activeDocKey] || DATA.pdfs[0];
+        if (doc && pdfPageIdx < doc.pages.length - 1) {
+          pdfPageIdx += 1;
+          if (pdfStage) pdfStage.scrollTop = 0;
+          renderPdfReader();
+        }
+      });
+    }
+    if (pdfPagePills) {
+      pdfPagePills.addEventListener("click", function (ev) {
+        const pill = ev.target.closest("[data-pdf-page]");
+        if (!pill) return;
+        pdfPageIdx = parseInt(pill.dataset.pdfPage, 10) || 0;
+        if (pdfStage) pdfStage.scrollTop = 0;
+        renderPdfReader();
+      });
+    }
+    if (pdfZoomOutBtn) {
+      pdfZoomOutBtn.addEventListener("click", function () {
+        pdfZoomPct = Math.max(80, pdfZoomPct - 20);
+        applyPdfZoomStyle();
+      });
+    }
+    if (pdfZoomInBtn) {
+      pdfZoomInBtn.addEventListener("click", function () {
+        pdfZoomPct = Math.min(180, pdfZoomPct + 20);
+        applyPdfZoomStyle();
+      });
+    }
+    if (pdfZoomResetBtn) {
+      pdfZoomResetBtn.addEventListener("click", function () {
+        pdfZoomPct = 100;
+        applyPdfZoomStyle();
+      });
+    }
+
+    try {
+      const docParam = new URLSearchParams(window.location.search).get("doc");
+      if (docParam && PDF_BY_KEY[docParam]) {
+        activeDocKey = docParam;
+      }
+    } catch (e) {}
+
+    renderPdfReader();
+  }
 })();

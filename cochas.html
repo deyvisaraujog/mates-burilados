@@ -88,14 +88,14 @@
   <aside id="fajasDrawer" class="fajas-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerHeading" aria-hidden="true">
     <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
       <div>
-        <span class="mono-code">ÍNDICE DE PÁGINAS · COCHAS</span>
+        <span class="mono-code">RECORRIDO · COCHAS</span>
         <h2 id="drawerHeading" class="sub-title" style="margin:4px 0 0 0;">Mates <em>Burilados</em></h2>
       </div>
       <button type="button" id="closeDrawerBtn" class="mb-btn-surco mb-btn-sm">Cerrar (Esc)</button>
     </div>
 
     <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
-      Sitio multipágina de concienciación dedicado exclusivamente a <strong>Cochas Chico y Cochas Grande</strong>, respaldado por <strong>95 recursos verificados</strong>.
+      Recorrido dedicado a las maestras, maestros y familias buriladoras de <strong>Cochas Chico y Cochas Grande</strong>.
     </p>
 
     <nav aria-label="Ir a página del archivo" style="display:grid; gap:8px;">
@@ -104,14 +104,14 @@
       <a href="tecnicas.html" class="drawer-link" data-page-link="tecnicas"><span>Faja III · Técnicas y Oficio de Cochas</span><span class="drawer-link-code">03</span></a>
       <a href="biblioteca.html" class="drawer-link" data-page-link="biblioteca"><span>Faja IV · Biblioteca Visual (58 Fotos)</span><span class="drawer-link-code">04</span></a>
       <a href="cochas.html" class="drawer-link active" data-page-link="cochas" aria-current="page"><span>Faja V · Maestros y Mapa de Cochas</span><span class="drawer-link-code">05</span></a>
-      <a href="audiovisual.html" class="drawer-link" data-page-link="audiovisual"><span>Faja VI · Videos YouTube, 3D y PDFs (37)</span><span class="drawer-link-code">06</span></a>
+      <a href="audiovisual.html" class="drawer-link" data-page-link="audiovisual"><span>Faja VI · Videos YouTube y 3D</span><span class="drawer-link-code">06</span></a>
       <a href="concienciacion.html" class="drawer-link" data-page-link="concienciacion"><span>Faja VII · Reconoce el Oficio y Trivia</span><span class="drawer-link-code">07</span></a>
-      <a href="concienciacion.html#creditos" class="drawer-link"><span>Faja VIII · Créditos, Licencias y Drive</span><span class="drawer-link-code">08</span></a>
+      <a href="concienciacion.html#documentos-oficiales" class="drawer-link"><span>Faja VIII · Documentos Oficiales y Créditos</span><span class="drawer-link-code">08</span></a>
     </nav>
 
     <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--mb-border); font-size:13px; color:var(--mb-text-secondary);">
-      <div class="mono-code" style="margin-bottom:6px;">IDENTIDAD APLICADA</div>
-      Tipografía: Cormorant Garamond, Archivo e IBM Plex Mono. Formas biseladas a 45° y ventana de calabaza de Cochas.
+      <div class="mono-code" style="margin-bottom:6px;">CRÉDITO ACADÉMICO</div>
+      Proyecto realizado por estudiantes de la Facultad de Ciencias de la Comunicación — UNCP.
     </div>
   </aside>
 
@@ -125,6 +125,9 @@
         </nav>
         <h1 class="page-hero-title">Maestros Portadores y <em>Territorio de Cochas</em></h1>
         <p class="page-hero-lead">Conoce a las familias guardianas del mate burilado en Cochas Chico y Cochas Grande y recorre la ruta artesanal a 11 km al noreste de Huancayo.</p>
+        <svg class="page-hero-divider" viewBox="0 0 240 22" aria-hidden="true">
+          <path d="M2 12 L34 5 L68 17 L102 6 L136 17 L170 6 L204 17 L238 11" fill="none" stroke="#D29732" stroke-width="1.8" stroke-linejoin="miter" />
+        </svg>
       </div>
     </section>
     <!-- FAJA V — Maestros Portadores y Mapa Territorial Exclusivo de Cochas -->
@@ -151,7 +154,7 @@
                 Maestra buriladora de Cochas Grande, reconocida por sus calendarios agrícolas, defensa de la Pachamama y la obra ganadora «Don Quijote».
               </p>
               <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
-              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Irma" style="margin-top:auto;">Ver sus obras y retratos →</button>
+              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-master="irma" style="margin-top:auto;">Ver sus obras y retratos →</button>
             </div>
           </article>
 
@@ -166,7 +169,7 @@
                 Gran Maestro Amauta de la Artesanía (2017) y fundador de casa-museo familiar en Cochas Chico, referente en mitos y escenas costumbristas.
               </p>
               <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
-              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Pedro Veli" style="margin-top:auto;">Ver sus obras y retratos →</button>
+              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-master="pedro-veli" style="margin-top:auto;">Ver sus obras y retratos →</button>
             </div>
           </article>
 
@@ -181,7 +184,7 @@
                 Custodia la casa-museo y la continuidad del taller familiar en Cochas Chico, transmitiendo el burilado fino y el estilo primavera a nuevas generaciones.
               </p>
               <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
-              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Lidia Veli" style="margin-top:auto;">Ver sus registros →</button>
+              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-master="lidia-veli" style="margin-top:auto;">Ver sus registros →</button>
             </div>
           </article>
 
@@ -196,7 +199,7 @@
                 Familias Poma, Sanabria-Núñez, Alfaro Núñez, Medina, Seguil-Dorregaray, Osores y Clotilde Núñez sostienen talleres y ventas directas sin intermediarios.
               </p>
               <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
-              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Cochas" style="margin-top:auto;">Explorar talleres de Cochas →</button>
+              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-master="all" style="margin-top:auto;">Explorar talleres de Cochas →</button>
             </div>
           </article>
         </div>
@@ -261,7 +264,7 @@
                 <div style="display:grid; gap:10px; padding:14px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13.5px;">
                   <div><strong>Técnicas insignia:</strong> <span id="territoryTechnique">Pirograbado huanca, Estilo Primavera, Fondo Negro y Teñido</span></div>
                   <div><strong>Familias y talleres:</strong> <span id="territoryMotifs">Familia Veli, Taller Sanabria-Núñez, Osores Núñez, Sumaq Wayta y Clotilde Núñez</span></div>
-                  <div><strong>Presencia en archivo:</strong> <span id="territoryCount">27 fotografías y 7 documentales verificados de Cochas Chico</span></div>
+                  <div><strong>Presencia en archivo:</strong> <span id="territoryCount">27 fotografías y 7 documentales de Cochas Chico</span></div>
                 </div>
                 <button type="button" id="territoryFilterBtn" class="mb-btn-bisel mb-btn-sm" style="align-self:flex-start; margin-top:auto;">Explorar 27 fotos de Cochas Chico</button>
               </div>
@@ -282,7 +285,7 @@
           <a href="audiovisual.html" class="chamfer-shadow pager-card next">
             <div class="chamfer-box elevated">
               <span class="mono-code">SIGUIENTE PÁGINA →</span>
-              <strong style="font-family:var(--mb-font-display); font-size:1.35rem; color:var(--mb-text-primary);">Audiovisual y 3D (37)</strong>
+              <strong style="font-family:var(--mb-font-display); font-size:1.35rem; color:var(--mb-text-primary);">Audiovisual y 3D</strong>
             </div>
           </a>
         </nav>
@@ -292,14 +295,11 @@
 
   <footer class="site-footer" role="contentinfo">
     <div class="container">
-      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
-        <div>
-          <span style="font-family:var(--mb-font-display); font-size:1.5rem; font-weight:700;">Mates <em style="font-style:italic; color:var(--mb-accent);">Burilados</em> de Cochas</span>
-          <div style="font-size:13px; color:var(--mb-text-secondary);">Campaña de concienciación cultural • Cochas Chico y Cochas Grande, El Tambo (Huancayo)</div>
-        </div>
-        <div class="mono-code" style="color:var(--mb-text-muted);">
-          95 RECURSOS DE COCHAS VERIFICADOS · IDENTIDAD VISUAL V2.0
-        </div>
+      <div class="footer-uncp-block">
+        <span style="font-family:var(--mb-font-display); font-size:1.55rem; font-weight:700;">Mates <em style="font-style:italic; color:var(--mb-accent);">Burilados</em> de Cochas</span>
+        <div style="font-size:13.5px; color:var(--mb-text-secondary);">Cochas Chico y Cochas Grande · El Tambo, Huancayo</div>
+        <div class="footer-uncp-credit">Proyecto realizado por estudiantes de la Facultad de Ciencias de la Comunicación — UNCP</div>
+        <div id="footerUnpcLogos" class="footer-logos-slot" aria-label="Logotipos institucionales UNCP y Facultad de Ciencias de la Comunicación"></div>
       </div>
       <nav class="footer-nav" aria-label="Navegación en pie de página">
         <a href="index.html" data-page-link="inicio">Inicio</a>
@@ -307,9 +307,9 @@
         <a href="tecnicas.html" data-page-link="tecnicas">Técnicas y Oficio</a>
         <a href="biblioteca.html" data-page-link="biblioteca">Biblioteca (58)</a>
         <a href="cochas.html" class="active" data-page-link="cochas">Cochas y Maestros</a>
-        <a href="audiovisual.html" data-page-link="audiovisual">Videos y 3D (37)</a>
+        <a href="audiovisual.html" data-page-link="audiovisual">Videos y 3D</a>
         <a href="concienciacion.html" data-page-link="concienciacion">Concienciación</a>
-        <a href="concienciacion.html#creditos">Créditos y Licencias</a>
+        <a href="concienciacion.html#documentos-oficiales">Documentos Oficiales y Créditos</a>
       </nav>
     </div>
   </footer>

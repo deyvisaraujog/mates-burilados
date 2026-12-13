@@ -1,4 +1,4 @@
-// Catálogo curado oficial — Mates Burilados de Cochas (95 recursos verificados)
+// Catálogo documental — Mates Burilados de Cochas
 window.MB_DATA = {
   "counts": {
     "total": 95,
@@ -7,12 +7,6 @@ window.MB_DATA = {
     "models3d": 5,
     "exhibitions": 10,
     "pdfs": 2
-  },
-  "resources": {
-    "driveRootUrl": "https://drive.google.com/drive/folders/1_AJ3x7MdBSkX0jiwR2VuX97NYJMFy4nC",
-    "sheetUrl": "https://docs.google.com/spreadsheets/d/1xw4J-OF2rCIwM4aCkgl3fyVivMtcjnZvgjocg3fKigQ/edit",
-    "manualDocUrl": "https://docs.google.com/document/d/1_ENGaWweaAExZ9zYH6DQcZJgxb3lZvN25t0V7q4XW9A/edit",
-    "manualFolderUrl": "https://drive.google.com/drive/folders/1tOVejGWjNjPNSWEfjTISfeM4Wa7ym9lo"
   },
   "photos": [
     {
@@ -31,7 +25,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas, El Tambo, Huancayo (Junín)",
       "brandAxis": "Maestros Portadores e Identidad Femenina",
       "src": "assets/photos/FOT-01.webp",
-      "driveUrl": "https://drive.google.com/file/d/1Jof2vFiJGUFRm85fCH3E5ckCll05NoeZ/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artesanas_del_mate_burilado_01.jpg",
       "searchText": "fot-01 retrato de maestras artesanas sosteniendo mates burilados policromados y tradicionales en cochas guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas, el tambo, huancayo (junin) maestros portadores e identidad femenina maestros y retratos"
     },
@@ -51,7 +44,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas, El Tambo, Huancayo (Junín)",
       "brandAxis": "Maestros Portadores e Identidad Femenina",
       "src": "assets/photos/FOT-02.webp",
-      "driveUrl": "https://drive.google.com/file/d/1DO5WPNtHyFSaBl60rwk3P_la9ZZ63Pmc/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artesanas_del_mate_burilado_02.jpg",
       "searchText": "fot-02 artesanas de cochas exhibiendo mates burilados con tecnica primavera y pirograbado guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas, el tambo, huancayo (junin) maestros portadores e identidad femenina maestros y retratos"
     },
@@ -71,7 +63,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo, Huancayo (Junín)",
       "brandAxis": "Patrimonio Vivo y Comunidad Portadora",
       "src": "assets/photos/FOT-03.webp",
-      "driveUrl": "https://drive.google.com/file/d/1mi1DuiYrHVXZaQhaBsom_MwcNvqoq9cj/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artesanas_y_artesanos_del_mate_burilado_04.jpg",
       "searchText": "fot-03 comunidad de artesanas y maestros reunidos frente al arco del parque de los mates burilados en cochas chico guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo, huancayo (junin) patrimonio vivo y comunidad portadora maestros y retratos"
     },
@@ -91,7 +82,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo, Huancayo (Junín)",
       "brandAxis": "Maestros Portadores y Orgullo Regional",
       "src": "assets/photos/FOT-04.webp",
-      "driveUrl": "https://drive.google.com/file/d/1UwlSLLAfIkKuPNZguu4ZJrHQVwIBmHqo/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artesano_del_mate_burilado.jpg",
       "searchText": "fot-04 retrato de maestro burilador de cochas con chaleco huanca bordado sosteniendo un mate de gran formato guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo, huancayo (junin) maestros portadores y orgullo regional maestros y retratos"
     },
@@ -111,7 +101,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Luz Poma Canchumani",
       "brandAxis": "Maestros Portadores y Liderazgo Cultural",
       "src": "assets/photos/FOT-05.webp",
-      "driveUrl": "https://drive.google.com/file/d/1WjpkreN6BZr93ulCSqnpK0IFVUZbV_EM/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irma_Poma_Canchumani_01.jpg",
       "searchText": "fot-05 retrato de la maestra irma luz poma canchumani exhibiendo mate burilado de gran formato guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma luz poma canchumani maestros portadores y liderazgo cultural maestros y retratos"
     },
@@ -131,7 +120,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Luz Poma Canchumani",
       "brandAxis": "Maestros Portadores y Liderazgo Cultural",
       "src": "assets/photos/FOT-06.webp",
-      "driveUrl": "https://drive.google.com/file/d/1kOSoszNx3mtBvdoUEBqiQg-78N2L16ST/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irma_Poma_Canchumani_02.jpg",
       "searchText": "fot-06 maestra irma luz poma canchumani de cochas grande presentando obra burilada en perfil guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma luz poma canchumani maestros portadores y liderazgo cultural maestros y retratos"
     },
@@ -151,7 +139,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Luz Poma Canchumani",
       "brandAxis": "Maestros Portadores y Sostenibilidad",
       "src": "assets/photos/FOT-07.webp",
-      "driveUrl": "https://drive.google.com/file/d/1VKFsgvyXrIxFgM0KE9u94MnGI_y-kjHe/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Irma_Poma_Canchumani.jpg",
       "searchText": "fot-07 retrato editorial de la artista y defensora ambiental irma luz poma con mate de diseno ecologico bztello wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma luz poma canchumani maestros portadores y sostenibilidad maestros y retratos"
     },
@@ -171,7 +158,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Lidia Veli",
       "brandAxis": "Transmisión Familiar y Linaje Artesanal",
       "src": "assets/photos/FOT-08.webp",
-      "driveUrl": "https://drive.google.com/file/d/10hia-9XYeOARiuRvc-fFlvk8OvHZC3Z_/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lidia_Veli_01.jpg",
       "searchText": "fot-08 retrato vertical de la maestra lidia veli (familia veli) sosteniendo mate tradicional guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — lidia veli transmision familiar y linaje artesanal maestros y retratos"
     },
@@ -191,7 +177,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Lidia Veli",
       "brandAxis": "Transmisión Familiar y Linaje Artesanal",
       "src": "assets/photos/FOT-09.webp",
-      "driveUrl": "https://drive.google.com/file/d/1I6QpZh6O4-dsF5Fev6pJ4VNOHu5x8vBc/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lidia_Veli_02.jpg",
       "searchText": "fot-09 maestra lidia veli posando en la casa-museo familiar rodeada de piezas buriladas guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — lidia veli transmision familiar y linaje artesanal maestros y retratos"
     },
@@ -211,7 +196,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Lidia Veli",
       "brandAxis": "Transmisión Familiar y Linaje Artesanal",
       "src": "assets/photos/FOT-10.webp",
-      "driveUrl": "https://drive.google.com/file/d/1bg_n2wGOeBVCIticGxm6urx_S63WZVko/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lidia_Veli_04.jpg",
       "searchText": "fot-10 lidia veli sosteniendo un mate burilado monumental en el taller familiar de cochas guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — lidia veli transmision familiar y linaje artesanal maestros y retratos"
     },
@@ -231,7 +215,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Lidia Veli",
       "brandAxis": "Transmisión Familiar y Espacios Culturales",
       "src": "assets/photos/FOT-11.webp",
-      "driveUrl": "https://drive.google.com/file/d/13AbsThJkDwVUc1SDvh7HWX8iRJAxLPAl/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lidia_Veli_05.jpg",
       "searchText": "fot-11 vista de cuerpo entero de la maestra lidia veli en el museo familiar de artesanias veli guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — lidia veli transmision familiar y espacios culturales maestros y retratos"
     },
@@ -251,7 +234,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Maestros Portadores y Reconocimiento Nacional",
       "src": "assets/photos/FOT-12.webp",
-      "driveUrl": "https://drive.google.com/file/d/1gwPWXlA3eM0unLlTaNoOHbZ5THkDI5au/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_01.jpg",
       "searchText": "fot-12 gran maestro pedro veli alfaro (amauta 2017) inspeccionando mate en su casa-museo guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro maestros portadores y reconocimiento nacional maestros y retratos"
     },
@@ -271,7 +253,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Maestros Portadores y Autenticidad Humana",
       "src": "assets/photos/FOT-13.webp",
-      "driveUrl": "https://drive.google.com/file/d/16O4Wo8XoAm7wROUdfKl6dl5yHSM0wvDL/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_02.jpg",
       "searchText": "fot-13 primer plano expresivo del maestro pedro veli alfaro con vestimenta tradicional wanka guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro maestros portadores y autenticidad humana maestros y retratos"
     },
@@ -291,7 +272,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Maestros Portadores y Excelencia Nacional",
       "src": "assets/photos/FOT-14.webp",
-      "driveUrl": "https://drive.google.com/file/d/1YksTvRBMRmkHGdfX_Fm1_3SGbim1nBdz/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_03.jpg",
       "searchText": "fot-14 maestro pedro veli alfaro portando la medalla amauta de la artesania peruana junto a su obra guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro maestros portadores y excelencia nacional maestros y retratos"
     },
@@ -311,7 +291,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Maestros Portadores y Memoria Colectiva",
       "src": "assets/photos/FOT-15.webp",
-      "driveUrl": "https://drive.google.com/file/d/1njsiRGrF8kmqkyFLXNRziZCBOLbKtnb3/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_05.jpg",
       "searchText": "fot-15 pedro veli alfaro sosteniendo pieza horizontal grabada frente a la coleccion del museo guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro maestros portadores y memoria colectiva maestros y retratos"
     },
@@ -331,7 +310,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Maestros Portadores y Maestría Técnica",
       "src": "assets/photos/FOT-16.webp",
-      "driveUrl": "https://drive.google.com/file/d/1oqn_ZkjFRAwsDGLtUKGzkxGW-US3Oqnv/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_08.jpg",
       "searchText": "fot-16 pedro veli alfaro mostrando calabaza alargada con finas escenas costumbristas en relieve guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro maestros portadores y maestria tecnica maestros y retratos"
     },
@@ -351,7 +329,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Maestros Portadores y Estética Editorial",
       "src": "assets/photos/FOT-17.webp",
-      "driveUrl": "https://drive.google.com/file/d/12ebcrwf3AvhCsqFDglMVwF1yd5FrsxK5/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_09.jpg",
       "searchText": "fot-17 retrato vertical de pedro veli alfaro exhibiendo mate alargado en cochas chico guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro maestros portadores y estetica editorial maestros y retratos"
     },
@@ -371,7 +348,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Maestros Portadores y Patrimonio Vivo",
       "src": "assets/photos/FOT-18.webp",
-      "driveUrl": "https://drive.google.com/file/d/1cPBT5uUju2-f_RWq59yiEl23Y2YD7ZEl/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_16.jpg",
       "searchText": "fot-18 pedro veli alfaro posando en plano vertical con mate esferico en su taller museo guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro maestros portadores y patrimonio vivo maestros y retratos"
     },
@@ -391,7 +367,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín)",
       "brandAxis": "Patrimonio Vivo y Salvaguardia Cultural",
       "src": "assets/photos/FOT-19.webp",
-      "driveUrl": "https://drive.google.com/file/d/1Rv_L7Lq4CT8AdJMywjT-sAHRjxSKeL53/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/1368187-ministerio-de-cultura-fortalece-la-salvaguardia-del-mate-burilado-patrimonio-cultural-de-la-nacion",
       "searchText": "fot-19 maestro burilador sosteniendo mate monumental en el parque de los mates de cochas chico (2026) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas chico, el tambo (junin) patrimonio vivo y salvaguardia cultural maestros y retratos"
     },
@@ -411,7 +386,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Luz Poma Canchumani",
       "brandAxis": "Maestros Portadores y Comercio Justo",
       "src": "assets/photos/FOT-20.webp",
-      "driveUrl": "https://drive.google.com/file/d/1NZmFL8JVY24aQq43PM7ayQqTMcOZSDZ4/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/46148-los-mates-burilados-de-irma-poma",
       "searchText": "fot-20 maestra irma luz poma canchumani de cochas grande en su puesto de la feria ruraq maki (ministerio de cultura, 2013) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas grande, el tambo (junin) — irma luz poma canchumani maestros portadores y comercio justo maestros y retratos"
     },
@@ -431,7 +405,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Familia Alfaro Núñez",
       "brandAxis": "Maestros Portadores y Mercados Culturales",
       "src": "assets/photos/FOT-21.webp",
-      "driveUrl": "https://drive.google.com/file/d/1YFj5J--NEZ3NIQtm5vPvfKUBkG0U242S/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/47357-mates-burilados-un-arte-ancestral-peruano",
       "searchText": "fot-21 maestro charles alfaro nunez (familia alfaro nunez de cochas grande) rodeado de sus mates burilados en ruraq maki (2014) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas grande, el tambo (junin) — familia alfaro nunez maestros portadores y mercados culturales maestros y retratos"
     },
@@ -451,7 +424,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas, El Tambo (Junín) — Taller Sanabria-Núñez",
       "brandAxis": "Maestros Portadores y Evolución Estilística",
       "src": "assets/photos/FOT-22.webp",
-      "driveUrl": "https://drive.google.com/file/d/1HYVI4fpQqab_IhDKFDMFh3_ZDbB0rmd6/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/314754-los-mates-burilados-y-bordados-del-taller-sanabria-nunez-estan-en-ruraqmaki-pe",
       "searchText": "fot-22 maestro del taller sanabria-nunez de cochas contrastando el estilo primavera y el fondo tradicional (2020) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas, el tambo (junin) — taller sanabria-nunez maestros portadores y evolucion estilistica maestros y retratos"
     },
@@ -471,7 +443,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Comunidad Portadora",
       "brandAxis": "Orgullo Comunitario y Salvaguardia de Cochas",
       "src": "assets/photos/FOT-23.webp",
-      "driveUrl": "https://drive.google.com/file/d/19T_9addqCPxzjl0VtUH9VRrH49jb5c4I/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/1368187-ministerio-de-cultura-fortalece-la-salvaguardia-del-mate-burilado-patrimonio-cultural-de-la-nacion",
       "searchText": "fot-23 comunidad de maestras, maestros buriladores y vecinos bajo el arco del parque turistico artesanal de los mates burilados en cochas chico (2026) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas chico, el tambo (junin) — comunidad portadora orgullo comunitario y salvaguardia de cochas maestros y retratos"
     },
@@ -491,7 +462,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Luz Poma Canchumani",
       "brandAxis": "Oficio, Técnica y Transmisión de Saberes",
       "src": "assets/photos/FOT-24.webp",
-      "driveUrl": "https://drive.google.com/file/d/1B2QgoUXDWtNyQWL5bWUbwx91OLVCN5QQ/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C3%ADa_4_Wikicampamento_2026_en_Concepci%C3%B3n_12.jpg",
       "searchText": "fot-24 maestra irma luz poma canchumani (cochas grande) guiando paso a paso el uso del buril durante taller vivencial (2026) candy sotomayor wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma luz poma canchumani oficio, tecnica y transmision de saberes proceso y talleres"
     },
@@ -511,7 +481,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico y Cochas Grande, El Tambo (Junín)",
       "brandAxis": "Materia Prima Natural y Clasificación en Cochas",
       "src": "assets/photos/FOT-25.webp",
-      "driveUrl": "https://drive.google.com/file/d/1K2kIJ5j_mf9CfGZDljueLlGRpFyPC2_c/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/1368187-ministerio-de-cultura-fortalece-la-salvaguardia-del-mate-burilado-patrimonio-cultural-de-la-nacion",
       "searchText": "fot-25 calabazas curadas naturales de lagenaria siceraria junto a mates burilados de gran formato en jornada de cochas chico y cochas grande (2026) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas chico y cochas grande, el tambo (junin) materia prima natural y clasificacion en cochas proceso y talleres"
     },
@@ -531,7 +500,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Oficio, Técnica y Concentración Artesanal",
       "src": "assets/photos/FOT-26.webp",
-      "driveUrl": "https://drive.google.com/file/d/1bPrROBReRf2tOoPqNAye24rSTnvLB7o_/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_12.jpg",
       "searchText": "fot-26 maestro pedro veli alfaro concentrado ejecutando incisiones finas con buril en su taller guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro oficio, tecnica y concentracion artesanal proceso y talleres"
     },
@@ -551,7 +519,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Oficio, Técnica y Trabajo Manual",
       "src": "assets/photos/FOT-27.webp",
-      "driveUrl": "https://drive.google.com/file/d/12lPw6pbVHquQz6HgHInQnFei6cA-6qmo/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_14.jpg",
       "searchText": "fot-27 vista vertical del maestro pedro veli alfaro trabajando una calabaza virgen en cochas chico guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro oficio, tecnica y trabajo manual proceso y talleres"
     },
@@ -571,7 +538,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Oficio, Técnica y Entorno del Taller",
       "src": "assets/photos/FOT-28.webp",
-      "driveUrl": "https://drive.google.com/file/d/1DRLsjY4TtOY2FfxnurJP5t83fy2Y4YUs/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_15.jpg",
       "searchText": "fot-28 plano general del taller de pedro veli alfaro con mates en proceso y piezas exhibidas guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro oficio, tecnica y entorno del taller proceso y talleres"
     },
@@ -591,7 +557,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Pedro Veli Alfaro",
       "brandAxis": "Oficio, Técnica y Tradición Viva",
       "src": "assets/photos/FOT-29.webp",
-      "driveUrl": "https://drive.google.com/file/d/1CmJ-PxICsQ0Oq8t-cnrIN446GnnA6XmZ/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_burilando_en_Cochas_Chico.jpg",
       "searchText": "fot-29 maestro pedro veli alfaro sentado en su taller burilando al aire libre en cochas chico ximena priale cordova wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — pedro veli alfaro oficio, tecnica y tradicion viva proceso y talleres"
     },
@@ -611,7 +576,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Taller Irma Poma",
       "brandAxis": "Oficio, Técnica y Acabado Fondo Negro",
       "src": "assets/photos/FOT-30.webp",
-      "driveUrl": "https://drive.google.com/file/d/10tfycll8w-561Nw0OEky0T3Sy8JDZfnS/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taller_de_Arte_y_memoria_viva_del_Mantaro_mate_burilado_por_Irma_Poma_04.jpg",
       "searchText": "fot-30 manos frotando ceniza negra de ichu sobre las incisiones del mate para revelar el contraste mapachevioleta wikimedia commons cc0 cochas grande, el tambo (junin) — taller irma poma oficio, tecnica y acabado fondo negro proceso y talleres"
     },
@@ -631,7 +595,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Taller Irma Poma",
       "brandAxis": "Oficio, Técnica e Insumos Ancestrales",
       "src": "assets/photos/FOT-31.webp",
-      "driveUrl": "https://drive.google.com/file/d/1jvUdsiFJ-xHmitNd3mU4ARTeHNIr4tId/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taller_de_Arte_y_memoria_viva_del_Mantaro_mate_burilado_por_Irma_Poma_05.jpg",
       "searchText": "fot-31 preparacion artesanal del pigmento de hollin y ceniza de ichu junto a la calabaza grabada mapachevioleta wikimedia commons cc0 cochas grande, el tambo (junin) — taller irma poma oficio, tecnica e insumos ancestrales proceso y talleres"
     },
@@ -651,7 +614,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Taller Irma Poma",
       "brandAxis": "Oficio, Técnica y Acabado Tradicional",
       "src": "assets/photos/FOT-32.webp",
-      "driveUrl": "https://drive.google.com/file/d/15NguJATR4pKa1IOTHC9_1lyPJpbPAMzX/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taller_de_Arte_y_memoria_viva_del_Mantaro_mate_burilado_por_Irma_Poma_06.jpg",
       "searchText": "fot-32 aplicacion manual de aceite vegetal/linaza para fijar la ceniza y proteger la superficie del mate mapachevioleta wikimedia commons cc0 cochas grande, el tambo (junin) — taller irma poma oficio, tecnica y acabado tradicional proceso y talleres"
     },
@@ -671,7 +633,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Taller Irma Poma",
       "brandAxis": "Transmisión de Saberes y Participación",
       "src": "assets/photos/FOT-33.webp",
-      "driveUrl": "https://drive.google.com/file/d/1iAV9etlZjNJ-EpWirULvwqXE9QClsCQs/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taller_de_Arte_y_memoria_viva_del_Mantaro_mate_burilado_por_Irma_Poma_09.jpg",
       "searchText": "fot-33 maestra irma poma acompanando el aprendizaje practico de una participante en taller vivencial mapachevioleta wikimedia commons cc0 cochas grande, el tambo (junin) — taller irma poma transmision de saberes y participacion proceso y talleres"
     },
@@ -691,7 +652,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Taller Irma Poma",
       "brandAxis": "Oficio, Técnica y Herramienta Tradicional",
       "src": "assets/photos/FOT-34.webp",
-      "driveUrl": "https://drive.google.com/file/d/17FUECbG34HkzcduMc_hg0c-DAIaCCNa6/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taller_de_Arte_y_memoria_viva_del_Mantaro_mate_burilado_por_Irma_Poma_12.jpg",
       "searchText": "fot-34 primer plano de las manos de irma poma sujetando el buril de mango de madera sobre la calabaza mapachevioleta wikimedia commons cc0 cochas grande, el tambo (junin) — taller irma poma oficio, tecnica y herramienta tradicional proceso y talleres"
     },
@@ -711,7 +671,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico y Cochas Grande, El Tambo (Junín)",
       "brandAxis": "Oficio, Técnica y Valoración del Trabajo Manual",
       "src": "assets/photos/FOT-35.webp",
-      "driveUrl": "https://drive.google.com/file/d/1u-52YiXtNMM2CNuvi5jR288Kxi6ANe7N/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/1368187-ministerio-de-cultura-fortalece-la-salvaguardia-del-mate-burilado-patrimonio-cultural-de-la-nacion",
       "searchText": "fot-35 detalle macro oficial de manos de artesana tallando con buril en cochas (mincult, 2026) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas chico y cochas grande, el tambo (junin) oficio, tecnica y valoracion del trabajo manual proceso y talleres"
     },
@@ -731,7 +690,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas, El Tambo (Junín) — Taller Sanabria-Núñez",
       "brandAxis": "Oficio, Técnica y Continuidad Generacional",
       "src": "assets/photos/FOT-36.webp",
-      "driveUrl": "https://drive.google.com/file/d/1sXsyfgm9ktTQCC22bJWATEoelmZO_kpS/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/314754-los-mates-burilados-y-bordados-del-taller-sanabria-nunez-estan-en-ruraqmaki-pe",
       "searchText": "fot-36 maestro del taller sanabria-nunez trabajando concentrado en su taller de cochas (2020) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas, el tambo (junin) — taller sanabria-nunez oficio, tecnica y continuidad generacional proceso y talleres"
     },
@@ -751,7 +709,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas, El Tambo (Junín) — Taller Sanabria-Núñez",
       "brandAxis": "Oficio, Técnica y Precisión Artística",
       "src": "assets/photos/FOT-37.webp",
-      "driveUrl": "https://drive.google.com/file/d/1_nNOcC3Co80fzXf5fQQG1recH0qf3DO0/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/314754-los-mates-burilados-y-bordados-del-taller-sanabria-nunez-estan-en-ruraqmaki-pe",
       "searchText": "fot-37 macrofotografia de alta definicion del buril trazando finos surcos sobre la calabaza en el taller sanabria-nunez de cochas (5184x3456) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas, el tambo (junin) — taller sanabria-nunez oficio, tecnica y precision artistica proceso y talleres"
     },
@@ -771,7 +728,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Narrativa Iconográfica y Libros Circulares",
       "src": "assets/photos/FOT-38.webp",
-      "driveUrl": "https://drive.google.com/file/d/16i3N1QIg-Z7QByQj15M0WxXU9__0wvDa/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_by_Irma_Poma_depicting_a_marriage_scene.jpg",
       "searchText": "fot-38 macrofotografia de relato secuencial 'el matrimonio' grabado con texto e ilustracion por irma poma h.dav.are wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma poma canchumani narrativa iconografica y libros circulares obras e iconografia"
     },
@@ -791,7 +747,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Narrativa Iconográfica y Sabiduría Agrícola",
       "src": "assets/photos/FOT-39.webp",
-      "driveUrl": "https://drive.google.com/file/d/1D33iUqbSUKjWwIuJE_f32VgHmnyVYZky/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_by_Irma_Poma_depicting_traditional_activities_by_month.jpg",
       "searchText": "fot-39 detalle macro del calendario agricola mensual (junio-octubre) narrado en mate por irma poma h.dav.are wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma poma canchumani narrativa iconografica y sabiduria agricola obras e iconografia"
     },
@@ -811,7 +766,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Narrativa Iconográfica y Crónica Social",
       "src": "assets/photos/FOT-40.webp",
-      "driveUrl": "https://drive.google.com/file/d/1xgX3eaE7uLyGCnFBz0SMZ5kB-kj1H2g9/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_elaborado_por_Irma_Poma_Canchumani_01.jpg",
       "searchText": "fot-40 detalle de escena agricola con tractor y trabajo comunal burilado en la obra de irma poma guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma poma canchumani narrativa iconografica y cronica social obras e iconografia"
     },
@@ -831,7 +785,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Narrativa Iconográfica y Maestría Figurativa",
       "src": "assets/photos/FOT-41.webp",
-      "driveUrl": "https://drive.google.com/file/d/1fomwcBdMTFa74SWl0ut0d_6dvJsWBRUp/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_elaborado_por_Irma_Poma_Canchumani_02.jpg",
       "searchText": "fot-41 mate piriforme con retrato figurativo femenino rodeado de flora andina, por irma poma guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma poma canchumani narrativa iconografica y maestria figurativa obras e iconografia"
     },
@@ -851,7 +804,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Narrativa Iconográfica y Sincretismo Andino",
       "src": "assets/photos/FOT-42.webp",
-      "driveUrl": "https://drive.google.com/file/d/1VjBbqgnAYBrrMUS-H_ZMLFc2nzJqCRWk/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_elaborado_por_Irma_Poma_Canchumani_03.jpg",
       "searchText": "fot-42 mate piriforme pirograbado con inscripcion 'tatay' y escenas devocionales de irma poma guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma poma canchumani narrativa iconografica y sincretismo andino obras e iconografia"
     },
@@ -871,7 +823,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Innovación Técnica y Estilo Primavera",
       "src": "assets/photos/FOT-43.webp",
-      "driveUrl": "https://drive.google.com/file/d/1AWsCGyLvxMXfGTLLXkvhircup0Tv64No/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_elaborado_por_Irma_Poma_Canchumani_04.jpg",
       "searchText": "fot-43 mate burilado en tecnica de tenido fucsia (estilo primavera) con trazo blanco contrastante guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma poma canchumani innovacion tecnica y estilo primavera obras e iconografia"
     },
@@ -891,7 +842,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Innovación Técnica y Estética Contemporánea",
       "src": "assets/photos/FOT-44.webp",
-      "driveUrl": "https://drive.google.com/file/d/1pAUDTLL9PS0XXoJVujpScHcAaRD3U2fU/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_elaborado_por_Irma_Poma_Canchumani_05.jpg",
       "searchText": "fot-44 detalle de mate tenido en rojo intenso con fauna y flora incisa en fina filigrana blanca guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma poma canchumani innovacion tecnica y estetica contemporanea obras e iconografia"
     },
@@ -911,7 +861,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Narrativa Iconográfica y Técnica de Quemado",
       "src": "assets/photos/FOT-45.webp",
-      "driveUrl": "https://drive.google.com/file/d/1faCpolgKJoEGpfzZZG3RCxA7hEOJBUOW/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_elaborado_por_Irma_Poma_Canchumani_07.jpg",
       "searchText": "fot-45 mate estilizado de cuello alargado con sombreado pirograbado en tonos dorados y ocres guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas grande, el tambo (junin) — irma poma canchumani narrativa iconografica y tecnica de quemado obras e iconografia"
     },
@@ -931,7 +880,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Narrativa Iconográfica y Costumbres Andinas",
       "src": "assets/photos/FOT-46.webp",
-      "driveUrl": "https://drive.google.com/file/d/1-K0ucRxMuTOkzn4wzKgQB_bweVTKPyTg/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_elaborado_por_Irma_Poma_Canchumani_08.jpg",
       "searchText": "fot-46 mate de gran volumen con franja de 'costumbres' y densa composicion narrativa por irma poma nayda mena wikimedia commons cc0 cochas grande, el tambo (junin) — irma poma canchumani narrativa iconografica y costumbres andinas obras e iconografia"
     },
@@ -951,7 +899,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Narrativa Iconográfica y Estética Textil",
       "src": "assets/photos/FOT-47.webp",
-      "driveUrl": "https://drive.google.com/file/d/1KCg9gWl-lTpbpAwSMPV9u6gYhIV2LRHF/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado_elaborado_por_Irma_Poma_Canchumani_09.jpg",
       "searchText": "fot-47 mate vertical de silueta alargada con escenas pastoriles sobre manta andina multicolor nayda mena wikimedia commons cc0 cochas grande, el tambo (junin) — irma poma canchumani narrativa iconografica y estetica textil obras e iconografia"
     },
@@ -971,7 +918,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico y Cochas Grande, El Tambo (Junín)",
       "brandAxis": "Fotografía de Producto / Biblioteca Digital",
       "src": "assets/photos/FOT-48.webp",
-      "driveUrl": "https://drive.google.com/file/d/1nehk3eJPTYNp6tD2UeoUe1-jgRjnb0Rl/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mate_burilado.jpg",
       "searchText": "fot-48 fotografia de estudio sobre fondo blanco puro de un mate burilado en fondo negro de cochas con escenas festivas guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico y cochas grande, el tambo (junin) fotografia de producto / biblioteca digital obras e iconografia"
     },
@@ -991,7 +937,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo (Junín) — Irma Poma Canchumani",
       "brandAxis": "Narrativa Iconográfica y Testimonio Rural",
       "src": "assets/photos/FOT-49.webp",
-      "driveUrl": "https://drive.google.com/file/d/1FKCwnrzeJTdiqKQqMxYwCOCcj01hC38w/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taller_de_Arte_y_memoria_viva_del_Mantaro_mate_burilado_por_Irma_Poma_02.jpg",
       "searchText": "fot-49 primer plano de dibujo burilado representando la siembra mecanizada y el campo andino mapachevioleta wikimedia commons cc0 cochas grande, el tambo (junin) — irma poma canchumani narrativa iconografica y testimonio rural obras e iconografia"
     },
@@ -1011,7 +956,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas, El Tambo (Junín)",
       "brandAxis": "Narrativa Iconográfica y Vida Cotidiana",
       "src": "assets/photos/FOT-50.webp",
-      "driveUrl": "https://drive.google.com/file/d/1iHQPhId1xh_jharIq7-oQ_na1py4CtpK/view",
       "sourceUrl": "https://www.flickr.com/photos/147751548@N03/52566890979",
       "searchText": "fot-50 mate burilado con escena campesina y pastoreo iluminado con luz lateral en cochas francesco pesciarelli flickr creative commons cc by-nc-nd 2.0 cochas, el tambo (junin) narrativa iconografica y vida cotidiana obras e iconografia"
     },
@@ -1031,7 +975,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín)",
       "brandAxis": "Diversidad Técnica y Estilo Primavera",
       "src": "assets/photos/FOT-51.webp",
-      "driveUrl": "https://drive.google.com/file/d/1rHf87GKatkfyRBdYsmJyhSo8CPnKTnqI/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/1368187-ministerio-de-cultura-fortalece-la-salvaguardia-del-mate-burilado-patrimonio-cultural-de-la-nacion",
       "searchText": "fot-51 exhibicion de mates burilados policromados estilo primavera y pieza zoomorfa de ave en cochas (2026) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas chico, el tambo (junin) diversidad tecnica y estilo primavera obras e iconografia"
     },
@@ -1051,7 +994,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo — Irma Poma Canchumani (Subasta MALI 2024)",
       "brandAxis": "Legitimación en Arte Contemporáneo y Museos",
       "src": "assets/photos/FOT-52.webp",
-      "driveUrl": "https://drive.google.com/file/d/1O9pCbDNSPvB9c7lCtPli2_2dxAAScIJX/view",
       "sourceUrl": "https://lotes.subasta.mali.pe/online-auctions/mali--museo-de-arte-de-lima/irma-poma-tejiendo-la-manta-2024-6698953",
       "searchText": "fot-52 obra «tejiendo la manta» (2024) de la maestra cochasina irma poma canchumani catalogada por el mali museo de arte de lima (mali) / obra de irma poma canchumani museo de arte de lima (mali) derechos de catalogo de subasta mali (uso academico/referencial) cochas grande, el tambo — irma poma canchumani (subasta mali 2024) legitimacion en arte contemporaneo y museos museos y patrimonio"
     },
@@ -1071,7 +1013,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo — ALQA Galería",
       "brandAxis": "Estética de Galería y Alto Valor Artístico",
       "src": "assets/photos/FOT-53.webp",
-      "driveUrl": "https://drive.google.com/file/d/1aJWHl3qdUub6wOEewc3jhX7Sw4yNF494/view",
       "sourceUrl": "https://alqagaleria.com/Mate-Burilado-Historia-Andina-0267-94",
       "searchText": "fot-53 pieza museable «historia andina» (sku 0267-94) en estilo fondo negro de cochas grande, alqa galeria alqa — galeria de expresiones andinas alqa galeria de expresiones andinas catalogo de galeria (uso academico/referencial) cochas grande, el tambo — alqa galeria estetica de galeria y alto valor artistico museos y patrimonio"
     },
@@ -1091,7 +1032,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Grande, El Tambo — Apolonia Dorregaray Veli",
       "brandAxis": "Historia del Arte Popular y Pioneros",
       "src": "assets/photos/FOT-54.webp",
-      "driveUrl": "https://drive.google.com/file/d/19TI4IaEN20zpnHrBlj38HLuT-18EgDTi/view",
       "sourceUrl": "https://www.gob.pe/institucion/cultura/noticias/47305-muestra-de-los-mates-burilados-de-apolonia-dorregaray-en-el-ministerio-de-cultura",
       "searchText": "fot-54 vitrina de la exposicion homenaje por el centenario de la gran maestra cochasina apolonia dorregaray veli (1914–2014) ministerio de cultura del peru (archivo institucional) ministerio de cultura del peru (gob.pe) archivo oficial gob.pe (uso educativo/documental) cochas grande, el tambo — apolonia dorregaray veli historia del arte popular y pioneros museos y patrimonio"
     },
@@ -1111,7 +1051,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín)",
       "brandAxis": "Patrimonio Cultural de la Nación (R.V.M. 022-2013)",
       "src": "assets/photos/FOT-55.webp",
-      "driveUrl": "https://drive.google.com/file/d/1Ei-8RaQy5RsWSmuIc49pDt9fveikfcTu/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artesanas_y_artesanos_del_mate_burilado_01.jpg",
       "searchText": "fot-55 ceremonia conmemorativa por la declaratoria de patrimonio cultural de la nacion en el parque de los mates burilados de cochas chico guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) patrimonio cultural de la nacion (r.v.m. 022-2013) museos y patrimonio"
     },
@@ -1131,7 +1070,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Casa-Museo Veli",
       "brandAxis": "Casas-Museo Familiares de Cochas",
       "src": "assets/photos/FOT-56.webp",
-      "driveUrl": "https://drive.google.com/file/d/1DkWzjrjtV7OxY0BRBJNXQbcclfdjNcdE/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_04.jpg",
       "searchText": "fot-56 coleccion patrimonial exhibida en las vitrinas de la casa-museo de pedro veli alfaro en cochas chico guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — casa-museo veli casas-museo familiares de cochas museos y patrimonio"
     },
@@ -1151,7 +1089,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Familia Veli",
       "brandAxis": "Casas-Museo Familiares de Cochas",
       "src": "assets/photos/FOT-57.webp",
-      "driveUrl": "https://drive.google.com/file/d/1xP6lWYtS-e8Poxh21p1JCKHxpmNal6Pj/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lidia_Veli_03.jpg",
       "searchText": "fot-57 sala de exposicion de artesanias veli en cochas chico con piezas historicas en fondo negro y estilo primavera guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — familia veli casas-museo familiares de cochas museos y patrimonio"
     },
@@ -1171,7 +1108,6 @@ window.MB_DATA = {
       "regionMaster": "Cochas Chico, El Tambo (Junín) — Casa-Museo Veli",
       "brandAxis": "Patrimonio Familiar y Museografía Local",
       "src": "assets/photos/FOT-58.webp",
-      "driveUrl": "https://drive.google.com/file/d/1ZycvA9usQ4h_trw0JfZe4QdcZX_Y_53v/view",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pedro_Veli_Alfaro_11.jpg",
       "searchText": "fot-58 mate monumental costumbrista en la galeria museografica familiar de pedro veli alfaro en cochas chico guillermo carlos gomez wikimedia commons cc by-sa 4.0 cochas chico, el tambo (junin) — casa-museo veli patrimonio familiar y museografia local museos y patrimonio"
     }
@@ -1634,8 +1570,16 @@ window.MB_DATA = {
       "author": "Ministerio de Cultura del Perú (18 de marzo de 2013)",
       "sizeHuman": "544 KB",
       "url": "https://serviciosweb.cultura.gob.pe/dpcn/download?code=121_1.pdf",
-      "driveUrl": "https://drive.google.com/file/d/1UI1niM1aoU_YzWt39uCRfPg_oyDpaj4R/view",
-      "filename": "Ministerio_de_Cultura_Peru_-_RVM_022_2013_Patrimonio_Mate_Burilado_Cochas.pdf"
+      "filename": "Ministerio_de_Cultura_Peru_-_RVM_022_2013_Patrimonio_Mate_Burilado_Cochas.pdf",
+      "docKey": "rvm-022",
+      "shortLabel": "Resolución Viceministerial N.° 022-2013",
+      "localPdf": "assets/docs/RVM_022_2013_Cochas.pdf",
+      "pages": [
+        "assets/docs/pages/rvm-022-p1.webp",
+        "assets/docs/pages/rvm-022-p2.webp",
+        "assets/docs/pages/rvm-022-p3.webp",
+        "assets/docs/pages/rvm-022-p4.webp"
+      ]
     },
     {
       "id": "PDF-02",
@@ -1643,8 +1587,15 @@ window.MB_DATA = {
       "author": "Dirección de Patrimonio Inmaterial Contemporáneo — Ministerio de Cultura (5 de marzo de 2013)",
       "sizeHuman": "1.52 MB",
       "url": "https://serviciosweb.cultura.gob.pe/dpcn/download?code=121_2.pdf&6666590",
-      "driveUrl": "https://drive.google.com/file/d/176aiLR46ZNWc-u-JasX6ckKGlV45a-O3/view",
-      "filename": "Ministerio_de_Cultura_Peru_-_Declaratoria_Patrimonio_Cultural_Mate_Burilado_Cochas_2013.pdf"
+      "filename": "Ministerio_de_Cultura_Peru_-_Declaratoria_Patrimonio_Cultural_Mate_Burilado_Cochas_2013.pdf",
+      "docKey": "inf-056",
+      "shortLabel": "Informe Técnico N.° 056-2013",
+      "localPdf": "assets/docs/Informe_Tecnico_056_2013_Cochas.pdf",
+      "pages": [
+        "assets/docs/pages/inf-056-p1.webp",
+        "assets/docs/pages/inf-056-p2.webp",
+        "assets/docs/pages/inf-056-p3.webp"
+      ]
     }
   ]
 };
