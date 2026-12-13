@@ -180,31 +180,17 @@
     });
   });
 
-  // Scroll-Spy sobre secciones
-  const navTargets = Array.prototype.slice.call(document.querySelectorAll("main > section[id]"));
-  const allNavLinks = Array.prototype.slice.call(document.querySelectorAll("[data-nav-target]"));
-
-  function highlightNav(id) {
-    allNavLinks.forEach(function (el) {
-      el.classList.toggle("active", el.dataset.navTarget === id);
-    });
-  }
-
-  if ("IntersectionObserver" in window && navTargets.length) {
-    const navObs = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            highlightNav(entry.target.id);
-          }
-        });
-      },
-      { rootMargin: "-35% 0px -55% 0px", threshold: 0.01 }
-    );
-    navTargets.forEach(function (sec) {
-      navObs.observe(sec);
-    });
-  }
+  // Marcado activo por página actual (Cabecera, Cajón, Footer y Barra Móvil)
+  const activePageKey = (document.body && document.body.dataset.page) || "inicio";
+  document.querySelectorAll("[data-page-link]").forEach(function (el) {
+    const isAct = el.dataset.pageLink === activePageKey;
+    el.classList.toggle("active", isAct);
+    if (isAct) {
+      el.setAttribute("aria-current", "page");
+    } else {
+      el.removeAttribute("aria-current");
+    }
+  });
 
   // Revelado suave por faja
   if ("IntersectionObserver" in window && !reducedMotion) {
@@ -331,7 +317,9 @@
     });
   }
 
-  selectWheelStation(0);
+  if (wheelSpokeBtns.length || wheelRotor) {
+    selectWheelStation(0);
+  }
 
   // =========================================================================
   // 4. Comparador de 4 Técnicas y Texturas Generadas (Faja III)
@@ -483,7 +471,9 @@
     });
   }
 
-  selectTechnique("corteza");
+  if (techTabBtns.length || techTextureImg) {
+    selectTechnique("corteza");
+  }
 
   // =========================================================================
   // 5. Biblioteca Visual Curada de Cochas (58 Fotos + Lightbox Biselado)
@@ -683,6 +673,11 @@
     catalogCatChipBtns.forEach(function (b) {
       b.classList.toggle("active", b.dataset.cat === "all");
     });
+    if (window.location.search) {
+      try {
+        history.replaceState(null, "", window.location.pathname);
+      } catch (e) {}
+    }
     applyCatalogFilters();
   }
 
@@ -720,9 +715,36 @@
         }
       }
     });
-  }
 
-  applyCatalogFilters();
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const qParam = params.get("q");
+      const catParam = params.get("cat");
+      const licParam = params.get("license");
+      const photoParam = params.get("photo");
+      if (qParam) {
+        catalogState.query = qParam;
+        catalogState.limit = 30;
+        if (catalogSearch) catalogSearch.value = qParam;
+      }
+      if (catParam && ["all", "01", "02", "03", "04"].indexOf(catParam) !== -1) {
+        catalogState.cat = catParam;
+        catalogCatChipBtns.forEach(function (b) {
+          b.classList.toggle("active", b.dataset.cat === catParam);
+        });
+      }
+      if (licParam && ["all", "libre", "institucional", "nc"].indexOf(licParam) !== -1) {
+        catalogState.license = licParam;
+        if (catalogLicenseSelect) catalogLicenseSelect.value = licParam;
+      }
+      applyCatalogFilters();
+      if (photoParam) {
+        openLightboxById(photoParam);
+      }
+    } catch (e) {
+      applyCatalogFilters();
+    }
+  }
 
   // =========================================================================
   // Lightbox Biselado / Bottom Sheet Móvil
@@ -808,7 +830,7 @@
 
   function stepLightbox(delta) {
     if (!activeLightboxPhoto) return;
-    const pool = filteredPhotos.length ? filteredPhotos : DATA.photos;
+    const pool = (catalogGrid && filteredPhotos.length) ? filteredPhotos : DATA.photos;
     let idx = pool.findIndex(function (p) {
       return p.id === activeLightboxPhoto.id;
     });
@@ -882,19 +904,23 @@
   document.querySelectorAll(".master-filter-btn").forEach(function (btn) {
     btn.addEventListener("click", function () {
       const q = btn.dataset.query || "";
-      catalogState.cat = "all";
-      catalogState.license = "all";
-      catalogState.query = q;
-      catalogState.limit = 24;
-      if (catalogSearch) catalogSearch.value = q;
-      if (catalogLicenseSelect) catalogLicenseSelect.value = "all";
-      catalogCatChipBtns.forEach(function (b) {
-        b.classList.toggle("active", b.dataset.cat === "all");
-      });
-      applyCatalogFilters();
-      const bibEl = document.getElementById("biblioteca");
-      if (bibEl) bibEl.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
-      showToast("Biblioteca filtrada por: " + q);
+      if (catalogGrid) {
+        catalogState.cat = "all";
+        catalogState.license = "all";
+        catalogState.query = q;
+        catalogState.limit = 24;
+        if (catalogSearch) catalogSearch.value = q;
+        if (catalogLicenseSelect) catalogLicenseSelect.value = "all";
+        catalogCatChipBtns.forEach(function (b) {
+          b.classList.toggle("active", b.dataset.cat === "all");
+        });
+        applyCatalogFilters();
+        const bibEl = document.getElementById("biblioteca");
+        if (bibEl) bibEl.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
+        showToast("Biblioteca filtrada por: " + q);
+      } else {
+        window.location.href = "biblioteca.html?q=" + encodeURIComponent(q);
+      }
     });
   });
 
@@ -908,16 +934,7 @@
       count: "27 fotografías y 7 documentales verificados de Cochas Chico",
       btnLabel: "Explorar 27 fotos de Cochas Chico",
       action: function () {
-        catalogState.cat = "all";
-        catalogState.license = "all";
-        catalogState.query = "Cochas Chico";
-        catalogState.limit = 30;
-        if (catalogSearch) catalogSearch.value = "Cochas Chico";
-        catalogCatChipBtns.forEach(function (b) {
-          b.classList.toggle("active", b.dataset.cat === "all");
-        });
-        applyCatalogFilters();
-        document.getElementById("biblioteca").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
+        window.location.href = "biblioteca.html?q=Cochas%20Chico";
       }
     },
     "casas-museo": {
@@ -929,16 +946,7 @@
       count: "19 fotografías de la Familia Veli + 7 registros de casas-museo",
       btnLabel: "Explorar Casa-Museo y Familia Veli (19)",
       action: function () {
-        catalogState.cat = "all";
-        catalogState.license = "all";
-        catalogState.query = "Veli";
-        catalogState.limit = 24;
-        if (catalogSearch) catalogSearch.value = "Veli";
-        catalogCatChipBtns.forEach(function (b) {
-          b.classList.toggle("active", b.dataset.cat === "all");
-        });
-        applyCatalogFilters();
-        document.getElementById("biblioteca").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
+        window.location.href = "biblioteca.html?q=Veli";
       }
     },
     "cochas-grande": {
@@ -950,16 +958,7 @@
       count: "28 fotografías documentales + modelos 3D de Cochas Grande",
       btnLabel: "Explorar 28 fotos de Cochas Grande",
       action: function () {
-        catalogState.cat = "all";
-        catalogState.license = "all";
-        catalogState.query = "Cochas Grande";
-        catalogState.limit = 30;
-        if (catalogSearch) catalogSearch.value = "Cochas Grande";
-        catalogCatChipBtns.forEach(function (b) {
-          b.classList.toggle("active", b.dataset.cat === "all");
-        });
-        applyCatalogFilters();
-        document.getElementById("biblioteca").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
+        window.location.href = "biblioteca.html?q=Cochas%20Grande";
       }
     },
     "ruta-el-tambo": {
@@ -971,9 +970,7 @@
       count: "Documentales VID-13 (Circuito Cochas) y VID-15 (Parque de Cochas Chico)",
       btnLabel: "Ver recorridos en la Videoteca de Cochas",
       action: function () {
-        selectAvTab("videos");
-        selectVideoGroup("documentales");
-        document.getElementById("audiovisual").scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth" });
+        window.location.href = "audiovisual.html?tab=videos&vgroup=documentales";
       }
     }
   };
@@ -1044,7 +1041,9 @@
     });
   }
 
-  selectTerritory("cochas-chico");
+  if (territoryChipBtns.length || territorySvgNodes.length) {
+    selectTerritory("cochas-chico");
+  }
 
   // =========================================================================
   // 7. Hub Audiovisual, 3D y Directorios/PDFs de Cochas (Faja VI — 37 Recursos)
@@ -1052,17 +1051,164 @@
   const avTabBtns = Array.prototype.slice.call(document.querySelectorAll("#avTabs [data-av-tab]"));
   const avSubfilters = document.getElementById("avSubfilters");
   const avSubBtns = Array.prototype.slice.call(document.querySelectorAll("#avSubfilters [data-vgroup]"));
+  const avNoticeBanner = document.getElementById("avNoticeBanner");
   const avStatsLabel = document.getElementById("avStatsLabel");
   const avGrid = document.getElementById("avGrid");
 
   let activeAvTab = "videos";
   let activeVideoGroup = "all";
 
+  function extractYtId(v) {
+    if (v && v.youtubeId) return v.youtubeId;
+    const m = String((v && v.url) || "").match(/(?:v=|youtu\.be\/|shorts\/)([A-Za-z0-9_-]{11})/);
+    return m ? m[1] : "";
+  }
+
+  function extractSketchfabUid(mItem) {
+    if (mItem && mItem.sketchfabUid) return mItem.sketchfabUid;
+    return String((mItem && mItem.url) || "").replace(/\/+$/, "").split("-").pop() || "";
+  }
+
+  function buildStageTriggerHtml(kind, itemId, embedId, url, title, thumbSrc, badgeText) {
+    const isYt = kind === "video";
+    const dataAttr = isYt ? 'data-play-yt="' + escapeHtml(embedId) + '"' : 'data-play-3d="' + escapeHtml(embedId) + '"';
+    const actionLabel = isYt ? "Reproducir aquí" : "Explorar 3D aquí";
+    const ariaPrefix = isYt ? "Reproducir aquí video: " : "Explorar aquí modelo 3D: ";
+    const iconHref = isYt ? "#ico-play" : "#ico-3d";
+
+    return (
+      '<button type="button" class="av-play-trigger" ' +
+      dataAttr +
+      ' data-media-id="' +
+      escapeHtml(itemId) +
+      '" data-media-url="' +
+      escapeHtml(url) +
+      '" data-media-title="' +
+      escapeHtml(title) +
+      '" aria-label="' +
+      escapeHtml(ariaPrefix + title) +
+      '">' +
+      '<img src="' +
+      escapeHtml(thumbSrc) +
+      '" alt="' +
+      escapeHtml("Miniatura de " + title) +
+      '" loading="lazy" />' +
+      '<span class="av-video-scrim" aria-hidden="true"></span>' +
+      '<span class="av-stage-badge">' +
+      escapeHtml(badgeText) +
+      "</span>" +
+      '<span class="av-play-center" aria-hidden="true">' +
+      '<span class="av-play-btn-visual"><svg width="24" height="24"><use href="' +
+      iconHref +
+      '" /></svg></span>' +
+      '<span class="av-play-label">' +
+      actionLabel +
+      "</span>" +
+      "</span>" +
+      "</button>"
+    );
+  }
+
+  function restoreCardStage(cardEl) {
+    if (!cardEl) return;
+    const stage = cardEl.querySelector(".av-video-stage");
+    if (!stage) return;
+    const kind = cardEl.dataset.kind || "video";
+    const itemId = cardEl.dataset.mediaId || "";
+    const embedId = cardEl.dataset.embedId || "";
+    const url = cardEl.dataset.mediaUrl || "";
+    const title = cardEl.dataset.mediaTitle || "";
+    const thumb = cardEl.dataset.thumb || "";
+    const badge = cardEl.dataset.badge || "";
+
+    stage.innerHTML = buildStageTriggerHtml(kind, itemId, embedId, url, title, thumb, badge);
+    cardEl.classList.remove("is-playing");
+
+    const toggleBtn = cardEl.querySelector(".play-video-inline-btn, .play-3d-inline-btn");
+    if (toggleBtn) {
+      toggleBtn.textContent = kind === "video" ? "▶ Reproducir aquí" : "↻ Explorar 3D aquí";
+      toggleBtn.setAttribute("aria-pressed", "false");
+    }
+  }
+
+  function resetPlayingStages(exceptCard) {
+    if (!avGrid) return;
+    avGrid.querySelectorAll(".av-media-card.is-playing").forEach(function (card) {
+      if (card !== exceptCard) {
+        restoreCardStage(card);
+      }
+    });
+  }
+
+  function mountInlineYouTube(cardEl, ytId, url, title) {
+    if (!cardEl || !ytId) return;
+    if (cardEl.classList.contains("is-playing")) {
+      restoreCardStage(cardEl);
+      return;
+    }
+    if (window.location.protocol === "file:") {
+      window.open(url, "_blank", "noopener,noreferrer");
+      showToast("Abriendo en YouTube (la reproducción dentro de la web requiere la versión en línea).");
+      return;
+    }
+
+    resetPlayingStages(cardEl);
+    const stage = cardEl.querySelector(".av-video-stage");
+    if (!stage) return;
+
+    stage.innerHTML =
+      '<iframe class="av-embed-iframe" src="https://www.youtube.com/embed/' +
+      escapeHtml(ytId) +
+      '?autoplay=1&rel=0" title="' +
+      escapeHtml(title) +
+      '" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+    cardEl.classList.add("is-playing");
+
+    const toggleBtn = cardEl.querySelector(".play-video-inline-btn");
+    if (toggleBtn) {
+      toggleBtn.textContent = "■ Detener video";
+      toggleBtn.setAttribute("aria-pressed", "true");
+    }
+  }
+
+  function mountInlineSketchfab(cardEl, uid, url, title) {
+    if (!cardEl || !uid) return;
+    if (cardEl.classList.contains("is-playing")) {
+      restoreCardStage(cardEl);
+      return;
+    }
+    if (window.location.protocol === "file:") {
+      window.open(url, "_blank", "noopener,noreferrer");
+      showToast("Abriendo en Sketchfab (el visor 3D integrado requiere la versión en línea).");
+      return;
+    }
+
+    resetPlayingStages(cardEl);
+    const stage = cardEl.querySelector(".av-video-stage");
+    if (!stage) return;
+
+    stage.innerHTML =
+      '<iframe class="av-embed-iframe" src="https://sketchfab.com/models/' +
+      escapeHtml(uid) +
+      '/embed?autostart=1&ui_theme=dark" title="' +
+      escapeHtml(title) +
+      '" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen></iframe>';
+    cardEl.classList.add("is-playing");
+
+    const toggleBtn = cardEl.querySelector(".play-3d-inline-btn");
+    if (toggleBtn) {
+      toggleBtn.textContent = "■ Cerrar 3D";
+      toggleBtn.setAttribute("aria-pressed", "true");
+    }
+  }
+
   function renderAudiovisualGrid() {
     if (!avGrid) return;
 
     if (activeAvTab === "videos") {
+      avGrid.className = "av-media-grid";
       if (avSubfilters) avSubfilters.style.display = "flex";
+      if (avNoticeBanner) avNoticeBanner.style.display = "flex";
       const items = DATA.videos.filter(function (v) {
         return activeVideoGroup === "all" || v.categoryGroup === activeVideoGroup;
       });
@@ -1071,14 +1217,30 @@
       }
       avGrid.innerHTML = items
         .map(function (v) {
+          const ytId = extractYtId(v);
+          const thumbSrc = v.thumb || ("assets/media-thumbs/" + v.id + ".webp");
+          const badgeText = v.id + " · " + v.category;
           return (
-            '<article class="chamfer-shadow">' +
+            '<article class="chamfer-shadow av-media-card" data-kind="video" data-media-id="' +
+            escapeHtml(v.id) +
+            '" data-embed-id="' +
+            escapeHtml(ytId) +
+            '" data-media-url="' +
+            escapeHtml(v.url) +
+            '" data-media-title="' +
+            escapeHtml(v.title) +
+            '" data-thumb="' +
+            escapeHtml(thumbSrc) +
+            '" data-badge="' +
+            escapeHtml(badgeText) +
+            '">' +
             '<div class="chamfer-box elevated av-card">' +
+            '<div class="av-video-stage">' +
+            buildStageTriggerHtml("video", v.id, ytId, v.url, v.title, thumbSrc, badgeText) +
+            "</div>" +
             '<div class="av-card-header">' +
             '<span class="mono-code">' +
-            escapeHtml(v.id) +
-            " · " +
-            escapeHtml(v.category) +
+            escapeHtml(badgeText) +
             "</span>" +
             '<svg width="20" height="20" style="color:var(--mb-accent); flex-shrink:0;" aria-hidden="true"><use href="#ico-video" /></svg>' +
             "</div>" +
@@ -1097,9 +1259,18 @@
             escapeHtml(v.campaignUse) +
             "</div>" +
             '<div class="av-card-footer">' +
+            '<button type="button" class="mb-btn-bisel mb-btn-sm play-video-inline-btn" data-play-yt="' +
+            escapeHtml(ytId) +
+            '" data-media-id="' +
+            escapeHtml(v.id) +
+            '" data-media-url="' +
+            escapeHtml(v.url) +
+            '" data-media-title="' +
+            escapeHtml(v.title) +
+            '" aria-pressed="false">▶ Reproducir aquí</button>' +
             '<a href="' +
             escapeHtml(v.url) +
-            '" target="_blank" rel="noopener noreferrer" class="mb-btn-bisel mb-btn-sm">Ver en YouTube ↗</a>' +
+            '" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">YouTube ↗</a>' +
             '<button type="button" class="mb-btn-surco mb-btn-sm copy-av-btn" data-cite="' +
             escapeHtml(v.author + ". «" + v.title + "» [" + v.id + "]. YouTube: " + v.url) +
             '">Copiar cita</button>' +
@@ -1110,20 +1281,38 @@
         })
         .join("");
     } else if (activeAvTab === "models3d") {
+      avGrid.className = "av-media-grid";
       if (avSubfilters) avSubfilters.style.display = "none";
+      if (avNoticeBanner) avNoticeBanner.style.display = "flex";
       if (avStatsLabel) {
         avStatsLabel.textContent = "Mostrando " + DATA.models3d.length + " modelos 3D de Cochas en Sketchfab";
       }
       avGrid.innerHTML = DATA.models3d
         .map(function (m) {
+          const uid = extractSketchfabUid(m);
+          const thumbSrc = m.thumb || ("assets/media-thumbs/" + m.id + ".webp");
+          const badgeText = m.id + " · " + m.type;
           return (
-            '<article class="chamfer-shadow">' +
+            '<article class="chamfer-shadow av-media-card" data-kind="3d" data-media-id="' +
+            escapeHtml(m.id) +
+            '" data-embed-id="' +
+            escapeHtml(uid) +
+            '" data-media-url="' +
+            escapeHtml(m.url) +
+            '" data-media-title="' +
+            escapeHtml(m.title) +
+            '" data-thumb="' +
+            escapeHtml(thumbSrc) +
+            '" data-badge="' +
+            escapeHtml(badgeText) +
+            '">' +
             '<div class="chamfer-box elevated av-card">' +
+            '<div class="av-video-stage">' +
+            buildStageTriggerHtml("3d", m.id, uid, m.url, m.title, thumbSrc, badgeText) +
+            "</div>" +
             '<div class="av-card-header">' +
             '<span class="mono-code">' +
-            escapeHtml(m.id) +
-            " · " +
-            escapeHtml(m.type) +
+            escapeHtml(badgeText) +
             "</span>" +
             '<svg width="20" height="20" style="color:var(--mb-status-info); flex-shrink:0;" aria-hidden="true"><use href="#ico-3d" /></svg>' +
             "</div>" +
@@ -1140,9 +1329,18 @@
             escapeHtml(m.platform) +
             "</div>" +
             '<div class="av-card-footer">' +
+            '<button type="button" class="mb-btn-bisel mb-btn-sm play-3d-inline-btn" data-play-3d="' +
+            escapeHtml(uid) +
+            '" data-media-id="' +
+            escapeHtml(m.id) +
+            '" data-media-url="' +
+            escapeHtml(m.url) +
+            '" data-media-title="' +
+            escapeHtml(m.title) +
+            '" aria-pressed="false">↻ Explorar 3D aquí</button>' +
             '<a href="' +
             escapeHtml(m.url) +
-            '" target="_blank" rel="noopener noreferrer" class="mb-btn-bisel mb-btn-sm">Explorar 3D en Sketchfab ↗</a>' +
+            '" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Sketchfab ↗</a>' +
             '<button type="button" class="mb-btn-surco mb-btn-sm copy-av-btn" data-cite="' +
             escapeHtml(m.author + ". [" + m.id + "] " + m.title + ". Sketchfab: " + m.url) +
             '">Copiar ficha</button>' +
@@ -1153,7 +1351,9 @@
         })
         .join("");
     } else {
+      avGrid.className = "grid-3";
       if (avSubfilters) avSubfilters.style.display = "none";
+      if (avNoticeBanner) avNoticeBanner.style.display = "none";
       const totalExpPdf = DATA.exhibitions.length + DATA.pdfs.length;
       if (avStatsLabel) {
         avStatsLabel.textContent =
@@ -1272,14 +1472,55 @@
 
   if (avGrid) {
     avGrid.addEventListener("click", function (ev) {
+      const ytTrigger = ev.target.closest("[data-play-yt]");
+      if (ytTrigger) {
+        const cardEl = ytTrigger.closest(".av-media-card");
+        mountInlineYouTube(
+          cardEl,
+          ytTrigger.dataset.playYt,
+          ytTrigger.dataset.mediaUrl,
+          ytTrigger.dataset.mediaTitle
+        );
+        return;
+      }
+
+      const d3Trigger = ev.target.closest("[data-play-3d]");
+      if (d3Trigger) {
+        const cardEl = d3Trigger.closest(".av-media-card");
+        mountInlineSketchfab(
+          cardEl,
+          d3Trigger.getAttribute("data-play-3d"),
+          d3Trigger.dataset.mediaUrl,
+          d3Trigger.dataset.mediaTitle
+        );
+        return;
+      }
+
       const cbtn = ev.target.closest(".copy-av-btn");
       if (cbtn) {
         copyTextSafe(cbtn.dataset.cite, "Referencia bibliográfica copiada");
       }
     });
-  }
 
-  renderAudiovisualGrid();
+    try {
+      const avParams = new URLSearchParams(window.location.search);
+      const tParam = avParams.get("tab");
+      const gParam = avParams.get("vgroup");
+      if (gParam && ["all", "institucional", "documentales", "maestros"].indexOf(gParam) !== -1) {
+        activeVideoGroup = gParam;
+        avSubBtns.forEach(function (b) {
+          b.classList.toggle("active", b.dataset.vgroup === activeVideoGroup);
+        });
+      }
+      if (tParam && ["videos", "models3d", "exhibs"].indexOf(tParam) !== -1) {
+        selectAvTab(tParam);
+      } else {
+        renderAudiovisualGrid();
+      }
+    } catch (e) {
+      renderAudiovisualGrid();
+    }
+  }
 
   // =========================================================================
   // 8. Quiz de Concienciación de Cochas (5 Preguntas) y Mensajes (Faja VII)
@@ -1436,7 +1677,9 @@
     });
   }
 
-  renderQuizStep();
+  if (quizOptions) {
+    renderQuizStep();
+  }
 
   // Botones de copiar mensajes de campaña
   document.querySelectorAll(".copy-msg-btn").forEach(function (btn) {

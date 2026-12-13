@@ -4,14 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mates Burilados de Cochas — Biblioteca Patrimonial y Concienciación Cultural</title>
-  <meta name="description" content="Biblioteca digital y campaña de concienciación cultural dedicada exclusivamente a los Mates Burilados de Cochas Chico y Cochas Grande (El Tambo, Huancayo): 95 recursos verificados entre fotografías documentales, maestras y maestros portadores, modelos 3D y declaratoria oficial de Patrimonio Cultural de la Nación." />
+  <meta name="description" content="Sitio web multipágina de concienciación cultural dedicado exclusivamente a los Mates Burilados de Cochas Chico y Cochas Grande (El Tambo, Huancayo): 95 recursos verificados." />
+  <script>(function(){try{var s=localStorage.getItem("mb_surface");if(s==="fondo-negro"||s==="corteza-natural"){document.documentElement.dataset.surface=s;}}catch(e){}})();</script>
   <link rel="stylesheet" href="styles/fonts.css" />
   <link rel="stylesheet" href="styles/tokens.css" />
   <link rel="stylesheet" href="styles/main.css" />
 </head>
-<body>
+<body data-page="inicio">
   <!-- SVG Sprite Canónico (trazos en inglete, 0 esquinas redondeadas) -->
   <svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true">
+    <symbol id="ico-inicio" viewBox="0 0 24 24">
+      <polygon points="4,21 4,9.5 12,3 20,9.5 20,21 15,21 15,13 9,13 9,21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+    </symbol>
+    <symbol id="ico-play" viewBox="0 0 24 24">
+      <polygon points="7,4.5 20,12 7,19.5" fill="currentColor" />
+    </symbol>
     <symbol id="ico-tapa-estrellada" viewBox="0 0 24 24">
       <polygon points="12,1.5 14.3,8.5 21.5,6.2 15.6,12 21.5,17.8 14.3,15.5 12,22.5 9.7,15.5 2.5,17.8 8.4,12 2.5,6.2 9.7,8.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
       <circle cx="12" cy="12" r="2.2" fill="currentColor" />
@@ -49,18 +56,18 @@
   <!-- Cabecera Editorial Grabada -->
   <header class="editorial-header" role="banner">
     <div class="header-inner">
-      <a href="#portada" class="header-wordmark" aria-label="Inicio Mates Burilados de Cochas">
+      <a href="index.html" class="header-wordmark" aria-label="Inicio Mates Burilados de Cochas">
         <span class="wordmark-title">Mates <em>Burilados</em></span>
         <span class="wordmark-meta">Cochas · Huancayo</span>
       </a>
 
-      <nav class="header-nav" aria-label="Navegación principal por fajas">
-        <a href="#rueda" class="header-nav-link" data-nav-target="rueda">Rueda 360°</a>
-        <a href="#tecnicas" class="header-nav-link" data-nav-target="tecnicas">Técnicas</a>
-        <a href="#biblioteca" class="header-nav-link" data-nav-target="biblioteca">Biblioteca</a>
-        <a href="#maestros" class="header-nav-link" data-nav-target="maestros">Cochas y Maestros</a>
-        <a href="#audiovisual" class="header-nav-link" data-nav-target="audiovisual">Audiovisual</a>
-        <a href="#concienciacion" class="header-nav-link" data-nav-target="concienciacion">Concienciación</a>
+      <nav class="header-nav" aria-label="Navegación principal por secciones">
+        <a href="historia.html" class="header-nav-link" data-page-link="historia">Rueda 360°</a>
+        <a href="tecnicas.html" class="header-nav-link" data-page-link="tecnicas">Técnicas</a>
+        <a href="biblioteca.html" class="header-nav-link" data-page-link="biblioteca">Biblioteca</a>
+        <a href="cochas.html" class="header-nav-link" data-page-link="cochas">Cochas y Maestros</a>
+        <a href="audiovisual.html" class="header-nav-link" data-page-link="audiovisual">Audiovisual</a>
+        <a href="concienciacion.html" class="header-nav-link" data-page-link="concienciacion">Concienciación</a>
       </nav>
 
       <div class="header-actions">
@@ -81,25 +88,25 @@
   <aside id="fajasDrawer" class="fajas-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerHeading" aria-hidden="true">
     <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
       <div>
-        <span class="mono-code">ÍNDICE DE FAJAS · COCHAS</span>
+        <span class="mono-code">ÍNDICE DE PÁGINAS · COCHAS</span>
         <h2 id="drawerHeading" class="sub-title" style="margin:4px 0 0 0;">Mates <em>Burilados</em></h2>
       </div>
       <button type="button" id="closeDrawerBtn" class="mb-btn-surco mb-btn-sm">Cerrar (Esc)</button>
     </div>
 
     <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
-      Recorrido completo de concienciación dedicado exclusivamente a <strong>Cochas Chico y Cochas Grande</strong>, respaldado por <strong>95 recursos verificados</strong>.
+      Sitio multipágina de concienciación dedicado exclusivamente a <strong>Cochas Chico y Cochas Grande</strong>, respaldado por <strong>95 recursos verificados</strong>.
     </p>
 
-    <nav aria-label="Saltar a faja narrativa" style="display:grid; gap:8px;">
-      <a href="#portada" class="drawer-link"><span>Faja I · Portada de Cochas</span><span class="drawer-link-code">01</span></a>
-      <a href="#rueda" class="drawer-link"><span>Faja II · Rueda 360° e Historia de Cochas</span><span class="drawer-link-code">02</span></a>
-      <a href="#tecnicas" class="drawer-link"><span>Faja III · Técnicas y Herramientas de Cochas</span><span class="drawer-link-code">03</span></a>
-      <a href="#biblioteca" class="drawer-link"><span>Faja IV · Biblioteca Visual (58 Fotos)</span><span class="drawer-link-code">04</span></a>
-      <a href="#maestros" class="drawer-link"><span>Faja V · Maestros y Mapa de Cochas</span><span class="drawer-link-code">05</span></a>
-      <a href="#audiovisual" class="drawer-link"><span>Faja VI · Videoteca, 3D y PDFs (37)</span><span class="drawer-link-code">06</span></a>
-      <a href="#concienciacion" class="drawer-link"><span>Faja VII · Reconoce el Oficio y Trivia</span><span class="drawer-link-code">07</span></a>
-      <a href="#creditos" class="drawer-link"><span>Faja VIII · Créditos, Licencias y Drive</span><span class="drawer-link-code">08</span></a>
+    <nav aria-label="Ir a página del archivo" style="display:grid; gap:8px;">
+      <a href="index.html" class="drawer-link active" data-page-link="inicio" aria-current="page"><span>Faja I · Portada de Cochas</span><span class="drawer-link-code">01</span></a>
+      <a href="historia.html" class="drawer-link" data-page-link="historia"><span>Faja II · Rueda 360° e Historia</span><span class="drawer-link-code">02</span></a>
+      <a href="tecnicas.html" class="drawer-link" data-page-link="tecnicas"><span>Faja III · Técnicas y Oficio de Cochas</span><span class="drawer-link-code">03</span></a>
+      <a href="biblioteca.html" class="drawer-link" data-page-link="biblioteca"><span>Faja IV · Biblioteca Visual (58 Fotos)</span><span class="drawer-link-code">04</span></a>
+      <a href="cochas.html" class="drawer-link" data-page-link="cochas"><span>Faja V · Maestros y Mapa de Cochas</span><span class="drawer-link-code">05</span></a>
+      <a href="audiovisual.html" class="drawer-link" data-page-link="audiovisual"><span>Faja VI · Videos YouTube, 3D y PDFs (37)</span><span class="drawer-link-code">06</span></a>
+      <a href="concienciacion.html" class="drawer-link" data-page-link="concienciacion"><span>Faja VII · Reconoce el Oficio y Trivia</span><span class="drawer-link-code">07</span></a>
+      <a href="concienciacion.html#creditos" class="drawer-link"><span>Faja VIII · Créditos, Licencias y Drive</span><span class="drawer-link-code">08</span></a>
     </nav>
 
     <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--mb-border); font-size:13px; color:var(--mb-text-secondary);">
@@ -132,8 +139,8 @@
           </p>
 
           <div class="hero-cta-row">
-            <a href="#biblioteca" class="mb-btn-bisel">Explorar Biblioteca de Cochas (58)</a>
-            <a href="#rueda" class="mb-btn-surco">Recorrer Rueda de Tapa 360°</a>
+            <a href="biblioteca.html" class="mb-btn-bisel">Explorar Biblioteca de Cochas (58)</a>
+            <a href="audiovisual.html" class="mb-btn-surco">Ver Videoteca y 3D (37)</a>
           </div>
 
           <div class="hero-metrics" aria-label="Cifras del repositorio de Cochas">
@@ -189,97 +196,107 @@
       </div>
     </section>
 
-    <!-- Friso Tallado Separador I -> II -->
+    <!-- Friso Tallado Separador -->
     <div class="faja-frieze-strip" aria-hidden="true">
       <img src="assets/textures/04_friso_tallado.webp" alt="" />
     </div>
 
-    <!-- FAJA II — Rueda de Tapa 360° e Historia de Cochas -->
-    <section id="rueda" class="faja-section reveal-faja">
+    <!-- Directorio Editorial de 6 Páginas -->
+    <section class="faja-section reveal-faja">
       <div class="container">
         <span class="faja-eyebrow">
-          <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
-          FAJA II · LECTURA CIRCULAR E HISTORIA DE COCHAS
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-indice" /></svg>
+          RECORRIDO POR SECCIONES · ARQUITECTURA MULTIPÁGINA DE COCHAS
         </span>
-        <h2 class="faja-title">Un mate de Cochas se lee en espiral: <em>Rueda de Tapa 360°</em></h2>
+        <h2 class="faja-title">Explora el archivo de Cochas <em>por páginas</em></h2>
         <p class="lead">
-          En Cochas Chico y Cochas Grande, el mate burilado narra escenas en fajas concéntricas de la base hacia la tapa estrellada. Gira los seis cortes radiales para recorrer piezas auténticas de Cochas y repasa los cinco hitos de su historia comunitaria.
+          Cada sección del proyecto cuenta con su propio espacio dedicado para explorar con calma la historia, las técnicas con textura ampliable, las 58 fotografías con crédito completo, las familias portadoras, los 20 videos reproducibles dentro de la web y la guía de concienciación.
         </p>
 
-        <div class="chamfer-shadow">
-          <div class="chamfer-box elevated">
-            <div class="wheel-layout">
-              <div id="wheelContainer" class="gourd-wheel" role="region" aria-label="Selector radial de 6 estaciones cochasinas">
-                <div id="wheelRotor" class="wheel-rotor"></div>
-
-                <button type="button" class="wheel-spoke-btn active" data-wheel-idx="0" style="--ang: 0deg;">FOT-03</button>
-                <button type="button" class="wheel-spoke-btn" data-wheel-idx="1" style="--ang: 60deg;">FOT-37</button>
-                <button type="button" class="wheel-spoke-btn" data-wheel-idx="2" style="--ang: 120deg;">FOT-39</button>
-                <button type="button" class="wheel-spoke-btn" data-wheel-idx="3" style="--ang: 180deg;">FOT-42</button>
-                <button type="button" class="wheel-spoke-btn" data-wheel-idx="4" style="--ang: 240deg;">FOT-51</button>
-                <button type="button" class="wheel-spoke-btn" data-wheel-idx="5" style="--ang: 300deg;">FOT-53</button>
-
-                <div class="wheel-center-medallion">
-                  <img id="wheelCenterImg" src="assets/photos/FOT-03.webp" alt="Vista circular de la estación seleccionada en la Rueda 360°" />
-                </div>
+        <div class="portal-grid">
+          <a href="historia.html" class="chamfer-shadow portal-card">
+            <div class="chamfer-box elevated">
+              <div class="portal-thumb">
+                <img src="assets/photos/FOT-39.webp" alt="Mate calendario agrícola burilado por Irma Poma en Cochas Grande" />
               </div>
-
-              <div>
-                <div id="wheelStationTag" class="mono-code">ESTACIÓN 01 · FOT-03 · PARQUE DE LOS MATES (COCHAS CHICO)</div>
-                <h3 id="wheelStationTitle" class="sub-title" style="margin-top:8px;">Comunidad portadora de Cochas Chico</h3>
-                <p id="wheelStationText" style="margin:0 0 16px 0; color:var(--mb-text-secondary);">
-                  En Cochas Chico, cerca del 80% de la población domina el burilado. Maestras, maestros y jóvenes se reúnen frente al arco emblemático del Parque Turístico Artesanal para transmitir la herencia familiar y defender su denominación de origen.
-                </p>
-                <div id="wheelStationCredit" style="padding:12px 16px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13px; margin-bottom:18px;">
-                  <strong>Autor / Fotografía:</strong> Guillermo Carlos Gómez • Wikimedia Commons • CC BY-SA 4.0
-                </div>
-                <div style="display:flex; flex-wrap:wrap; gap:10px;">
-                  <button type="button" id="wheelPrevBtn" class="mb-btn-surco mb-btn-sm">← Banda anterior</button>
-                  <button type="button" id="wheelNextBtn" class="mb-btn-surco mb-btn-sm">Siguiente banda →</button>
-                  <button type="button" id="wheelOpenModalBtn" class="mb-btn-bisel mb-btn-sm">Abrir Ficha Completa</button>
-                </div>
-              </div>
+              <span class="mono-code">PÁGINA 02 · LECTURA CIRCULAR</span>
+              <h3 class="sub-title" style="margin:0;">Rueda 360° e Historia de Cochas</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Gira las seis bandas radiales del mate cochasino y recorre los cinco hitos desde fines del siglo XIX hasta la declaratoria de 2013.
+              </p>
+              <span class="portal-cta">Abrir Rueda 360° →</span>
             </div>
-          </div>
-        </div>
+          </a>
 
-        <h3 class="sub-title" style="margin:36px 0 8px 0;">Historia del mate burilado en Cochas Chico y Cochas Grande</h3>
-        <div class="timeline-strip" aria-label="Línea de tiempo histórica de Cochas">
-          <article class="timeline-card">
-            <div class="mono-code">Fines del s. XIX</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Arraigo en Cochas</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
-              A partir del intercambio comercial del arrieraje y la Feria Dominical de Huancayo, familias de Cochas Grande y Cochas Chico adoptan y transforman el arte de burilar calabazas.
-            </p>
-          </article>
-          <article class="timeline-card">
-            <div class="mono-code">1914 – Década de 1940</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Pioneros Cochasinos</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
-              Nace en Cochas Grande la Gran Maestra Apolonia Dorregaray Veli (1914–2002). Los talleres cochasinos consolidan el relato en franjas sobre calendario agrícola y fiestas locales.
-            </p>
-          </article>
-          <article class="timeline-card">
-            <div class="mono-code">Mediados del s. XX</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Técnicas de Cochas</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
-              Maestros de Cochas Chico y Cochas Grande perfeccionan el sombreado con brasa de quinual, el fondo negro con hollín de ichu, el fondo blanco y el policromado Estilo Primavera.
-            </p>
-          </article>
-          <article class="timeline-card">
-            <div class="mono-code">18 de marzo de 2013</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Patrimonio Nacional</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
-              Mediante R.V.M. N.° 022-2013-VMPCIC-MC, el Ministerio de Cultura declara Patrimonio Cultural de la Nación al mate burilado de Cochas Chico y Cochas Grande.
-            </p>
-          </article>
-          <article class="timeline-card">
-            <div class="mono-code">Actualidad · Salvaguardia</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.3rem; font-weight:700; margin:6px 0;">Parque y Casas-Museo</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
-              Linajes como Veli, Poma, Seguil-Dorregaray, Sanabria-Núñez, Alfaro, Medina y Osores reciben visitantes en Cochas Chico y Cochas Grande protegiendo su autoría frente a copias.
-            </p>
-          </article>
+          <a href="tecnicas.html" class="chamfer-shadow portal-card">
+            <div class="chamfer-box elevated">
+              <div class="portal-thumb">
+                <img src="assets/textures/03_pirograbado_quinual.webp" alt="Textura de pirograbado con brasa de quinual en calabaza de Cochas" />
+              </div>
+              <span class="mono-code">PÁGINA 03 · MATERIA Y OFICIO</span>
+              <h3 class="sub-title" style="margin:0;">Técnicas y Herramientas de Cochas</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Compara Corteza Natural, Pirograbado al Quinual, Fondo Negro de Ichu y Estilo Primavera junto a las cinco etapas del burilado manual.
+              </p>
+              <span class="portal-cta">Explorar 4 Técnicas →</span>
+            </div>
+          </a>
+
+          <a href="biblioteca.html" class="chamfer-shadow portal-card">
+            <div class="chamfer-box elevated">
+              <div class="portal-thumb">
+                <img src="assets/photos/FOT-05.webp" alt="Irma Luz Poma Canchumani sosteniendo un mate burilado de Cochas Grande" />
+              </div>
+              <span class="mono-code">PÁGINA 04 · 58 FOTOGRAFÍAS</span>
+              <h3 class="sub-title" style="margin:0;">Biblioteca Visual Documental</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Busca por maestro, fotógrafo o licencia en las 58 fotografías curadas con cita académica copiable, ficha ampliada y enlace a Drive.
+              </p>
+              <span class="portal-cta">Ver 58 Fotografías →</span>
+            </div>
+          </a>
+
+          <a href="cochas.html" class="chamfer-shadow portal-card">
+            <div class="chamfer-box elevated">
+              <div class="portal-thumb">
+                <img src="assets/photos/FOT-03.webp" alt="Comunidad buriladora frente al Parque de los Mates en Cochas Chico" />
+              </div>
+              <span class="mono-code">PÁGINA 05 · HUMANIZAR EL OFICIO</span>
+              <h3 class="sub-title" style="margin:0;">Cochas y Maestros Portadores</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Conoce a las familias Poma, Veli, Sanabria-Núñez, Alfaro, Medina y Osores, y navega el mapa entre El Tambo, Cochas Chico y Cochas Grande.
+              </p>
+              <span class="portal-cta">Visitar Territorio →</span>
+            </div>
+          </a>
+
+          <a href="audiovisual.html" class="chamfer-shadow portal-card">
+            <div class="chamfer-box elevated">
+              <div class="portal-thumb">
+                <img src="assets/media-thumbs/VID-01.webp" alt="Miniatura del documental Familia Veli de Cochas Chico en Ruraq Maki" />
+              </div>
+              <span class="mono-code">PÁGINA 06 · 37 RECURSOS</span>
+              <h3 class="sub-title" style="margin:0;">Videos YouTube, 3D y PDFs</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Reproduce los 20 videos de YouTube y los 5 modelos 3D directamente dentro de la web con sus miniaturas reales, además de 12 directorios y PDFs.
+              </p>
+              <span class="portal-cta">Ver Videos y 3D →</span>
+            </div>
+          </a>
+
+          <a href="concienciacion.html" class="chamfer-shadow portal-card">
+            <div class="chamfer-box elevated">
+              <div class="portal-thumb">
+                <img src="assets/photos/FOT-53.webp" alt="Mate burilado narrativo de Cochas Grande expuesto con orgullo" />
+              </div>
+              <span class="mono-code">PÁGINA 07 · CAMPAÑA ACTIVA</span>
+              <h3 class="sub-title" style="margin:0;">Concienciación, Trivia y Créditos</h3>
+              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
+                Aprende a distinguir el burilado auténtico de Cochas de copias láser, responde la trivia, copia mensajes y consulta licencias oficiales.
+              </p>
+              <span class="portal-cta">Ir a la Campaña →</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
@@ -290,615 +307,97 @@
       <span class="star-divider-line"></span>
     </div>
 
-    <!-- FAJA III — Las Cuatro Técnicas, Proceso y Morfología de Cochas -->
-    <section id="tecnicas" class="faja-section reveal-faja">
-      <div class="container">
-        <span class="faja-eyebrow">
-          <svg width="16" height="16" aria-hidden="true"><use href="#ico-buril" /></svg>
-          FAJA III · MATERIA, FUEGO, CENIZA Y TINTE EN COCHAS
-        </span>
-        <h2 class="faja-title">Cuatro técnicas maestras de Cochas y el <em>pulso del buril</em></h2>
-        <p class="lead">
-          En los talleres de Cochas Chico y Cochas Grande el mate cambia según la curación del fruto, el fuego del quinual, el hollín de ichu o el baño floral. Selecciona una técnica para ampliar la textura material junto a su fotografía documentada en Cochas.
-        </p>
-
-        <div id="techTabs" class="chip-row" role="tablist" aria-label="Selector de técnicas del mate burilado de Cochas">
-          <button type="button" class="mb-chip-punta active" role="tab" aria-selected="true" data-tech="corteza">Corteza Natural</button>
-          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-tech="quinual">Pirograbado al Quinual</button>
-          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-tech="negro">Fondo Negro de Ichu</button>
-          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-tech="primavera">Estilo Primavera</button>
-        </div>
-
-        <div class="chamfer-shadow">
-          <div class="chamfer-box elevated">
-            <div class="tech-grid">
-              <div>
-                <div id="techZoomFrame" class="texture-zoom-frame" role="button" tabindex="0" aria-label="Ampliar o reducir muestra de textura material">
-                  <img id="techTextureImg" src="assets/textures/01_corteza_natural.webp" alt="Textura material del mate burilado" />
-                  <span class="texture-zoom-hint">Clic para ampliar textura 1.85×</span>
-                </div>
-                <div style="margin-top:16px;">
-                  <div id="techMeta" class="mono-code">TÉCNICA 01 · CALABAZA CLASIFICADA EN COCHAS</div>
-                  <h3 id="techTitle" class="sub-title" style="margin-top:6px;">Corteza Natural (Lagenaria siceraria)</h3>
-                  <p id="techDesc" style="margin:0 0 14px 0; color:var(--mb-text-secondary);">
-                    Los artesanos de Cochas seleccionan calabazas curadas al sol según grosor, forma natural y veta de la piel, definiendo desde el inicio qué técnica e historia cobrará vida en cada fruto.
-                  </p>
-                  <div id="techSwatches" style="display:flex; flex-wrap:wrap; gap:8px;"></div>
-                </div>
-              </div>
-
-              <div style="display:flex; flex-direction:column; gap:14px;">
-                <div class="photo-plate-window bevel" style="height:290px; clip-path:var(--mb-cut-bevel); border:1.5px solid var(--mb-border);">
-                  <img id="techRealImg" src="assets/photos/FOT-25.webp" alt="Fotografía real del repositorio para la técnica seleccionada" />
-                </div>
-                <div id="techRealCaption" style="padding:14px 16px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13.5px;">
-                  <strong>FOT-25 — Calabazas curadas naturales y mates burilados en jornada de Cochas Chico y Cochas Grande (2026)</strong>
-                  <div style="color:var(--mb-text-secondary); margin-top:4px;">Foto: Ministerio de Cultura del Perú (Gob.pe) • Uso educativo y documental</div>
-                </div>
-                <button type="button" id="techOpenLightboxBtn" class="mb-btn-bisel mb-btn-sm" style="align-self:flex-start;">Ver pieza real en Ficha Biselada</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <h3 class="sub-title" style="margin:36px 0 8px 0;">Ruta artesanal y herramientas tradicionales de Cochas (5 etapas)</h3>
-        <div class="process-steps-grid" aria-label="Etapas de elaboración del mate burilado de Cochas">
-          <article class="timeline-card">
-            <div class="mono-code">ETAPA 01</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Selección y Vaciado</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Elección de la calabaza curada por textura y color, apertura con calador o cuchuco y limpieza interior sin dañar la corteza.</p>
-          </article>
-          <article class="timeline-card">
-            <div class="mono-code">ETAPA 02</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Trazado de Fajas</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Bosquejo a pulso en bandas circulares de base a tapa, organizando viñetas, flores, faenas agrícolas y festividades de Cochas.</p>
-          </article>
-          <article class="timeline-card">
-            <div class="mono-code">ETAPA 03</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Incisión a Buril</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Grabado fino a mano alzada con buril de mango de madera y punta de acero, apoyado con fondeador y lezna, sin molde alguno.</p>
-          </article>
-          <article class="timeline-card">
-            <div class="mono-code">ETAPA 04</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Quinual, Ichu o Primavera</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Sombreado con tizón encendido de quinual, teñido con hollín de ichu en fondo negro o baño de color para raspar el Estilo Primavera.</p>
-          </article>
-          <article class="timeline-card">
-            <div class="mono-code">ETAPA 05</div>
-            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Sellado y Firma</h4>
-            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Frotado con aceite de linaza para fijar la ceniza y resalte final de trazos blancos junto a la firma del maestro o familia.</p>
-          </article>
-        </div>
-
-        <div class="morphology-plate chamfer-shadow">
-          <div class="chamfer-box">
-            <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
-              <div>
-                <span class="mono-code">LÁMINA ANATÓMICA DEL OFICIO</span>
-                <h3 class="sub-title" style="margin:4px 0 0 0;">Morfología de la calabaza y geometría de fajas</h3>
-              </div>
-              <span style="font-size:13px; color:var(--mb-text-secondary);">Referencia visual de partes del mate y cortes de buril</span>
-            </div>
-            <div class="morphology-img-wrap">
-              <img src="assets/textures/06_lamina_morfologia.webp" alt="Lámina morfológica del mate burilado detallando tapa, cuello, cuerpo en fajas narrativas, base y cortes de buril" />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="faja-frieze-strip" aria-hidden="true">
-      <img src="assets/textures/04_friso_tallado.webp" alt="" />
-    </div>
-
-    <!-- FAJA IV — Biblioteca Visual Curada (58 Fotografías de Cochas) -->
-    <section id="biblioteca" class="faja-section reveal-faja">
+    <!-- Tres Ejes de la Campaña de Cochas -->
+    <section class="faja-section reveal-faja" style="padding-top:42px;">
       <div class="container">
         <span class="faja-eyebrow">
           <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
-          FAJA IV · BIBLIOTECA VISUAL DE COCHAS (58 REGISTROS)
+          EJES DE CONCIENCIACIÓN EN COCHAS CHICO Y COCHAS GRANDE
         </span>
-        <h2 class="faja-title">Archivo fotográfico de Cochas con <em>crédito obligatorio</em></h2>
-        <p class="lead">
-          Explora las 58 fotografías documentales verificadas de Cochas Chico y Cochas Grande. Alternamos ventanas orgánicas de calabaza para retratos de maestras y maestros con placas biseladas para talleres, obras e historias familiares.
-        </p>
+        <h2 class="faja-title">Por qué defender el <em>burilado de Cochas</em></h2>
 
-        <div class="chamfer-shadow">
-          <div class="chamfer-box catalog-controls" role="search" aria-label="Filtros de la biblioteca visual de Cochas">
-            <div class="catalog-top-row">
-              <div>
-                <label for="catalogSearch" class="mono-code" style="display:block; margin-bottom:6px;">Buscar por maestro, fotógrafo, técnica o anexo</label>
-                <input id="catalogSearch" class="input-inciso" type="search" placeholder="Ej. Irma Poma, Pedro Veli, Sanabria-Núñez, Cochas Chico, primavera..." />
-              </div>
-              <div>
-                <label for="catalogLicenseSelect" class="mono-code" style="display:block; margin-bottom:6px;">Filtrar por licencia</label>
-                <select id="catalogLicenseSelect" class="select-inciso">
-                  <option value="all">Todas las licencias (58)</option>
-                  <option value="libre">Uso libre (CC0 / CC BY-SA 4.0)</option>
-                  <option value="institucional">Archivo oficial y galerías (Gob.pe / MALI / ALQA)</option>
-                  <option value="nc">Uso educativo no comercial (CC BY-NC-ND)</option>
-                </select>
-              </div>
-              <div style="align-self:end;">
-                <button type="button" id="catalogResetBtn" class="mb-btn-surco">Restablecer</button>
-              </div>
-            </div>
-
-            <div id="catalogCatChips" class="chip-row" style="margin-bottom:0;" role="group" aria-label="Categorías curatoriales">
-              <button type="button" class="mb-chip-punta active" data-cat="all">Todas (58)</button>
-              <button type="button" class="mb-chip-punta" data-cat="01">Maestros y Retratos (23)</button>
-              <button type="button" class="mb-chip-punta" data-cat="02">Proceso y Talleres (14)</button>
-              <button type="button" class="mb-chip-punta" data-cat="03">Obras e Iconografía (14)</button>
-              <button type="button" class="mb-chip-punta" data-cat="04">Casas-Museo y Patrimonio (7)</button>
-            </div>
-
-            <div id="catalogCountLabel" class="mono-code" aria-live="polite" style="color:var(--mb-text-secondary);">
-              Mostrando 12 de 58 fotografías de Cochas
-            </div>
-          </div>
-        </div>
-
-        <div id="catalogGrid" class="grid-3" style="margin-top:26px;" aria-live="polite"></div>
-
-        <div class="catalog-pagination">
-          <button type="button" id="loadMoreBtn" class="mb-btn-bisel">Cargar 12 fotografías más</button>
-          <button type="button" id="showAllBtn" class="mb-btn-surco">Ver las 58 fotografías</button>
-        </div>
-      </div>
-    </section>
-
-    <div class="star-divider" aria-hidden="true">
-      <span class="star-divider-line"></span>
-      <svg width="26" height="26"><use href="#ico-tapa-estrellada" /></svg>
-      <span class="star-divider-line"></span>
-    </div>
-
-    <!-- FAJA V — Maestros Portadores y Mapa Territorial Exclusivo de Cochas -->
-    <section id="maestros" class="faja-section reveal-faja">
-      <div class="container">
-        <span class="faja-eyebrow">
-          <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
-          FAJA V · HUMANIZAR COCHAS CHICO Y COCHAS GRANDE
-        </span>
-        <h2 class="faja-title">Maestros portadores y <em>territorio de Cochas</em></h2>
-        <p class="lead">
-          Detrás de cada pieza hay un apellido, una casa-museo y uno de los dos centros poblados de Cochas. Haz clic en cualquier familia para filtrar sus fotos en la biblioteca, o recorre el mapa entre El Tambo, Cochas Chico y Cochas Grande.
-        </p>
-
-        <div class="grid-4">
+        <div class="grid-3">
           <article class="chamfer-shadow">
-            <div class="chamfer-box elevated master-card">
-              <div class="gourd-aperture master-portrait-wrap">
-                <img src="assets/photos/FOT-05.webp" alt="Retrato de Irma Luz Poma Canchumani" />
-              </div>
-              <span class="mono-code">FOT-05 · COCHAS GRANDE, EL TAMBO</span>
-              <h3 class="sub-title" style="margin:0;">Irma Luz Poma Canchumani</h3>
+            <div class="chamfer-box elevated" style="height:100%; display:flex; flex-direction:column; gap:10px;">
+              <span class="mono-code">EJE 01 · PATRIMONIO OFICIAL</span>
+              <h3 class="sub-title" style="margin:0;">Declaratoria R.V.M. 022-2013</h3>
               <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
-                Maestra buriladora de Cochas Grande, reconocida por sus calendarios agrícolas, defensa de la Pachamama y la obra ganadora «Don Quijote».
+                Respaldo documental con la Resolución Viceministerial e Informe Técnico 056-2013 que reconocen a Cochas Chico y Cochas Grande.
               </p>
-              <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
-              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Irma" style="margin-top:auto;">Ver sus obras y retratos →</button>
+              <a href="concienciacion.html#creditos" class="mb-btn-surco mb-btn-sm" style="margin-top:auto; align-self:flex-start;">Ver fuentes 2013 →</a>
             </div>
           </article>
 
           <article class="chamfer-shadow">
-            <div class="chamfer-box elevated master-card">
-              <div class="gourd-aperture master-portrait-wrap">
-                <img src="assets/photos/FOT-14.webp" alt="Retrato de Pedro Veli Alfaro con medalla Amauta" />
-              </div>
-              <span class="mono-code">FOT-14 · COCHAS CHICO, EL TAMBO</span>
-              <h3 class="sub-title" style="margin:0;">Pedro Veli Alfaro</h3>
+            <div class="chamfer-box elevated" style="height:100%; display:flex; flex-direction:column; gap:10px;">
+              <span class="mono-code">EJE 02 · CUATRO ESTILOS VIVOS</span>
+              <h3 class="sub-title" style="margin:0;">Pirograbado, Ichu y Primavera</h3>
               <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
-                Gran Maestro Amauta de la Artesanía (2017) y fundador de casa-museo familiar en Cochas Chico, referente en mitos y escenas costumbristas.
+                Cada técnica exige acero afilado, brasa de quinual, ceniza de ichu, aceite de linaza o tinte natural aplicado sin moldes.
               </p>
-              <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
-              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Pedro Veli" style="margin-top:auto;">Ver sus obras y retratos →</button>
+              <a href="tecnicas.html" class="mb-btn-surco mb-btn-sm" style="margin-top:auto; align-self:flex-start;">Comparar técnicas →</a>
             </div>
           </article>
 
           <article class="chamfer-shadow">
-            <div class="chamfer-box elevated master-card">
-              <div class="gourd-aperture master-portrait-wrap">
-                <img src="assets/photos/FOT-08.webp" alt="Retrato vertical de la maestra Lidia Veli" />
-              </div>
-              <span class="mono-code">FOT-08 · FAMILIA VELI, COCHAS CHICO</span>
-              <h3 class="sub-title" style="margin:0;">Lidia Veli y Linaje Veli</h3>
+            <div class="chamfer-box elevated" style="height:100%; display:flex; flex-direction:column; gap:10px;">
+              <span class="mono-code">EJE 03 · DEFENSA DEL AUTOR</span>
+              <h3 class="sub-title" style="margin:0;">Pulso manual frente al láser</h3>
               <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
-                Custodia la casa-museo y la continuidad del taller familiar en Cochas Chico, transmitiendo el burilado fino y el estilo primavera a nuevas generaciones.
+                Reconocer la firma familiar, visitar las casas-museo en Cochas y citar a cada autor protege los ingresos de los talleres huancas.
               </p>
-              <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
-              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Lidia Veli" style="margin-top:auto;">Ver sus registros →</button>
+              <a href="concienciacion.html" class="mb-btn-bisel mb-btn-sm" style="margin-top:auto; align-self:flex-start;">Probar trivia de Cochas →</a>
             </div>
           </article>
-
-          <article class="chamfer-shadow">
-            <div class="chamfer-box elevated master-card">
-              <div class="gourd-aperture master-portrait-wrap">
-                <img src="assets/photos/FOT-01.webp" alt="Artesanas de Cochas sosteniendo mates burilados" />
-              </div>
-              <span class="mono-code">FOT-01 · LINAJES DE COCHAS</span>
-              <h3 class="sub-title" style="margin:0;">Familias de Cochas Chico y Grande</h3>
-              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
-                Familias Poma, Sanabria-Núñez, Alfaro Núñez, Medina, Seguil-Dorregaray, Osores y Clotilde Núñez sostienen talleres y ventas directas sin intermediarios.
-              </p>
-              <div style="font-size:12px; color:var(--mb-text-muted);">Foto: Guillermo Carlos Gómez • CC BY-SA 4.0</div>
-              <button type="button" class="mb-btn-surco mb-btn-sm master-filter-btn" data-query="Cochas" style="margin-top:auto;">Explorar talleres de Cochas →</button>
-            </div>
-          </article>
-        </div>
-
-        <!-- Mapa Interactivo Exclusivo de Cochas (Cochas Chico y Cochas Grande, El Tambo) -->
-        <div class="chamfer-shadow" style="margin-top:30px;">
-          <div class="chamfer-box">
-            <div class="map-layout">
-              <div class="cochas-svg-wrap">
-                <span class="mono-code" style="margin-bottom:8px;">MAPA TERRITORIAL · EL TAMBO → COCHAS CHICO → COCHAS GRANDE</span>
-                <div id="territoryChips" class="chip-row" style="justify-content:center; margin-bottom:12px;">
-                  <button type="button" class="mb-chip-punta active" data-region="cochas-chico">Cochas Chico</button>
-                  <button type="button" class="mb-chip-punta" data-region="casas-museo">Casas-Museo</button>
-                  <button type="button" class="mb-chip-punta" data-region="cochas-grande">Cochas Grande</button>
-                  <button type="button" class="mb-chip-punta" data-region="ruta-el-tambo">Acceso El Tambo</button>
-                </div>
-
-                <svg id="territorySvg" viewBox="-16 0 440 400" style="width:100%; max-width:390px; height:auto;" role="img" aria-label="Mapa estilizado del recorrido entre El Tambo, Cochas Chico y Cochas Grande en Huancayo">
-                  <!-- Marco topográfico biselado de la quebrada de Cochas -->
-                  <polygon points="36,36 286,22 396,86 382,256 276,368 42,368 18,224"
-                           fill="var(--mb-bg-elevated)" stroke="var(--mb-border)" stroke-width="2" stroke-linejoin="miter" />
-                  <!-- Curvas de nivel andinas hacia los 3,300 m s. n. m. -->
-                  <polyline points="200,44 334,76 356,162" fill="none" stroke="var(--mb-border)" stroke-width="1" stroke-dasharray="4 4" />
-                  <polyline points="222,30 364,68 386,184" fill="none" stroke="var(--mb-border)" stroke-width="1" stroke-dasharray="4 4" />
-                  <!-- Ruta principal El Tambo -> Paccha -> Cochas Chico -> Cochas Grande -->
-                  <polyline points="92,326 138,272 176,224 186,152 258,78"
-                            fill="none" stroke="var(--mb-patrimony)" stroke-width="2.2" stroke-dasharray="6 5" stroke-linejoin="miter" />
-                  <text x="48" y="64" fill="var(--mb-text-muted)" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500">↗ Noreste de Huancayo</text>
-
-                  <!-- Nodo 1: Acceso El Tambo (11 km) -->
-                  <g class="map-node-btn" data-region-node="ruta-el-tambo" tabindex="0" role="button" aria-label="Seleccionar acceso desde El Tambo y Huancayo">
-                    <polygon points="92,314 104,326 92,338 80,326" fill="var(--mb-bg-folio)" stroke="var(--mb-accent)" stroke-width="2" />
-                    <text x="114" y="331" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="13.5" font-weight="600">El Tambo · Ruta (11 km)</text>
-                  </g>
-
-                  <!-- Nodo 2: Cochas Chico (Activo inicial) -->
-                  <g class="map-node-btn" data-region-node="cochas-chico" tabindex="0" role="button" aria-label="Seleccionar Cochas Chico y Parque de los Mates">
-                    <polygon points="176,210 190,224 176,238 162,224" fill="var(--mb-accent)" stroke="var(--mb-patrimony)" stroke-width="2" />
-                    <text x="198" y="229" fill="var(--mb-accent)" font-family="IBM Plex Mono, monospace" font-size="13.5" font-weight="700">Cochas Chico · Parque</text>
-                  </g>
-
-                  <!-- Nodo 3: Casas-Museo y Talleres -->
-                  <g class="map-node-btn" data-region-node="casas-museo" tabindex="0" role="button" aria-label="Seleccionar Casas-Museo y Talleres de Cochas Chico">
-                    <polygon points="186,140 198,152 186,164 174,152" fill="var(--mb-bg-folio)" stroke="var(--mb-accent)" stroke-width="2" />
-                    <text x="164" y="157" text-anchor="end" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="13" font-weight="600">Casas-Museo</text>
-                  </g>
-
-                  <!-- Nodo 4: Cochas Grande (3,300 m) -->
-                  <g class="map-node-btn" data-region-node="cochas-grande" tabindex="0" role="button" aria-label="Seleccionar Cochas Grande">
-                    <polygon points="258,66 270,78 258,90 246,78" fill="var(--mb-bg-folio)" stroke="var(--mb-accent)" stroke-width="2" />
-                    <text x="278" y="75" fill="currentColor" font-family="IBM Plex Mono, monospace" font-size="13.5" font-weight="600">Cochas Grande<tspan x="278" dy="16" font-size="12">(3,300 m s. n. m.)</tspan></text>
-                  </g>
-                </svg>
-              </div>
-
-              <div class="chamfer-box elevated" style="display:flex; flex-direction:column; gap:12px;">
-                <span id="territorySubtitle" class="mono-code">NODO 01 · CENTRO POBLADO COCHAS CHICO</span>
-                <h3 id="territoryTitle" class="sub-title" style="margin:0;">Cochas Chico — Parque de los Mates Burilados</h3>
-                <p id="territoryDesc" style="margin:0; color:var(--mb-text-secondary);">
-                  Corazón artesanal del distrito de El Tambo donde cerca del 80% de la población conoce el oficio del burilado. Su parque turístico artesanal reúne arcos escultóricos, demostraciones en vivo y venta directa de piezas únicas.
-                </p>
-                <div style="display:grid; gap:10px; padding:14px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13.5px;">
-                  <div><strong>Técnicas insignia:</strong> <span id="territoryTechnique">Pirograbado huanca, Estilo Primavera, Fondo Negro y Teñido</span></div>
-                  <div><strong>Familias y talleres:</strong> <span id="territoryMotifs">Familia Veli, Taller Sanabria-Núñez, Osores Núñez, Sumaq Wayta y Clotilde Núñez</span></div>
-                  <div><strong>Presencia en archivo:</strong> <span id="territoryCount">27 fotografías y 7 documentales verificados de Cochas Chico</span></div>
-                </div>
-                <button type="button" id="territoryFilterBtn" class="mb-btn-bisel mb-btn-sm" style="align-self:flex-start; margin-top:auto;">Explorar 27 fotos de Cochas Chico</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="faja-frieze-strip" aria-hidden="true">
-      <img src="assets/textures/04_friso_tallado.webp" alt="" />
-    </div>
-
-    <!-- FAJA VI — Videoteca Documental (20), Modelos 3D (5) y Directorios/PDFs (12) -->
-    <section id="audiovisual" class="faja-section reveal-faja">
-      <div class="container">
-        <span class="faja-eyebrow">
-          <svg width="16" height="16" aria-hidden="true"><use href="#ico-video" /></svg>
-          FAJA VI · REPOSITORIO AUDIOVISUAL, 3D Y DOCUMENTAL DE COCHAS (37 RECURSOS)
-        </span>
-        <h2 class="faja-title">Videoteca de Cochas, <em>modelos 3D</em> y declaratoria</h2>
-        <p class="lead">
-          Accede directamente a los 20 videos y documentales de Cochas verificados en YouTube, los 5 modelos 3D en Sketchfab creados o procedentes de Cochas Chico y Cochas Grande, los 10 directorios oficiales Ruraq Maki / colecciones y los 2 documentos PDF de la declaratoria 2013.
-        </p>
-
-        <div id="avTabs" class="chip-row" role="tablist" aria-label="Tipo de recurso audiovisual y documental de Cochas">
-          <button type="button" class="mb-chip-punta active" role="tab" aria-selected="true" data-av-tab="videos">Videoteca de Cochas (20)</button>
-          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-av-tab="models3d">Modelos 3D de Cochas (5)</button>
-          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-av-tab="exhibs">Directorios y PDFs Oficiales (12)</button>
-        </div>
-
-        <div id="avSubfilters" class="chip-row" role="group" aria-label="Subfiltros de videoteca de Cochas">
-          <button type="button" class="mb-chip-punta active" data-vgroup="all">Todos los videos (20)</button>
-          <button type="button" class="mb-chip-punta" data-vgroup="institucional">Institucional / Ruraq Maki (6)</button>
-          <button type="button" class="mb-chip-punta" data-vgroup="documentales">Documentales de Cochas (10)</button>
-          <button type="button" class="mb-chip-punta" data-vgroup="maestros">Retratos de Maestros (4)</button>
-        </div>
-
-        <div id="avStatsLabel" class="mono-code" style="margin-bottom:18px; color:var(--mb-text-secondary);">
-          Mostrando 20 videos de Cochas curados en YouTube
-        </div>
-
-        <div id="avGrid" class="grid-3"></div>
-      </div>
-    </section>
-
-    <div class="star-divider" aria-hidden="true">
-      <span class="star-divider-line"></span>
-      <svg width="26" height="26"><use href="#ico-tapa-estrellada" /></svg>
-      <span class="star-divider-line"></span>
-    </div>
-
-    <!-- FAJA VII — Campaña de Concienciación Cultural de Cochas -->
-    <section id="concienciacion" class="faja-section reveal-faja">
-      <div class="container">
-        <span class="faja-eyebrow">
-          <svg width="16" height="16" aria-hidden="true"><use href="#ico-guia" /></svg>
-          FAJA VII · CAMPAÑA DE CONCIENCIACIÓN — MATES BURILADOS DE COCHAS
-        </span>
-        <h2 class="faja-title">Distingue, valora y defiende el <em>arte de Cochas</em></h2>
-        <p class="lead">
-          La concienciación protege a las familias de Cochas Chico y Cochas Grande frente a imitaciones industriales o pirógrafos eléctricos sin buril manual. Identifica los rasgos del oficio auténtico, pon a prueba lo aprendido y comparte mensajes con crédito justo.
-        </p>
-
-        <!-- Comparativa Autentico vs Imitación -->
-        <div class="grid-2" style="margin-bottom:28px;">
-          <article class="chamfer-shadow">
-            <div class="chamfer-box elevated">
-              <span class="mono-code" style="color:var(--mb-status-ok);">SEÑAL 01 · BURILADO A PULSO EN COCHAS</span>
-              <h3 class="sub-title" style="margin-top:6px;">Surco vivo y sombreado al quinual</h3>
-              <p style="margin:0; font-size:14.5px; color:var(--mb-text-secondary);">
-                Cada línea incisa con buril triangular de acero muestra variación orgánica de presión y textura. Al tacto se siente el surco tallado, el raspado del Estilo Primavera o la gradación de brasa de quinual y hollín de ichu.
-              </p>
-            </div>
-          </article>
-          <article class="chamfer-shadow">
-            <div class="chamfer-box elevated">
-              <span class="mono-code" style="color:var(--mb-status-err);">ALERTA DE COPIA · IMITACIÓN SERIADA</span>
-              <h3 class="sub-title" style="margin-top:6px;">Pirógrafo eléctrico o grabado láser</h3>
-              <p style="margin:0; font-size:14.5px; color:var(--mb-text-secondary);">
-                Las copias en serie queman con láser o pirógrafo eléctrico sobre moldes repetitivos, sin incisión manual previa ni narrativa circular cochasina, desplazando el ingreso real de los talleres familiares.
-              </p>
-            </div>
-          </article>
-          <article class="chamfer-shadow">
-            <div class="chamfer-box elevated">
-              <span class="mono-code" style="color:var(--mb-status-ok);">SEÑAL 02 · ORIGEN Y FIRMA FAMILIAR</span>
-              <h3 class="sub-title" style="margin-top:6px;">Cochas Chico y Cochas Grande</h3>
-              <p style="margin:0; font-size:14.5px; color:var(--mb-text-secondary);">
-                Preguntar por el nombre del maestro o taller y confirmar su procedencia de <strong>Cochas Chico o Cochas Grande</strong> dignifica a los creadores y fortalece las casas-museo y ferias oficiales como Ruraq Maki.
-              </p>
-            </div>
-          </article>
-          <article class="chamfer-shadow">
-            <div class="chamfer-box elevated">
-              <span class="mono-code" style="color:var(--mb-status-ok);">SEÑAL 03 · VALOR Y TIEMPO DEL OFICIO</span>
-              <h3 class="sub-title" style="margin-top:6px;">Semanas de lectura circular sin regateo</h3>
-              <p style="margin:0; font-size:14.5px; color:var(--mb-text-secondary);">
-                Un mate burilado fino de Cochas exige semanas de trabajo desde el vaciado con cuchuco hasta el bruñido con aceite de linaza. Pagar un precio justo permite que las nuevas generaciones continúen el oficio.
-              </p>
-            </div>
-          </article>
-        </div>
-
-        <!-- Quiz + Kit de Mensajes -->
-        <div class="grid-asymmetric">
-          <div class="chamfer-shadow">
-            <div id="quizContainer" class="chamfer-box elevated">
-              <span class="mono-code">TRIVIA INTERACTIVA · MATES BURILADOS DE COCHAS</span>
-              <h3 class="sub-title" style="margin-top:6px;">¿Cuánto conoces sobre el arte de Cochas?</h3>
-              <div class="quiz-progress-track" aria-hidden="true">
-                <div id="quizProgressBar" class="quiz-progress-fill" style="width:20%;"></div>
-              </div>
-              <div id="quizQuestionMeta" class="mono-code" style="color:var(--mb-text-muted);">PREGUNTA 1 DE 5</div>
-              <p id="quizQuestionText" style="font-family:var(--mb-font-display); font-size:1.45rem; font-weight:700; margin:8px 0 0 0;"></p>
-              <div id="quizOptions" class="quiz-options-grid"></div>
-              <div id="quizFeedback" style="margin-top:14px; font-size:14px; color:var(--mb-text-secondary);"></div>
-              <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
-                <button type="button" id="quizNextBtn" class="mb-btn-bisel mb-btn-sm" hidden>Siguiente pregunta →</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="chamfer-shadow">
-            <div class="chamfer-box">
-              <span class="mono-code">KIT DE DIFUSIÓN RESPONSABLE · COCHAS</span>
-              <h3 class="sub-title" style="margin-top:6px;">Mensajes listos para compartir</h3>
-              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0 0 14px 0;">
-                Copia textos verificados para redes sociales o piezas de campaña citando siempre a las familias buriladoras de Cochas Chico y Cochas Grande.
-              </p>
-
-              <div style="display:grid; gap:12px;">
-                <article style="padding:14px; background:var(--mb-bg-elevated); clip-path:var(--mb-cut-btn);">
-                  <div class="mono-code" style="margin-bottom:4px;">MENSAJE 01 · PATRIMONIO DE COCHAS</div>
-                  <p style="font-size:13.5px; margin:0 0 10px 0;">«Desde 2013, el arte del mate burilado de Cochas Chico y Cochas Grande es Patrimonio Cultural de la Nación. Valoremos el pulso manual y la historia viva de sus familias creadoras.»</p>
-                  <button type="button" class="mb-btn-surco mb-btn-sm copy-msg-btn" data-msg="Desde 2013, el arte del mate burilado de Cochas Chico y Cochas Grande es Patrimonio Cultural de la Nación. Valoremos el pulso manual y la historia viva de sus familias creadoras. #MatesBuriladosDeCochas #CochasChico #CochasGrande">Copiar mensaje</button>
-                </article>
-
-                <article style="padding:14px; background:var(--mb-bg-elevated); clip-path:var(--mb-cut-btn);">
-                  <div class="mono-code" style="margin-bottom:4px;">MENSAJE 02 · COMPRA DIRECTA EN COCHAS</div>
-                  <p style="font-size:13.5px; margin:0 0 10px 0;">«Cada trazo en un mate burilado de Cochas Chico o Cochas Grande toma días de dedicación sin molde ni máquina láser. Visita sus casas-museo, pregunta el nombre del autor y paga un precio justo.»</p>
-                  <button type="button" class="mb-btn-surco mb-btn-sm copy-msg-btn" data-msg="Cada trazo en un mate burilado de Cochas Chico o Cochas Grande toma días de dedicación sin molde ni máquina láser. Visita sus casas-museo, pregunta el nombre del autor y paga un precio justo. #MatesBuriladosDeCochas #RuraqMaki">Copiar mensaje</button>
-                </article>
-
-                <article style="padding:14px; background:var(--mb-bg-elevated); clip-path:var(--mb-cut-btn);">
-                  <div class="mono-code" style="margin-bottom:4px;">MENSAJE 03 · CRÉDITO OBLIGATORIO</div>
-                  <p style="font-size:13.5px; margin:0 0 10px 0;">«Difundir el patrimonio de Cochas también es citar a quien talla el mate y a quien lo documenta. Explora los 95 recursos verificados de Cochas Chico y Cochas Grande.»</p>
-                  <button type="button" class="mb-btn-surco mb-btn-sm copy-msg-btn" data-msg="Difundir el patrimonio de Cochas también es citar a quien talla el mate y a quien lo documenta. Explora el archivo documental de Mates Burilados de Cochas con créditos completos de maestras, maestros y fotógrafos.">Copiar mensaje</button>
-                </article>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <div class="faja-frieze-strip" aria-hidden="true">
-      <img src="assets/textures/04_friso_tallado.webp" alt="" />
-    </div>
-
-    <!-- FAJA VIII — Créditos, Licencias y Colofón de Cochas -->
-    <section id="creditos" class="faja-section reveal-faja">
-      <div class="container">
-        <span class="faja-eyebrow">
-          <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
-          FAJA VIII · ÉTICA DE ATRIBUCIÓN Y REPOSITORIO DE COCHAS
-        </span>
-        <h2 class="faja-title">Créditos, licencias y <em>fuentes documentales</em></h2>
-        <p class="lead">
-          Cada una de las 58 fotografías y 37 piezas audiovisuales y documentales sobre Cochas Chico y Cochas Grande conserva su código de inventario del Índice Maestro y la atribución íntegra de su autoría.
-        </p>
-
-        <div class="chamfer-shadow" style="margin-bottom:28px;">
-          <div class="chamfer-box elevated" style="overflow-x:auto;">
-            <table class="mb-table" aria-label="Resumen de licencias y atribución del repositorio de Cochas">
-              <thead>
-                <tr>
-                  <th>Tipo de Licencia</th>
-                  <th>Cobertura en el Archivo</th>
-                  <th>Regla de Atribución Obligatoria</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><strong>CC0 / Dominio Público</strong></td>
-                  <td>8 fotografías (serie técnica en taller de Irma Poma por MapacheVioleta y obras costumbristas por Nayda Mena)</td>
-                  <td>Indicar siempre autor documental, nombre de la maestra/maestro de Cochas y código <code>FOT-XX</code> por respeto cultural.</td>
-                </tr>
-                <tr>
-                  <td><strong>CC BY-SA 4.0</strong></td>
-                  <td>36 fotografías (Guillermo Carlos Gómez, H.dav.are, Candy Sotomayor, Ximena Prialé Córdova y Bztello)</td>
-                  <td>Citar al fotógrafo y al maestro portador de Cochas tal como figura en la ficha; mantener la misma licencia al redistribuir.</td>
-                </tr>
-                <tr>
-                  <td><strong>CC BY-NC-ND 2.0</strong></td>
-                  <td>1 fotografía (Francesco Pesciarelli, escena campesina en Cochas)</td>
-                  <td>Uso estrictamente educativo, cultural y de campaña sin fines comerciales ni obra derivada, conservando la atribución íntegra.</td>
-                </tr>
-                <tr>
-                  <td><strong>Archivos Oficiales y Galerías</strong></td>
-                  <td>13 fotografías (Ministerio de Cultura / Ruraq Maki Gob.pe [11], MALI [1], ALQA Galería [1]) + 2 PDFs de Cochas 2013 + 5 Modelos 3D</td>
-                  <td>Uso informativo, académico y de difusión patrimonial enlazando a la entidad editora y al taller de Cochas Chico o Cochas Grande.</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="grid-2">
-          <div class="chamfer-shadow">
-            <div class="chamfer-box">
-              <span class="mono-code">FOTÓGRAFOS, INSTITUCIONES Y FAMILIAS DE COCHAS</span>
-              <h3 class="sub-title" style="margin-top:6px;">Reconocimiento a quienes documentan Cochas</h3>
-              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
-                Agradecemos el registro fotográfico de <strong>Guillermo Carlos Gómez</strong>, <strong>MapacheVioleta</strong>, <strong>H.dav.are</strong>, <strong>Nayda Mena</strong>, <strong>Candy Sotomayor</strong>, <strong>Ximena Prialé Córdova</strong>, <strong>Bztello</strong>, <strong>Francesco Pesciarelli</strong>, <strong>Ministerio de Cultura del Perú (Ruraq Maki)</strong>, <strong>MALI</strong> y <strong>ALQA Galería</strong>, así como a los linajes portadores de Cochas Chico y Cochas Grande: <strong>Dorregaray-Veli</strong>, <strong>Poma</strong>, <strong>Veli</strong>, <strong>Sanabria-Núñez</strong>, <strong>Alfaro Núñez</strong>, <strong>Medina</strong>, <strong>Seguil</strong>, <strong>Osores</strong> y la maestra pionera <strong>Clotilde Núñez</strong>.
-              </p>
-            </div>
-          </div>
-
-          <div class="chamfer-shadow">
-            <div class="chamfer-box">
-              <span class="mono-code">DOCUMENTACIÓN EN GOOGLE WORKSPACE</span>
-              <h3 class="sub-title" style="margin-top:6px;">Enlaces del Repositorio de Cochas y Manual</h3>
-              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0 0 14px 0;">
-                Consulta las fuentes maestras privadas en Google Workspace para verificar cada ficha, fotografía en máxima resolución e identidad visual aplicada.
-              </p>
-              <div style="display:flex; flex-wrap:wrap; gap:10px;">
-                <a id="linkSheetMaestro" href="https://docs.google.com/spreadsheets/d/1xw4J-OF2rCIwM4aCkgl3fyVivMtcjnZvgjocg3fKigQ/edit" target="_blank" rel="noopener noreferrer" class="mb-btn-bisel mb-btn-sm">Índice Maestro (Sheets) ↗</a>
-                <a id="linkDriveRoot" href="https://drive.google.com/drive/folders/1_AJ3x7MdBSkX0jiwR2VuX97NYJMFy4nC" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Repositorio Drive ↗</a>
-                <a id="linkManualDoc" href="https://docs.google.com/document/d/1_ENGaWweaAExZ9zYH6DQcZJgxb3lZvN25t0V7q4XW9A/edit" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Manual de Identidad ↗</a>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer" role="contentinfo">
-    <div class="container" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
-      <div>
-        <span style="font-family:var(--mb-font-display); font-size:1.5rem; font-weight:700;">Mates <em style="font-style:italic; color:var(--mb-accent);">Burilados</em> de Cochas</span>
-        <div style="font-size:13px; color:var(--mb-text-secondary);">Campaña de concienciación cultural • Cochas Chico y Cochas Grande, El Tambo (Huancayo)</div>
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
+        <div>
+          <span style="font-family:var(--mb-font-display); font-size:1.5rem; font-weight:700;">Mates <em style="font-style:italic; color:var(--mb-accent);">Burilados</em> de Cochas</span>
+          <div style="font-size:13px; color:var(--mb-text-secondary);">Campaña de concienciación cultural • Cochas Chico y Cochas Grande, El Tambo (Huancayo)</div>
+        </div>
+        <div class="mono-code" style="color:var(--mb-text-muted);">
+          95 RECURSOS DE COCHAS VERIFICADOS · IDENTIDAD VISUAL V2.0
+        </div>
       </div>
-      <div class="mono-code" style="color:var(--mb-text-muted);">
-        95 RECURSOS DE COCHAS VERIFICADOS · IDENTIDAD VISUAL V2.0
-      </div>
+      <nav class="footer-nav" aria-label="Navegación en pie de página">
+        <a href="index.html" class="active" data-page-link="inicio">Inicio</a>
+        <a href="historia.html" data-page-link="historia">Rueda 360° e Historia</a>
+        <a href="tecnicas.html" data-page-link="tecnicas">Técnicas y Oficio</a>
+        <a href="biblioteca.html" data-page-link="biblioteca">Biblioteca (58)</a>
+        <a href="cochas.html" data-page-link="cochas">Cochas y Maestros</a>
+        <a href="audiovisual.html" data-page-link="audiovisual">Videos y 3D (37)</a>
+        <a href="concienciacion.html" data-page-link="concienciacion">Concienciación</a>
+        <a href="concienciacion.html#creditos">Créditos y Licencias</a>
+      </nav>
     </div>
   </footer>
 
-  <!-- Lightbox Biselado (Desktop) / Bottom Sheet Móvil -->
-  <div id="detailBackdrop" class="detail-backdrop" aria-hidden="true">
-    <div id="detailSheet" class="detail-sheet" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
-      <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:16px;">
-        <span id="lightboxCode" class="mono-code">FOT-01 · FICHA DOCUMENTAL</span>
-        <div style="display:flex; gap:8px; align-items:center;">
-          <button type="button" id="lightboxZoomBtn" class="mb-btn-surco mb-btn-sm" aria-pressed="false">Ampliar 2×</button>
-          <button type="button" id="closeSheetBtn" class="mb-btn-surco mb-btn-sm">Cerrar (Esc)</button>
-        </div>
-      </div>
-
-      <div class="lightbox-body">
-        <div id="lightboxStage" class="lightbox-stage">
-          <img id="lightboxImg" src="assets/photos/FOT-05.webp" alt="Vista ampliada de pieza" />
-        </div>
-
-        <div>
-          <h3 id="lightboxTitle" class="sub-title">Título de la pieza</h3>
-          <p id="lightboxDesc" style="font-size:14.5px; color:var(--mb-text-secondary); margin:0 0 14px 0;"></p>
-
-          <div id="lightboxCredit" style="padding:14px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13px; display:grid; gap:6px;">
-            <div><strong>Atribución:</strong> <span id="lightboxAuthorLine"></span></div>
-            <div><strong>Localidad / Maestro:</strong> <span id="lightboxRegionLine"></span></div>
-            <div><strong>Resolución original:</strong> <span id="lightboxDims"></span> • <strong>Eje:</strong> <span id="lightboxAxis"></span></div>
-          </div>
-
-          <div class="lightbox-actions">
-            <button type="button" id="copyCitationBtn" class="mb-btn-bisel mb-btn-sm">Copiar cita académica</button>
-            <a id="lightboxDriveLink" href="#" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Original en Drive ↗</a>
-            <a id="lightboxSourceLink" href="#" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Fuente original ↗</a>
-          </div>
-
-          <div style="display:flex; justify-content:space-between; margin-top:16px; padding-top:12px; border-top:1px solid var(--mb-border);">
-            <button type="button" id="lightboxPrevBtn" class="mb-btn-surco mb-btn-sm">← Pieza anterior</button>
-            <button type="button" id="lightboxNextBtn" class="mb-btn-surco mb-btn-sm">Pieza siguiente →</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- Barra Curva de Horizonte Móvil (solo <= 768px) -->
   <nav id="mobileHorizonNav" class="mobile-horizon-dock" aria-label="Navegación rápida móvil">
-    <a href="#rueda" class="mobile-dock-link" data-nav-target="rueda">
-      <svg width="20" height="20" aria-hidden="true"><use href="#ico-buril" /></svg>
-      <span>Crónica</span>
+    <a href="index.html" class="mobile-dock-link active" data-page-link="inicio" aria-current="page">
+      <svg width="20" height="20" aria-hidden="true"><use href="#ico-inicio" /></svg>
+      <span>Inicio</span>
     </a>
-    <a href="#biblioteca" class="mobile-dock-link" data-nav-target="biblioteca">
+    <a href="biblioteca.html" class="mobile-dock-link" data-page-link="biblioteca">
       <svg width="20" height="20" aria-hidden="true"><use href="#ico-superficie" /></svg>
       <span>Biblioteca</span>
     </a>
     <div class="mobile-dock-center">
-      <button type="button" id="mobileTapaBtn" class="mb-btn-tapa" aria-label="Abrir Índice de Fajas desde Tapa Estrellada">
+      <button type="button" id="mobileTapaBtn" class="mb-btn-tapa" aria-label="Abrir Índice de Páginas desde Tapa Estrellada">
         <svg width="24" height="24" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
       </button>
     </div>
-    <a href="#audiovisual" class="mobile-dock-link" data-nav-target="audiovisual">
+    <a href="audiovisual.html" class="mobile-dock-link" data-page-link="audiovisual">
       <svg width="20" height="20" aria-hidden="true"><use href="#ico-video" /></svg>
       <span>Videos</span>
     </a>
-    <a href="#concienciacion" class="mobile-dock-link" data-nav-target="concienciacion">
+    <a href="concienciacion.html" class="mobile-dock-link" data-page-link="concienciacion">
       <svg width="20" height="20" aria-hidden="true"><use href="#ico-guia" /></svg>
       <span>Guía</span>
     </a>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es" id="mbRoot" data-surface="corteza-natural">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Técnicas y Oficio — Mates Burilados de Cochas</title>
+  <meta name="description" content="Comparador de cuatro técnicas artesanales de Cochas, herramientas tradicionales del Informe 056-2013 y lámina morfológica del mate." />
+  <script>(function(){try{var s=localStorage.getItem("mb_surface");if(s==="fondo-negro"||s==="corteza-natural"){document.documentElement.dataset.surface=s;}}catch(e){}})();</script>
+  <link rel="stylesheet" href="styles/fonts.css" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body data-page="tecnicas">
+  <!-- SVG Sprite Canónico (trazos en inglete, 0 esquinas redondeadas) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sr-only" aria-hidden="true">
+    <symbol id="ico-inicio" viewBox="0 0 24 24">
+      <polygon points="4,21 4,9.5 12,3 20,9.5 20,21 15,21 15,13 9,13 9,21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+    </symbol>
+    <symbol id="ico-play" viewBox="0 0 24 24">
+      <polygon points="7,4.5 20,12 7,19.5" fill="currentColor" />
+    </symbol>
+    <symbol id="ico-tapa-estrellada" viewBox="0 0 24 24">
+      <polygon points="12,1.5 14.3,8.5 21.5,6.2 15.6,12 21.5,17.8 14.3,15.5 12,22.5 9.7,15.5 2.5,17.8 8.4,12 2.5,6.2 9.7,8.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+    </symbol>
+    <symbol id="ico-buril" viewBox="0 0 24 24">
+      <polygon points="3,21 7,19.5 19.5,7 17,4.5 4.5,17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <line x1="14" y1="7.5" x2="16.5" y2="10" stroke="currentColor" stroke-width="1.6" />
+    </symbol>
+    <symbol id="ico-superficie" viewBox="0 0 24 24">
+      <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <polygon points="12,2 12,22 21,17 21,7" fill="currentColor" opacity="0.28" />
+    </symbol>
+    <symbol id="ico-indice" viewBox="0 0 24 24">
+      <line x1="4" y1="6" x2="20" y2="6" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+      <line x1="4" y1="12" x2="16" y2="12" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+      <line x1="4" y1="18" x2="20" y2="18" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" />
+    </symbol>
+    <symbol id="ico-video" viewBox="0 0 24 24">
+      <polygon points="4,4 20,4 22,6 22,18 20,20 4,20 2,18 2,6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <polygon points="10,8.5 16.5,12 10,15.5" fill="currentColor" />
+    </symbol>
+    <symbol id="ico-3d" viewBox="0 0 24 24">
+      <polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <polyline points="3,7 12,12 21,7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <line x1="12" y1="12" x2="12" y2="22" stroke="currentColor" stroke-width="1.6" />
+    </symbol>
+    <symbol id="ico-guia" viewBox="0 0 24 24">
+      <polygon points="5,2 17,2 20,5 20,22 5,22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="miter" />
+      <line x1="8.5" y1="9" x2="16.5" y2="9" stroke="currentColor" stroke-width="1.5" />
+      <line x1="8.5" y1="13" x2="16.5" y2="13" stroke="currentColor" stroke-width="1.5" />
+      <line x1="8.5" y1="17" x2="13.5" y2="17" stroke="currentColor" stroke-width="1.5" />
+    </symbol>
+  </svg>
+
+  <!-- Cabecera Editorial Grabada -->
+  <header class="editorial-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="header-wordmark" aria-label="Inicio Mates Burilados de Cochas">
+        <span class="wordmark-title">Mates <em>Burilados</em></span>
+        <span class="wordmark-meta">Cochas · Huancayo</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegación principal por secciones">
+        <a href="historia.html" class="header-nav-link" data-page-link="historia">Rueda 360°</a>
+        <a href="tecnicas.html" class="header-nav-link active" data-page-link="tecnicas" aria-current="page">Técnicas</a>
+        <a href="biblioteca.html" class="header-nav-link" data-page-link="biblioteca">Biblioteca</a>
+        <a href="cochas.html" class="header-nav-link" data-page-link="cochas">Cochas y Maestros</a>
+        <a href="audiovisual.html" class="header-nav-link" data-page-link="audiovisual">Audiovisual</a>
+        <a href="concienciacion.html" class="header-nav-link" data-page-link="concienciacion">Concienciación</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="surfaceToggleBtn" class="mb-btn-surco mb-btn-sm" aria-pressed="false" aria-label="Alternar superficie entre Corteza Natural y Fondo Negro de Ichu">
+          <svg width="18" height="18" aria-hidden="true"><use href="#ico-superficie" /></svg>
+          <span id="surfaceToggleLabel">Fondo Negro</span>
+        </button>
+        <button type="button" id="openDrawerBtn" class="mb-btn-bisel mb-btn-sm" aria-expanded="false" aria-controls="fajasDrawer">
+          <svg width="18" height="18" aria-hidden="true"><use href="#ico-indice" /></svg>
+          <span>Índice de Fajas</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cajón Lateral Índice de Fajas -->
+  <div id="fajasBackdrop" class="fajas-backdrop" aria-hidden="true"></div>
+  <aside id="fajasDrawer" class="fajas-drawer" role="dialog" aria-modal="true" aria-labelledby="drawerHeading" aria-hidden="true">
+    <div style="display:flex; align-items:center; justify-content:space-between; gap:12px;">
+      <div>
+        <span class="mono-code">ÍNDICE DE PÁGINAS · COCHAS</span>
+        <h2 id="drawerHeading" class="sub-title" style="margin:4px 0 0 0;">Mates <em>Burilados</em></h2>
+      </div>
+      <button type="button" id="closeDrawerBtn" class="mb-btn-surco mb-btn-sm">Cerrar (Esc)</button>
+    </div>
+
+    <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">
+      Sitio multipágina de concienciación dedicado exclusivamente a <strong>Cochas Chico y Cochas Grande</strong>, respaldado por <strong>95 recursos verificados</strong>.
+    </p>
+
+    <nav aria-label="Ir a página del archivo" style="display:grid; gap:8px;">
+      <a href="index.html" class="drawer-link" data-page-link="inicio"><span>Faja I · Portada de Cochas</span><span class="drawer-link-code">01</span></a>
+      <a href="historia.html" class="drawer-link" data-page-link="historia"><span>Faja II · Rueda 360° e Historia</span><span class="drawer-link-code">02</span></a>
+      <a href="tecnicas.html" class="drawer-link active" data-page-link="tecnicas" aria-current="page"><span>Faja III · Técnicas y Oficio de Cochas</span><span class="drawer-link-code">03</span></a>
+      <a href="biblioteca.html" class="drawer-link" data-page-link="biblioteca"><span>Faja IV · Biblioteca Visual (58 Fotos)</span><span class="drawer-link-code">04</span></a>
+      <a href="cochas.html" class="drawer-link" data-page-link="cochas"><span>Faja V · Maestros y Mapa de Cochas</span><span class="drawer-link-code">05</span></a>
+      <a href="audiovisual.html" class="drawer-link" data-page-link="audiovisual"><span>Faja VI · Videos YouTube, 3D y PDFs (37)</span><span class="drawer-link-code">06</span></a>
+      <a href="concienciacion.html" class="drawer-link" data-page-link="concienciacion"><span>Faja VII · Reconoce el Oficio y Trivia</span><span class="drawer-link-code">07</span></a>
+      <a href="concienciacion.html#creditos" class="drawer-link"><span>Faja VIII · Créditos, Licencias y Drive</span><span class="drawer-link-code">08</span></a>
+    </nav>
+
+    <div style="margin-top:auto; padding-top:14px; border-top:1px solid var(--mb-border); font-size:13px; color:var(--mb-text-secondary);">
+      <div class="mono-code" style="margin-bottom:6px;">IDENTIDAD APLICADA</div>
+      Tipografía: Cormorant Garamond, Archivo e IBM Plex Mono. Formas biseladas a 45° y ventana de calabaza de Cochas.
+    </div>
+  </aside>
+
+  <main id="contenidoPrincipal">
+    <section class="page-hero-band">
+      <div class="container">
+        <nav class="page-breadcrumb" aria-label="Ruta de navegación">
+          <a href="index.html">Inicio</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Técnicas y Oficio</span>
+        </nav>
+        <h1 class="page-hero-title">Técnicas Maestras y <em>Pulso del Buril</em></h1>
+        <p class="page-hero-lead">Explora las cuatro superficies artesanales de Cochas Chico y Cochas Grande con zoom macro en textura real, las cinco etapas de elaboración y la lámina morfológica del mate.</p>
+      </div>
+    </section>
+    <!-- FAJA III — Las Cuatro Técnicas, Proceso y Morfología de Cochas -->
+    <section id="tecnicas" class="faja-section reveal-faja">
+      <div class="container">
+        <span class="faja-eyebrow">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-buril" /></svg>
+          FAJA III · MATERIA, FUEGO, CENIZA Y TINTE EN COCHAS
+        </span>
+        <h2 class="faja-title">Cuatro técnicas maestras de Cochas y el <em>pulso del buril</em></h2>
+        <p class="lead">
+          En los talleres de Cochas Chico y Cochas Grande el mate cambia según la curación del fruto, el fuego del quinual, el hollín de ichu o el baño floral. Selecciona una técnica para ampliar la textura material junto a su fotografía documentada en Cochas.
+        </p>
+
+        <div id="techTabs" class="chip-row" role="tablist" aria-label="Selector de técnicas del mate burilado de Cochas">
+          <button type="button" class="mb-chip-punta active" role="tab" aria-selected="true" data-tech="corteza">Corteza Natural</button>
+          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-tech="quinual">Pirograbado al Quinual</button>
+          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-tech="negro">Fondo Negro de Ichu</button>
+          <button type="button" class="mb-chip-punta" role="tab" aria-selected="false" data-tech="primavera">Estilo Primavera</button>
+        </div>
+
+        <div class="chamfer-shadow">
+          <div class="chamfer-box elevated">
+            <div class="tech-grid">
+              <div>
+                <div id="techZoomFrame" class="texture-zoom-frame" role="button" tabindex="0" aria-label="Ampliar o reducir muestra de textura material">
+                  <img id="techTextureImg" src="assets/textures/01_corteza_natural.webp" alt="Textura material del mate burilado" />
+                  <span class="texture-zoom-hint">Clic para ampliar textura 1.85×</span>
+                </div>
+                <div style="margin-top:16px;">
+                  <div id="techMeta" class="mono-code">TÉCNICA 01 · CALABAZA CLASIFICADA EN COCHAS</div>
+                  <h3 id="techTitle" class="sub-title" style="margin-top:6px;">Corteza Natural (Lagenaria siceraria)</h3>
+                  <p id="techDesc" style="margin:0 0 14px 0; color:var(--mb-text-secondary);">
+                    Los artesanos de Cochas seleccionan calabazas curadas al sol según grosor, forma natural y veta de la piel, definiendo desde el inicio qué técnica e historia cobrará vida en cada fruto.
+                  </p>
+                  <div id="techSwatches" style="display:flex; flex-wrap:wrap; gap:8px;"></div>
+                </div>
+              </div>
+
+              <div style="display:flex; flex-direction:column; gap:14px;">
+                <div class="photo-plate-window bevel" style="height:290px; clip-path:var(--mb-cut-bevel); border:1.5px solid var(--mb-border);">
+                  <img id="techRealImg" src="assets/photos/FOT-25.webp" alt="Fotografía real del repositorio para la técnica seleccionada" />
+                </div>
+                <div id="techRealCaption" style="padding:14px 16px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13.5px;">
+                  <strong>FOT-25 — Calabazas curadas naturales y mates burilados en jornada de Cochas Chico y Cochas Grande (2026)</strong>
+                  <div style="color:var(--mb-text-secondary); margin-top:4px;">Foto: Ministerio de Cultura del Perú (Gob.pe) • Uso educativo y documental</div>
+                </div>
+                <button type="button" id="techOpenLightboxBtn" class="mb-btn-bisel mb-btn-sm" style="align-self:flex-start;">Ver pieza real en Ficha Biselada</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-title" style="margin:36px 0 8px 0;">Ruta artesanal y herramientas tradicionales de Cochas (5 etapas)</h3>
+        <div class="process-steps-grid" aria-label="Etapas de elaboración del mate burilado de Cochas">
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 01</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Selección y Vaciado</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Elección de la calabaza curada por textura y color, apertura con calador o cuchuco y limpieza interior sin dañar la corteza.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 02</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Trazado de Fajas</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Bosquejo a pulso en bandas circulares de base a tapa, organizando viñetas, flores, faenas agrícolas y festividades de Cochas.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 03</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Incisión a Buril</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Grabado fino a mano alzada con buril de mango de madera y punta de acero, apoyado con fondeador y lezna, sin molde alguno.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 04</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Quinual, Ichu o Primavera</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Sombreado con tizón encendido de quinual, teñido con hollín de ichu en fondo negro o baño de color para raspar el Estilo Primavera.</p>
+          </article>
+          <article class="timeline-card">
+            <div class="mono-code">ETAPA 05</div>
+            <h4 style="font-family:var(--mb-font-display); font-size:1.25rem; font-weight:700; margin:6px 0;">Sellado y Firma</h4>
+            <p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">Frotado con aceite de linaza para fijar la ceniza y resalte final de trazos blancos junto a la firma del maestro o familia.</p>
+          </article>
+        </div>
+
+        <div class="morphology-plate chamfer-shadow">
+          <div class="chamfer-box">
+            <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+              <div>
+                <span class="mono-code">LÁMINA ANATÓMICA DEL OFICIO</span>
+                <h3 class="sub-title" style="margin:4px 0 0 0;">Morfología de la calabaza y geometría de fajas</h3>
+              </div>
+              <span style="font-size:13px; color:var(--mb-text-secondary);">Referencia visual de partes del mate y cortes de buril</span>
+            </div>
+            <div class="morphology-img-wrap">
+              <img src="assets/textures/06_lamina_morfologia.webp" alt="Lámina morfológica del mate burilado detallando tapa, cuello, cuerpo en fajas narrativas, base y cortes de buril" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="page-pager-wrap">
+      <div class="container">
+        <nav class="page-pager" aria-label="Navegación entre páginas">
+          <a href="historia.html" class="chamfer-shadow pager-card prev">
+            <div class="chamfer-box elevated">
+              <span class="mono-code">← PÁGINA ANTERIOR</span>
+              <strong style="font-family:var(--mb-font-display); font-size:1.35rem; color:var(--mb-text-primary);">Rueda 360° e Historia</strong>
+            </div>
+          </a>
+          <a href="biblioteca.html" class="chamfer-shadow pager-card next">
+            <div class="chamfer-box elevated">
+              <span class="mono-code">SIGUIENTE PÁGINA →</span>
+              <strong style="font-family:var(--mb-font-display); font-size:1.35rem; color:var(--mb-text-primary);">Biblioteca Visual (58)</strong>
+            </div>
+          </a>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px;">
+        <div>
+          <span style="font-family:var(--mb-font-display); font-size:1.5rem; font-weight:700;">Mates <em style="font-style:italic; color:var(--mb-accent);">Burilados</em> de Cochas</span>
+          <div style="font-size:13px; color:var(--mb-text-secondary);">Campaña de concienciación cultural • Cochas Chico y Cochas Grande, El Tambo (Huancayo)</div>
+        </div>
+        <div class="mono-code" style="color:var(--mb-text-muted);">
+          95 RECURSOS DE COCHAS VERIFICADOS · IDENTIDAD VISUAL V2.0
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Navegación en pie de página">
+        <a href="index.html" data-page-link="inicio">Inicio</a>
+        <a href="historia.html" data-page-link="historia">Rueda 360° e Historia</a>
+        <a href="tecnicas.html" class="active" data-page-link="tecnicas">Técnicas y Oficio</a>
+        <a href="biblioteca.html" data-page-link="biblioteca">Biblioteca (58)</a>
+        <a href="cochas.html" data-page-link="cochas">Cochas y Maestros</a>
+        <a href="audiovisual.html" data-page-link="audiovisual">Videos y 3D (37)</a>
+        <a href="concienciacion.html" data-page-link="concienciacion">Concienciación</a>
+        <a href="concienciacion.html#creditos">Créditos y Licencias</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Lightbox Biselado (Desktop) / Bottom Sheet Móvil -->
+  <div id="detailBackdrop" class="detail-backdrop" aria-hidden="true">
+    <div id="detailSheet" class="detail-sheet" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:16px;">
+        <span id="lightboxCode" class="mono-code">FOT-01 · FICHA DOCUMENTAL</span>
+        <div style="display:flex; gap:8px; align-items:center;">
+          <button type="button" id="lightboxZoomBtn" class="mb-btn-surco mb-btn-sm" aria-pressed="false">Ampliar 2×</button>
+          <button type="button" id="closeSheetBtn" class="mb-btn-surco mb-btn-sm">Cerrar (Esc)</button>
+        </div>
+      </div>
+
+      <div class="lightbox-body">
+        <div id="lightboxStage" class="lightbox-stage">
+          <img id="lightboxImg" src="assets/photos/FOT-05.webp" alt="Vista ampliada de pieza" />
+        </div>
+
+        <div>
+          <h3 id="lightboxTitle" class="sub-title">Título de la pieza</h3>
+          <p id="lightboxDesc" style="font-size:14.5px; color:var(--mb-text-secondary); margin:0 0 14px 0;"></p>
+
+          <div id="lightboxCredit" style="padding:14px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); font-size:13px; display:grid; gap:6px;">
+            <div><strong>Atribución:</strong> <span id="lightboxAuthorLine"></span></div>
+            <div><strong>Localidad / Maestro:</strong> <span id="lightboxRegionLine"></span></div>
+            <div><strong>Resolución original:</strong> <span id="lightboxDims"></span> • <strong>Eje:</strong> <span id="lightboxAxis"></span></div>
+          </div>
+
+          <div class="lightbox-actions">
+            <button type="button" id="copyCitationBtn" class="mb-btn-bisel mb-btn-sm">Copiar cita académica</button>
+            <a id="lightboxDriveLink" href="#" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Original en Drive ↗</a>
+            <a id="lightboxSourceLink" href="#" target="_blank" rel="noopener noreferrer" class="mb-btn-surco mb-btn-sm">Fuente original ↗</a>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; margin-top:16px; padding-top:12px; border-top:1px solid var(--mb-border);">
+            <button type="button" id="lightboxPrevBtn" class="mb-btn-surco mb-btn-sm">← Pieza anterior</button>
+            <button type="button" id="lightboxNextBtn" class="mb-btn-surco mb-btn-sm">Pieza siguiente →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barra Curva de Horizonte Móvil (solo <= 768px) -->
+  <nav id="mobileHorizonNav" class="mobile-horizon-dock" aria-label="Navegación rápida móvil">
+    <a href="index.html" class="mobile-dock-link" data-page-link="inicio">
+      <svg width="20" height="20" aria-hidden="true"><use href="#ico-inicio" /></svg>
+      <span>Inicio</span>
+    </a>
+    <a href="biblioteca.html" class="mobile-dock-link" data-page-link="biblioteca">
+      <svg width="20" height="20" aria-hidden="true"><use href="#ico-superficie" /></svg>
+      <span>Biblioteca</span>
+    </a>
+    <div class="mobile-dock-center">
+      <button type="button" id="mobileTapaBtn" class="mb-btn-tapa" aria-label="Abrir Índice de Páginas desde Tapa Estrellada">
+        <svg width="24" height="24" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
+      </button>
+    </div>
+    <a href="audiovisual.html" class="mobile-dock-link" data-page-link="audiovisual">
+      <svg width="20" height="20" aria-hidden="true"><use href="#ico-video" /></svg>
+      <span>Videos</span>
+    </a>
+    <a href="concienciacion.html" class="mobile-dock-link" data-page-link="concienciacion">
+      <svg width="20" height="20" aria-hidden="true"><use href="#ico-guia" /></svg>
+      <span>Guía</span>
+    </a>
+  </nav>
+
+  <!-- Notificación Discreta -->
+  <div id="mbToast" class="mb-toast" role="status" aria-live="polite"></div>
+
+  <script src="scripts/catalog-data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>

@@ -1188,7 +1188,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico, El Tambo / Familia Veli",
       "description": "Microdocumental oficial del proyecto Ruraq Maki sobre el legado de la familia Veli en el tallado de mates burilados en Cochas Chico.",
       "campaignUse": "Video ancla de identidad familiar cochasina para concienciación cultural.",
-      "status": "Activo (YouTube oEmbed OK — canal: Dirección de Patrimonio Inmaterial MC)"
+      "status": "Activo (YouTube oEmbed OK — canal: Dirección de Patrimonio Inmaterial MC)",
+      "youtubeId": "0FLPZcMyvZ4",
+      "thumb": "assets/media-thumbs/VID-01.webp"
     },
     {
       "id": "VID-02",
@@ -1201,7 +1203,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico y Cochas Grande / Familia Alfaro",
       "description": "Documental oficial sobre el arte del mate burilado y bordado de la familia Alfaro dentro del catálogo vivo Ruraq Maki.",
       "campaignUse": "Ideal para mostrar la transmisión intergeneracional del oficio en Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: Dirección de Patrimonio Inmaterial MC)"
+      "status": "Activo (YouTube oEmbed OK — canal: Dirección de Patrimonio Inmaterial MC)",
+      "youtubeId": "TV571Zgg7Ck",
+      "thumb": "assets/media-thumbs/VID-02.webp"
     },
     {
       "id": "VID-03",
@@ -1214,7 +1218,9 @@ window.MB_DATA = {
       "territory": "Cochas, El Tambo / Tito Medina y Familia Medina",
       "description": "Tito Medina relata la herencia artística de Cochas y la importancia de la declaratoria de Patrimonio Cultural de la Nación en 2013.",
       "campaignUse": "Recurso audiovisual institucional sobre historia y legado de Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: Ministerio de Cultura del Perú)"
+      "status": "Activo (YouTube oEmbed OK — canal: Ministerio de Cultura del Perú)",
+      "youtubeId": "hTHee8_nVO8",
+      "thumb": "assets/media-thumbs/VID-03.webp"
     },
     {
       "id": "VID-04",
@@ -1227,7 +1233,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico, El Tambo / Maestro Pedro Veli Alfaro",
       "description": "El maestro Pedro Veli realiza en Cochas Chico una interpretación burilada de la ilustración publicada en la revista Amauta N.° 26.",
       "campaignUse": "Conecta el arte vivo de Cochas Chico con la literatura y gráfica nacional.",
-      "status": "Activo (YouTube oEmbed OK — canal: Casa de la Literatura Peruana)"
+      "status": "Activo (YouTube oEmbed OK — canal: Casa de la Literatura Peruana)",
+      "youtubeId": "CdboKGqP1YE",
+      "thumb": "assets/media-thumbs/VID-04.webp"
     },
     {
       "id": "VID-05",
@@ -1240,7 +1248,9 @@ window.MB_DATA = {
       "territory": "Cochas Grande, El Tambo / Maestro Sixto Seguil Dorregaray",
       "description": "El Gran Maestro cochasino Sixto Seguil explica cómo las escenas cotidianas y festivas se narran en espiral sobre la calabaza.",
       "campaignUse": "Pieza clave sobre la lectura narrativa e iconográfica del mate de Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: Casa de la Literatura Peruana)"
+      "status": "Activo (YouTube oEmbed OK — canal: Casa de la Literatura Peruana)",
+      "youtubeId": "fEIpu3x7Xfk",
+      "thumb": "assets/media-thumbs/VID-05.webp"
     },
     {
       "id": "VID-06",
@@ -1253,7 +1263,9 @@ window.MB_DATA = {
       "territory": "Cochas Grande, El Tambo / Sixto Seguil Dorregaray",
       "description": "Semblanza oficial del Ministerio de Comercio Exterior y Turismo sobre la trayectoria y maestría del maestro cochasino Sixto Seguil.",
       "campaignUse": "Material oficial de reconocimiento estatal hacia un referente de Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: MINCETUR Perú)"
+      "status": "Activo (YouTube oEmbed OK — canal: MINCETUR Perú)",
+      "youtubeId": "e87-Ce3YNOk",
+      "thumb": "assets/media-thumbs/VID-06.webp"
     },
     {
       "id": "VID-07",
@@ -1266,7 +1278,9 @@ window.MB_DATA = {
       "territory": "Cochas Grande, El Tambo / Eulogio Medina Sanabria",
       "description": "Registro profesional del Smithsonian Folklife Festival donde el maestro Eulogio Medina de Cochas Grande demuestra técnicas de burilado.",
       "campaignUse": "Demuestra prestigio y proyección internacional de los talleres de Cochas Grande.",
-      "status": "Activo (YouTube oEmbed OK — canal: Smithsonian Folklife)"
+      "status": "Activo (YouTube oEmbed OK — canal: Smithsonian Folklife)",
+      "youtubeId": "r6ELOcBgILw",
+      "thumb": "assets/media-thumbs/VID-07.webp"
     },
     {
       "id": "VID-08",
@@ -1279,7 +1293,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico y Cochas Grande, Huancayo",
       "description": "Documental universitario sobre la identidad, historia y mística de los maestros buriladores en las comunidades de Cochas.",
       "campaignUse": "Contexto profundo sobre la comunidad buriladora de Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: CampusTV)"
+      "status": "Activo (YouTube oEmbed OK — canal: CampusTV)",
+      "youtubeId": "yFpbmKF_6Jo",
+      "thumb": "assets/media-thumbs/VID-08.webp"
     },
     {
       "id": "VID-09",
@@ -1292,7 +1308,9 @@ window.MB_DATA = {
       "territory": "Cochas Grande, El Tambo / Cristian Alfaro Núñez",
       "description": "El artesano Cristian Alfaro Núñez de Cochas Grande explica el simbolismo de sus grabados y hace un llamado a valorar el arte auténtico.",
       "campaignUse": "Ideal para mensajes directos de concienciación y compra sin regateo.",
-      "status": "Activo (YouTube oEmbed OK — canal: RPP Noticias)"
+      "status": "Activo (YouTube oEmbed OK — canal: RPP Noticias)",
+      "youtubeId": "YkqJRKCo75Q",
+      "thumb": "assets/media-thumbs/VID-09.webp"
     },
     {
       "id": "VID-10",
@@ -1305,7 +1323,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico, El Tambo / Maestro Pedro Veli",
       "description": "Crónica audiovisual sobre Pedro Veli en Cochas Chico, sus narrativas míticas y leyendas orales trasladadas a la calabaza.",
       "campaignUse": "Excelente material narrativo sobre tradición oral burilada en Cochas Chico.",
-      "status": "Activo (YouTube oEmbed OK — canal: Gazeta Magazine)"
+      "status": "Activo (YouTube oEmbed OK — canal: Gazeta Magazine)",
+      "youtubeId": "qGO-31oRra0",
+      "thumb": "assets/media-thumbs/VID-10.webp"
     },
     {
       "id": "VID-11",
@@ -1318,7 +1338,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico, El Tambo, Huancayo",
       "description": "Pieza audiovisual por capítulos grabada en Cochas Chico: herramientas, demostración del burilado paso a paso y acabados naturales.",
       "campaignUse": "Guía didáctica clara para explicar el proceso artesanal de Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: BombonaTrip)"
+      "status": "Activo (YouTube oEmbed OK — canal: BombonaTrip)",
+      "youtubeId": "dVomXRCRjmM",
+      "thumb": "assets/media-thumbs/VID-11.webp"
     },
     {
       "id": "VID-12",
@@ -1331,7 +1353,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico y Cochas Grande, El Tambo",
       "description": "Recorrido por la historia del burilado en Cochas, el sombreado con quinual y la vida cotidiana del pueblo huanca.",
       "campaignUse": "Refuerza la memoria territorial exclusiva de Cochas Chico y Grande.",
-      "status": "Activo (YouTube oEmbed OK — canal: Eros)"
+      "status": "Activo (YouTube oEmbed OK — canal: Eros)",
+      "youtubeId": "mkuJo5SYs4w",
+      "thumb": "assets/media-thumbs/VID-12.webp"
     },
     {
       "id": "VID-13",
@@ -1344,7 +1368,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico y Cochas Grande, Huancayo",
       "description": "Cápsula enfocada en el circuito turístico y casas-museo de mates burilados ubicadas en Cochas, distrito de El Tambo.",
       "campaignUse": "Muestra cómo visitar e identificar los talleres auténticos de Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: Turismo Interoceánico)"
+      "status": "Activo (YouTube oEmbed OK — canal: Turismo Interoceánico)",
+      "youtubeId": "rGxQqTGvRB4",
+      "thumb": "assets/media-thumbs/VID-13.webp"
     },
     {
       "id": "VID-14",
@@ -1357,7 +1383,9 @@ window.MB_DATA = {
       "territory": "Cochas, El Tambo, Huancayo",
       "description": "Documental sobre la transmisión familiar del oficio en Cochas con subtítulos para audiencias internacionales.",
       "campaignUse": "Evidencia el interés cultural por las familias buriladoras de Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: Fermin Tangüis Figueroa)"
+      "status": "Activo (YouTube oEmbed OK — canal: Fermin Tangüis Figueroa)",
+      "youtubeId": "jYiyLr-jqrY",
+      "thumb": "assets/media-thumbs/VID-14.webp"
     },
     {
       "id": "VID-15",
@@ -1370,7 +1398,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico, El Tambo, Huancayo",
       "description": "Recorrido vivencial por el Parque Turístico Artesanal de los Mates Burilados en Cochas Chico, su arco de ingreso y escultura monumental.",
       "campaignUse": "Muestra el corazón físico de la comunidad buriladora de Cochas Chico.",
-      "status": "Activo (YouTube oEmbed OK — canal: MILITO V)"
+      "status": "Activo (YouTube oEmbed OK — canal: MILITO V)",
+      "youtubeId": "wUwBdEQhCWk",
+      "thumb": "assets/media-thumbs/VID-15.webp"
     },
     {
       "id": "VID-16",
@@ -1383,7 +1413,9 @@ window.MB_DATA = {
       "territory": "Cochas Grande y Cochas Chico / Sixto Seguil",
       "description": "Programa especial de homenaje por el centenario de la pionera cochasina Apolonia Dorregaray Veli junto a su hijo Sixto Seguil.",
       "campaignUse": "Documenta directamente a la pionera nacida en Cochas Grande en 1914.",
-      "status": "Activo (YouTube oEmbed OK — canal: PYMES PERU RTV)"
+      "status": "Activo (YouTube oEmbed OK — canal: PYMES PERU RTV)",
+      "youtubeId": "-y1GpRJW788",
+      "thumb": "assets/media-thumbs/VID-16.webp"
     },
     {
       "id": "VID-17",
@@ -1396,7 +1428,9 @@ window.MB_DATA = {
       "territory": "Cochas Grande, El Tambo / Irma Luz Poma Canchumani",
       "description": "Reportaje biográfico sobre la maestra de Cochas Grande Irma Poma, su obra premiada de Don Quijote y su mensaje ecológico.",
       "campaignUse": "Historia inspiradora de liderazgo femenino en Cochas Grande.",
-      "status": "Activo (YouTube oEmbed OK — canal: Huanca York Times)"
+      "status": "Activo (YouTube oEmbed OK — canal: Huanca York Times)",
+      "youtubeId": "dEJ_E1S11mg",
+      "thumb": "assets/media-thumbs/VID-17.webp"
     },
     {
       "id": "VID-18",
@@ -1409,7 +1443,9 @@ window.MB_DATA = {
       "territory": "Cochas, El Tambo / Maestro Ángel Alfaro",
       "description": "Documental contemporáneo (2026) que retrata el taller, herramientas e iconografía del maestro Ángel Alfaro en Cochas.",
       "campaignUse": "Estética cinematográfica para la sección de maestros vigentes de Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: Punku Cultural)"
+      "status": "Activo (YouTube oEmbed OK — canal: Punku Cultural)",
+      "youtubeId": "0Q_k_BbFAsU",
+      "thumb": "assets/media-thumbs/VID-18.webp"
     },
     {
       "id": "VID-19",
@@ -1422,7 +1458,9 @@ window.MB_DATA = {
       "territory": "Cochas Chico, El Tambo / Maestra Clotilde Núñez",
       "description": "Entrevista en taller a la pionera cochasina Clotilde Núñez destacando su trayectoria y técnica multicolor en Cochas Chico.",
       "campaignUse": "Visibiliza a una de las maestras pioneras de Cochas Chico.",
-      "status": "Activo (YouTube oEmbed OK — canal: Parada Wanka)"
+      "status": "Activo (YouTube oEmbed OK — canal: Parada Wanka)",
+      "youtubeId": "IjdDICIW1rI",
+      "thumb": "assets/media-thumbs/VID-19.webp"
     },
     {
       "id": "VID-20",
@@ -1435,7 +1473,9 @@ window.MB_DATA = {
       "territory": "Cochas Grande, El Tambo / Cristian Alfaro Núñez",
       "description": "Testimonio en taller del maestro Cristian Alfaro Núñez explicando la herencia familiar del burilado en Cochas Chico y Cochas Grande.",
       "campaignUse": "Aporta la mirada de nuevas generaciones de maestros nacidos en Cochas.",
-      "status": "Activo (YouTube oEmbed OK — canal: Kevin Arnold Pérez Llacza)"
+      "status": "Activo (YouTube oEmbed OK — canal: Kevin Arnold Pérez Llacza)",
+      "youtubeId": "h_NvoPCqcwM",
+      "thumb": "assets/media-thumbs/VID-20.webp"
     }
   ],
   "models3d": [
@@ -1446,7 +1486,9 @@ window.MB_DATA = {
       "author": "Ministerio de Cultura Perú",
       "platform": "Sketchfab",
       "url": "https://sketchfab.com/3d-models/obra-literaria-don-quijote-de-la-mancha-cfe1c7d2a88b446481205525e9f54605",
-      "description": "Digitalización 3D en 360° de la obra maestra en fondo negro creada por Irma Luz Poma Canchumani, artista natural de Cochas Grande."
+      "description": "Digitalización 3D en 360° de la obra maestra en fondo negro creada por Irma Luz Poma Canchumani, artista natural de Cochas Grande.",
+      "sketchfabUid": "cfe1c7d2a88b446481205525e9f54605",
+      "thumb": "assets/media-thumbs/3D-01.webp"
     },
     {
       "id": "3D-02",
@@ -1455,7 +1497,9 @@ window.MB_DATA = {
       "author": "KATOSHI",
       "platform": "Sketchfab",
       "url": "https://sketchfab.com/3d-models/calendario-agricola-y-sus-costumbres-bf0342ada9ed4b9cb3cd81ada079ff2b",
-      "description": "Fotogrametría de 37 tomas sobre fondo blanco de un mate burilado costumbrista procedente de Cochas Grande."
+      "description": "Fotogrametría de 37 tomas sobre fondo blanco de un mate burilado costumbrista procedente de Cochas Grande.",
+      "sketchfabUid": "bf0342ada9ed4b9cb3cd81ada079ff2b",
+      "thumb": "assets/media-thumbs/3D-02.webp"
     },
     {
       "id": "3D-03",
@@ -1464,7 +1508,9 @@ window.MB_DATA = {
       "author": "Logan Museum of Anthropology",
       "platform": "Sketchfab",
       "url": "https://sketchfab.com/3d-models/lma201841-cristian-alfaro-nunez-incised-gourd-408384e25ba847c484eadb0617890aa5",
-      "description": "Pieza burilada en 360° obra del maestro Cristian Alfaro Núñez, heredero de la tradición artesanal de Cochas Grande (Logan Museum of Anthropology)."
+      "description": "Pieza burilada en 360° obra del maestro Cristian Alfaro Núñez, heredero de la tradición artesanal de Cochas Grande (Logan Museum of Anthropology).",
+      "sketchfabUid": "408384e25ba847c484eadb0617890aa5",
+      "thumb": "assets/media-thumbs/3D-03.webp"
     },
     {
       "id": "3D-04",
@@ -1473,7 +1519,9 @@ window.MB_DATA = {
       "author": "Bonn Center for Digital Humanities",
       "platform": "Sketchfab",
       "url": "https://sketchfab.com/3d-models/carved-gourd-mate-burilado-fea5622d966b4d8ab11f6ec7ff1d7b6e",
-      "description": "Pieza tradicional documentada en Cochas Chico e incorporada en el archivo 3D del Museo BASA de la Universidad de Bonn."
+      "description": "Pieza tradicional documentada en Cochas Chico e incorporada en el archivo 3D del Museo BASA de la Universidad de Bonn.",
+      "sketchfabUid": "fea5622d966b4d8ab11f6ec7ff1d7b6e",
+      "thumb": "assets/media-thumbs/3D-04.webp"
     },
     {
       "id": "3D-05",
@@ -1482,7 +1530,9 @@ window.MB_DATA = {
       "author": "Bonn Center for Digital Humanities",
       "platform": "Sketchfab",
       "url": "https://sketchfab.com/3d-models/carved-gourd-mate-burilado-a8223823ab7a4783b0437f5868e4ecd9",
-      "description": "Segundo ejemplar cochasino digitalizado en alta resolución 3D dentro de la Colección de las Américas de la Universidad de Bonn."
+      "description": "Segundo ejemplar cochasino digitalizado en alta resolución 3D dentro de la Colección de las Américas de la Universidad de Bonn.",
+      "sketchfabUid": "a8223823ab7a4783b0437f5868e4ecd9",
+      "thumb": "assets/media-thumbs/3D-05.webp"
     }
   ],
   "exhibitions": [
