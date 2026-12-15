@@ -1257,11 +1257,15 @@
             '<p style="font-size:13.5px; color:var(--mb-text-secondary); margin:0;">' +
             escapeHtml(m.description) +
             "</p>" +
-            '<div style="margin-top:auto; font-size:12.5px; padding:10px 12px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); color:var(--mb-text-secondary);">' +
-            "<strong>Crédito / Institución:</strong> " +
+            '<div style="margin-top:auto; font-size:12.5px; padding:10px 12px; background:var(--mb-bg-folio); clip-path:var(--mb-cut-btn); color:var(--mb-text-secondary); display:flex; flex-direction:column; gap:6px; align-items:center; text-align:center;">' +
+            "<div><strong>Crédito / Institución:</strong> " +
             escapeHtml(m.author) +
             " • " +
             escapeHtml(m.platform) +
+            "</div>" +
+            '<a class="av-source-link" href="' +
+            escapeHtml(m.url) +
+            '" target="_blank" rel="noopener noreferrer">Ver fuente original ↗</a>' +
             "</div>" +
             "</div>" +
             "</article>"

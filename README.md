@@ -15,7 +15,7 @@ Sitio web estático, multipágina (7 páginas HTML), modular y totalmente respon
 
 ```text
 mates-burilados-web/
-├── index.html               # Portada monumental de Cochas + directorio visual hacia las secciones + 3 ejes
+├── index.html               # Portada de Cochas + guía audiovisual (3 espacios) + cita del historiador + visor 3D + 6 secciones + 3 ejes
 ├── historia.html            # Rueda de Tapa 360° (6 bandas) + historia cronológica de Cochas
 ├── tecnicas.html            # Comparador interactivo de 4 técnicas con textura ampliable + 5 etapas + lámina
 │   ├── biblioteca.html          # Archivo visual de 58 fotografías con filtros desplegables por maestro/localidad y lightbox limpio
