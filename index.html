@@ -170,7 +170,7 @@
       <img src="assets/textures/04_friso_tallado.webp" alt="" />
     </div>
 
-    <!-- FAJA I-B — Video Instructivo y Cápsulas de Campaña -->
+    <!-- FAJA I-B — Video Instructivo y Video de Campaña -->
     <section id="videos-campana" class="faja-section reveal-faja">
       <div class="container">
         <span class="faja-eyebrow">
@@ -179,10 +179,10 @@
         </span>
         <h2 class="faja-title">Guía audiovisual de <em>la campaña</em></h2>
         <p class="lead">
-          Comienza con nuestro video instructivo en motion graphics que recorre paso a paso todas las secciones de la web, acompañado de dos espacios reservados para próximas cápsulas documentales sobre los Mates Burilados de Cochas.
+          Comienza con nuestro video instructivo para recorrer paso a paso todas las secciones de la página y conoce nuestra pieza audiovisual sobre los Mates Burilados de Cochas.
         </p>
 
-        <!-- Video instructivo principal ya integrado en la web -->
+        <!-- Video 01: Instructivo de recorrido por la página web -->
         <article class="chamfer-shadow campaign-video-main" data-video-slot="instructivo">
           <div class="chamfer-box elevated campaign-video-card">
             <div class="video-slot-stage video-slot-live">
@@ -192,58 +192,41 @@
                 controls
                 playsinline
                 preload="metadata"
-                poster="assets/videos/recorrido-web-poster.webp"
+                poster="assets/videos/instructivo-web-poster.webp"
               >
-                <source src="assets/videos/recorrido-web-cochas.mp4" type="video/mp4" />
-                <track src="assets/videos/recorrido-web-cochas.vtt" kind="subtitles" srclang="es" label="Español" default />
+                <source src="assets/videos/instructivo-web-cochas.mp4" type="video/mp4" />
                 Tu navegador no admite la reproducción directa de video MP4.
               </video>
             </div>
-            <h3 class="sub-title" style="margin:6px 0 0 0;">Recorrido guiado por todas las secciones de la web</h3>
+            <h3 class="sub-title" style="margin:6px 0 0 0;">Video instructivo · Recorrido por la página web</h3>
             <p style="font-size:14.5px; color:var(--mb-text-secondary); margin:0; max-width:68ch;">
-              Conoce qué información reúne cada sección de esta campaña: la historia en Rueda 360°, el detalle de las técnicas de Cochas, las 58 fotografías de la Biblioteca Visual, las familias portadoras, los documentales y las resoluciones oficiales.
+              Explora paso a paso cómo navegar cada sección de la web: la historia en Rueda 360°, las técnicas de Cochas, las 58 fotografías de la Biblioteca Visual, las familias portadoras, la videoteca y las resoluciones oficiales.
             </p>
           </div>
         </article>
 
-        <!-- Grilla simétrica de 2 espacios para videos adicionales próximos -->
-        <div class="campaign-videos-pair">
-          <article class="chamfer-shadow campaign-video-sub" data-video-slot="campana-01">
-            <div class="chamfer-box elevated campaign-video-card">
-              <div class="video-slot-stage">
-                <!-- VIDEO ADICIONAL 01: insertar aquí <video controls> o <iframe> cuando esté disponible -->
-                <img src="assets/photos/FOT-25.webp" alt="Vista previa de cápsula audiovisual sobre materia prima e identidad de Cochas" loading="lazy" />
-                <span class="video-slot-scrim" aria-hidden="true"></span>
-                <span class="video-slot-pill">Video adicional 01 · Próximamente</span>
-                <span class="video-slot-play" aria-hidden="true">
-                  <svg width="22" height="22"><use href="#ico-play" /></svg>
-                </span>
-              </div>
-              <h3 class="sub-title" style="margin:4px 0 0 0; font-size:1.32rem;">Cápsula Audiovisual I · Raíz e identidad de Cochas</h3>
-              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
-                Espacio reservado para la primera pieza audiovisual sobre el oficio burilador en Cochas Chico y Cochas Grande.
-              </p>
+        <!-- Video 02: Pieza audiovisual de campaña sobre Mates Burilados -->
+        <article class="chamfer-shadow campaign-video-main" data-video-slot="campana-01">
+          <div class="chamfer-box elevated campaign-video-card">
+            <div class="video-slot-stage video-slot-live">
+              <video
+                id="homeCampaignVideo"
+                class="campaign-video-player"
+                controls
+                playsinline
+                preload="metadata"
+                poster="assets/videos/campana-mates-poster.webp"
+              >
+                <source src="assets/videos/campana-mates-burilados.mp4" type="video/mp4" />
+                Tu navegador no admite la reproducción directa de video MP4.
+              </video>
             </div>
-          </article>
-
-          <article class="chamfer-shadow campaign-video-sub" data-video-slot="campana-02">
-            <div class="chamfer-box elevated campaign-video-card">
-              <div class="video-slot-stage">
-                <!-- VIDEO ADICIONAL 02: insertar aquí <video controls> o <iframe> cuando esté disponible -->
-                <img src="assets/photos/FOT-53.webp" alt="Vista previa de cápsula audiovisual sobre las escenas e historias buriladas en calabaza" loading="lazy" />
-                <span class="video-slot-scrim" aria-hidden="true"></span>
-                <span class="video-slot-pill">Video adicional 02 · Próximamente</span>
-                <span class="video-slot-play" aria-hidden="true">
-                  <svg width="22" height="22"><use href="#ico-play" /></svg>
-                </span>
-              </div>
-              <h3 class="sub-title" style="margin:4px 0 0 0; font-size:1.32rem;">Cápsula Audiovisual II · Historias que cuenta el buril</h3>
-              <p style="font-size:14px; color:var(--mb-text-secondary); margin:0;">
-                Espacio reservado para el segundo video de la campaña centrado en la narrativa visual y memoria de las familias cochasinas.
-              </p>
-            </div>
-          </article>
-        </div>
+            <h3 class="sub-title" style="margin:6px 0 0 0;">Mates Burilados de Cochas · Historia, cultura y manos artesanas</h3>
+            <p style="font-size:14.5px; color:var(--mb-text-secondary); margin:0; max-width:68ch;">
+              Recorrido visual por el Parque de los Mates Burilados en Cochas y la maestría del tallado manual que da vida a nuestra campaña.
+            </p>
+          </div>
+        </article>
       </div>
     </section>
 

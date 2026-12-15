@@ -1808,7 +1808,11 @@ table.mb-table th {
    ========================================================================== */
 .campaign-video-main {
   max-width: 860px;
-  margin: 0 auto 24px;
+  margin: 0 auto 28px;
+}
+
+.campaign-video-main:last-child {
+  margin-bottom: 0;
 }
 
 .campaign-videos-pair {
@@ -1853,7 +1857,7 @@ table.mb-table th {
   width: 100%;
   height: 100%;
   display: block;
-  object-fit: cover;
+  object-fit: contain;
   background: #140F0B;
 }
 
