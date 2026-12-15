@@ -162,37 +162,6 @@
             </div>
           </div>
         </div>
-
-        <div class="hero-showcase-row">
-          <article class="hero-featured-portrait">
-            <div class="gourd-aperture hero-gourd-box">
-              <img src="assets/photos/FOT-05.webp" alt="Retrato de la maestra Irma Luz Poma Canchumani de Cochas Grande sosteniendo un mate burilado de gran formato" />
-            </div>
-            <div>
-              <span class="mono-code" style="color:#EC8E66;">FOT-05 · COCHAS GRANDE, EL TAMBO</span>
-              <h2 style="font-family:var(--mb-font-display); font-size:1.7rem; font-weight:700; margin:6px 0 8px 0; line-height:1.1; color:#F4EBDC;">
-                Irma Luz Poma Canchumani
-              </h2>
-              <p style="font-size:14px; color:#CBBBA4; margin:0 0 10px 0;">
-                Maestra buriladora nacida en Cochas Grande, defensora de la Pachamama y narradora de calendarios agrícolas en calabaza.
-              </p>
-              <div style="font-size:12.5px; color:#A7957E;">
-                Foto: Guillermo Carlos Gómez • Wikimedia Commons • CC BY-SA 4.0
-              </div>
-            </div>
-          </article>
-
-          <article class="hero-macro-plate">
-            <div class="hero-macro-inner">
-              <img src="assets/photos/FOT-37.webp" alt="Macrofotografía de alta definición del buril trazando finos surcos sobre la calabaza en el Taller Sanabria-Núñez de Cochas" />
-              <div class="hero-credit-bar">
-                <span class="mono-code" style="color:#D29732;">FOT-37 · REGISTRO MACRO EN COCHAS</span>
-                <strong>Incisión directa con buril de acero — Taller Sanabria-Núñez de Cochas (2020)</strong>
-                Archivo Institucional Ministerio de Cultura del Perú (Gob.pe) • Uso educativo y documental
-              </div>
-            </div>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -210,20 +179,25 @@
         </span>
         <h2 class="faja-title">Guía audiovisual de <em>la campaña</em></h2>
         <p class="lead">
-          Aquí encontrarás el video instructivo que te orientará paso a paso por todas las secciones de la página, acompañado de dos cápsulas audiovisuales sobre los Mates Burilados de Cochas.
+          Comienza con nuestro video instructivo en motion graphics que recorre paso a paso todas las secciones de la web, acompañado de dos espacios reservados para próximas cápsulas documentales sobre los Mates Burilados de Cochas.
         </p>
 
-        <!-- Espacio principal reservado para el video instructivo (reemplazar .video-slot-stage cuando el video esté listo) -->
+        <!-- Video instructivo principal ya integrado en la web -->
         <article class="chamfer-shadow campaign-video-main" data-video-slot="instructivo">
           <div class="chamfer-box elevated campaign-video-card">
-            <div class="video-slot-stage">
-              <!-- VIDEO INSTRUCTIVO: reemplazar el póster inferior por <video controls> o <iframe> cuando se suba el video definitivo -->
-              <img src="assets/photos/FOT-03.webp" alt="Vista previa del próximo video instructivo mostrando a la comunidad buriladora en Cochas Chico" loading="lazy" />
-              <span class="video-slot-scrim" aria-hidden="true"></span>
-              <span class="video-slot-pill">Video instructivo · Próximamente</span>
-              <span class="video-slot-play" aria-hidden="true">
-                <svg width="26" height="26"><use href="#ico-play" /></svg>
-              </span>
+            <div class="video-slot-stage video-slot-live">
+              <video
+                id="homeTourVideo"
+                class="campaign-video-player"
+                controls
+                playsinline
+                preload="metadata"
+                poster="assets/videos/recorrido-web-poster.webp"
+              >
+                <source src="assets/videos/recorrido-web-cochas.mp4" type="video/mp4" />
+                <track src="assets/videos/recorrido-web-cochas.vtt" kind="subtitles" srclang="es" label="Español" default />
+                Tu navegador no admite la reproducción directa de video MP4.
+              </video>
             </div>
             <h3 class="sub-title" style="margin:6px 0 0 0;">Recorrido guiado por todas las secciones de la web</h3>
             <p style="font-size:14.5px; color:var(--mb-text-secondary); margin:0; max-width:68ch;">
@@ -361,7 +335,7 @@
     </div>
 
     <!-- Directorio Editorial de 6 Páginas -->
-    <section class="faja-section reveal-faja">
+    <section id="directorio-secciones" class="faja-section reveal-faja">
       <div class="container">
         <span class="faja-eyebrow">
           <svg width="16" height="16" aria-hidden="true"><use href="#ico-indice" /></svg>
@@ -466,8 +440,59 @@
       <span class="star-divider-line"></span>
     </div>
 
+    <!-- Retrato Destacado y Registro Macro del Oficio (ubicado en parte inferior) -->
+    <section id="destacados-cochas" class="faja-section reveal-faja">
+      <div class="container">
+        <span class="faja-eyebrow">
+          <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>
+          MAESTROS Y OFICIO EN COCHAS
+        </span>
+        <h2 class="faja-title">Maestra portadora y <em>pulso del buril</em></h2>
+        <p class="lead">
+          El burilado de Cochas vive en la mano firme de sus maestras y maestros: conoce el trabajo de Irma Luz Poma Canchumani en Cochas Grande y observa el trazo directo del acero sobre la calabaza.
+        </p>
+
+        <div class="hero-showcase-row">
+          <article class="hero-featured-portrait">
+            <div class="gourd-aperture hero-gourd-box">
+              <img src="assets/photos/FOT-05.webp" alt="Retrato de la maestra Irma Luz Poma Canchumani de Cochas Grande sosteniendo un mate burilado de gran formato" loading="lazy" />
+            </div>
+            <div>
+              <span class="mono-code" style="color:#EC8E66;">FOT-05 · COCHAS GRANDE, EL TAMBO</span>
+              <h3 style="font-family:var(--mb-font-display); font-size:1.7rem; font-weight:700; margin:6px 0 8px 0; line-height:1.1; color:#F4EBDC;">
+                Irma Luz Poma Canchumani
+              </h3>
+              <p style="font-size:14px; color:#CBBBA4; margin:0 0 10px 0;">
+                Maestra buriladora nacida en Cochas Grande, defensora de la Pachamama y narradora de calendarios agrícolas en calabaza.
+              </p>
+              <div style="font-size:12.5px; color:#A7957E;">
+                Foto: Guillermo Carlos Gómez • Wikimedia Commons • CC BY-SA 4.0
+              </div>
+            </div>
+          </article>
+
+          <article class="hero-macro-plate">
+            <div class="hero-macro-inner">
+              <img src="assets/photos/FOT-37.webp" alt="Macrofotografía de alta definición del buril trazando finos surcos sobre la calabaza en el Taller Sanabria-Núñez de Cochas" loading="lazy" />
+              <div class="hero-credit-bar">
+                <span class="mono-code" style="color:#D29732;">FOT-37 · REGISTRO MACRO EN COCHAS</span>
+                <strong>Incisión directa con buril de acero — Taller Sanabria-Núñez de Cochas (2020)</strong>
+                Archivo Institucional Ministerio de Cultura del Perú (Gob.pe) • Uso educativo y documental
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="star-divider" aria-hidden="true">
+      <span class="star-divider-line"></span>
+      <svg width="26" height="26"><use href="#ico-tapa-estrellada" /></svg>
+      <span class="star-divider-line"></span>
+    </div>
+
     <!-- Tres Ejes de la Campaña de Cochas -->
-    <section class="faja-section reveal-faja" style="padding-top:42px;">
+    <section id="ejes-campana" class="faja-section reveal-faja" style="padding-top:42px;">
       <div class="container">
         <span class="faja-eyebrow">
           <svg width="16" height="16" aria-hidden="true"><use href="#ico-tapa-estrellada" /></svg>

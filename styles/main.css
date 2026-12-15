@@ -554,7 +554,7 @@ p.lead {
   color: #F4EBDC;
   border-bottom: 2px solid var(--mb-oro-calabaza);
   overflow: hidden;
-  padding: 56px 0 64px;
+  padding: 40px 0 44px;
 }
 
 .hero-band::before {
@@ -1843,6 +1843,23 @@ table.mb-table th {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+.video-slot-live {
+  background: #140F0B;
+}
+
+.campaign-video-player {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  background: #140F0B;
+}
+
+#destacados-cochas .hero-showcase-row {
+  max-width: 1200px;
+  margin: 24px auto 0;
 }
 
 .video-slot-scrim {

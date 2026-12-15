@@ -15,7 +15,7 @@ Sitio web estático, multipágina (7 páginas HTML), modular y totalmente respon
 
 ```text
 mates-burilados-web/
-├── index.html               # Portada de Cochas + guía audiovisual (3 espacios) + cita del historiador + visor 3D + 6 secciones + 3 ejes
+├── index.html               # Portada de Cochas + video instructivo en motion graphics + cita del historiador + visor 3D + 6 secciones + maestros
 ├── historia.html            # Rueda de Tapa 360° (6 bandas) + historia cronológica de Cochas
 ├── tecnicas.html            # Comparador interactivo de 4 técnicas con textura ampliable + 5 etapas + lámina
 │   ├── biblioteca.html          # Archivo visual de 58 fotografías con filtros desplegables por maestro/localidad y lightbox limpio
@@ -35,6 +35,7 @@ mates-burilados-web/
 │       ├── logos/               # Logotipos institucionales UNCP y Facultad de Ciencias de la Comunicación en WebP transparente
 │       ├── textures/            # 7 texturas y láminas del oficio en WebP (01_..07_)
 │       ├── media-thumbs/        # 25 miniaturas locales 16:9 (720×405 WebP) para VID-01..20 y 3D-01..05
+│       ├── videos/              # Video instructivo de recorrido web (MP4), póster WebP y subtítulos WebVTT
 │       └── photos/              # 58 fotografías documentales curadas de Cochas en WebP (FOT-01..FOT-58)
 ```
 
